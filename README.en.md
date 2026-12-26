@@ -1,0 +1,37 @@
+# opening_hours
+
+A MoonBit library to parse and evaluate [OpenStreetMap `opening_hours`](https://wiki.openstreetmap.org/wiki/Key:opening_hours) expressions, such as `Mo-Fr 09:00-18:00; PH off`. [中文](README.md)
+
+```moonbit
+let shop = @opening_hours.OpeningHours::parse("Mo-Fr 09:00-18:00; We off")
+let monday_evening = @opening_hours.DateTime::parse("2026-12-28 20:30").unwrap()
+
+shop.is_open(monday_evening)     // false
+shop.next_change(monday_evening) // Some(2026-12-29 09:00)
+```
+
+Holidays and sun events are given through a `Context`; see `HolidayCalendar` and `sun_at`. To try an expression from the command line:
+
+```sh
+moon run src/cmd/main -- "Mo-Fr 09:00-18:00; PH off" "2026-12-28 10:30" 2027-01-01
+```
+
+## Limits
+
+- All times are local times; time zones and clock changes are left to the caller.
+- No holiday data is included. Without a calendar, `PH` and `SH` never match.
+- `18:00+` lasts until 24:00 and `10:00-18:00+` until 18:00. The step of `10:00-16:00/01:30` is parsed but not used for evaluation.
+- Only the years 1900 to 9999 are evaluated.
+
+## Origin
+
+Ported from [opening-hours-rs](https://github.com/remi-dupre/opening-hours-rs) 2.1.6 by Rémi Dupré and contributors (MIT OR Apache-2.0), see [NOTICE](NOTICE). Two behaviours differ on purpose:
+
+- `||` fills every period left closed by the previous rules, as opening_hours.js does, instead of only the days without a match.
+- A single date that does not exist, such as `Feb 30`, never matches.
+
+`moon test` runs cases ported from that project, and compares random expressions with answers it computed (`scripts/golden/golden.py`).
+
+## License
+
+[Apache-2.0](LICENSE)

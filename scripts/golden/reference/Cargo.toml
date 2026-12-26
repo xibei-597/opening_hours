@@ -1,0 +1,10 @@
+[package]
+name = "reference"
+version = "0.1.0"
+edition = "2024"
+publish = false
+
+[dependencies]
+opening-hours = { version = "=2.1.6", default-features = false }
+compact-calendar = "*"
+chrono = "0.4"

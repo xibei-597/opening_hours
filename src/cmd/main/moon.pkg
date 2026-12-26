@@ -1,0 +1,6 @@
+import {
+  "xibei/opening_hours",
+  "moonbitlang/core/env",
+}
+
+pkgtype(kind: "executable")

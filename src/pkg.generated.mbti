@@ -1,0 +1,258 @@
+// Generated file, DON'T EDIT IT
+package "xibei/opening_hours"
+
+import {
+  "moonbitlang/core/debug",
+}
+
+// Values
+pub fn sun_at(latitude~ : Double, longitude~ : Double, utc_offset~ : (Date) -> Int32) -> (Date, SunEvent) -> Int32?
+
+// Errors
+#derive(Eq, @debug.Debug)
+pub(all) suberror ParseError {
+  Syntax(position~ : Int32, expected~ : Array[String])
+  Invalid(position~ : Int32, reason~ : InvalidReason)
+}
+pub fn ParseError::to_string(Self) -> String
+pub impl Show for ParseError
+
+// Types and methods
+type Context
+pub fn Context::new(public_holidays? : HolidayCalendar, school_holidays? : HolidayCalendar, sun? : (Date, SunEvent) -> Int32?) -> Self
+
+#derive(Compare, Eq, Hash, @debug.Debug)
+type Date
+pub fn Date::add_days(Self, Int32) -> Self
+pub fn Date::from_ymd(Int32, Int32, Int32) -> Self?
+pub fn Date::iso_week(Self) -> (Int32, Int32)
+pub fn Date::parse(String) -> Self?
+pub fn Date::to_string(Self) -> String
+pub fn Date::weekday(Self) -> Weekday
+pub fn Date::year(Self) -> Int32
+pub fn Date::ymd(Self) -> (Int32, Int32, Int32)
+pub impl Show for Date
+
+#derive(Eq, @debug.Debug)
+pub(all) struct DateOffset {
+  weekday : WeekdayShift
+  days : Int32
+}
+pub impl Show for DateOffset
+
+#derive(Eq, @debug.Debug)
+pub(all) enum DateSpec {
+  Fixed(year~ : Int32?, month~ : Int32, day~ : Int32)
+  NthWeekday(year~ : Int32?, month~ : Int32, weekday~ : Weekday, nth~ : Int32)
+  Easter(year~ : Int32?)
+}
+pub impl Show for DateSpec
+
+#derive(Compare, Eq, Hash, @debug.Debug)
+pub struct DateTime {
+  date : Date
+  minute : Int32
+}
+pub fn DateTime::add_minutes(Self, Int32) -> Self
+pub fn DateTime::new(Date, Int32, Int32) -> Self?
+pub fn DateTime::parse(String) -> Self?
+pub fn DateTime::to_string(Self) -> String
+pub impl Show for DateTime
+
+#derive(Eq, @debug.Debug)
+pub(all) struct DaySelector {
+  years : Array[YearRange]
+  monthdays : Array[MonthdayRange]
+  weeks : Array[WeekRange]
+  weekdays : Array[WeekdayRange]
+}
+pub impl Show for DaySelector
+
+#derive(Eq, @debug.Debug)
+pub(all) struct Expression {
+  rules : Array[RuleSequence]
+}
+pub fn Expression::parse(String) -> Self raise ParseError
+pub fn Expression::parse_with_warnings(String) -> (Self, Array[Warning]) raise ParseError
+pub fn Expression::to_string(Self) -> String
+pub impl Show for Expression
+
+#derive(Eq, @debug.Debug)
+type HolidayCalendar
+pub fn HolidayCalendar::contains(Self, Date) -> Bool
+pub fn HolidayCalendar::from_dates(ArrayView[Date]) -> Self
+pub fn HolidayCalendar::parse(String) -> Result[Self, Int32]
+
+#derive(Eq, Hash, @debug.Debug)
+pub(all) enum HolidayKind {
+  Public
+  School
+}
+
+#derive(Eq, @debug.Debug)
+pub struct Interval {
+  start : DateTime
+  end : DateTime
+  state : State
+}
+pub fn Interval::to_string(Self) -> String
+pub impl Show for Interval
+
+#derive(Eq, @debug.Debug)
+pub(all) enum InvalidReason {
+  InvertedYearRange(start~ : Int32, end~ : Int32)
+  InvertedWeekRange(start~ : Int32, end~ : Int32)
+  WeekStepTooLarge(Int32)
+  TimeOutOfRange
+  EasterToDayNumber
+}
+pub impl Show for InvalidReason
+
+#derive(Eq, @debug.Debug)
+pub(all) enum MonthdayRange {
+  Months(year~ : Int32?, start~ : Int32, end~ : Int32)
+  Dates(start~ : DateSpec, start_offset~ : DateOffset, end~ : DateSpec, end_offset~ : DateOffset)
+}
+pub impl Show for MonthdayRange
+
+pub struct OpeningHours {
+  expression : Expression
+  // private fields
+}
+pub fn OpeningHours::intervals(Self, DateTime, DateTime) -> Iter[Interval]
+pub fn OpeningHours::is_closed(Self, DateTime) -> Bool
+pub fn OpeningHours::is_open(Self, DateTime) -> Bool
+pub fn OpeningHours::is_unknown(Self, DateTime) -> Bool
+pub fn OpeningHours::new(Expression, context? : Context) -> Self
+pub fn OpeningHours::next_change(Self, DateTime) -> DateTime?
+pub fn OpeningHours::parse(String, context? : Context) -> Self raise ParseError
+pub fn OpeningHours::schedule_at(Self, Date) -> Array[TimeRange]
+pub fn OpeningHours::state(Self, DateTime) -> State
+pub fn OpeningHours::to_string(Self) -> String
+pub impl Show for OpeningHours
+
+#derive(Eq, Hash, @debug.Debug)
+pub(all) enum RuleKind {
+  Open
+  Closed
+  Unknown
+}
+pub fn RuleKind::to_string(Self) -> String
+pub impl Show for RuleKind
+
+#derive(Eq, Hash, @debug.Debug)
+pub(all) enum RuleOperator {
+  Normal
+  Additional
+  Fallback
+}
+
+#derive(Eq, @debug.Debug)
+pub(all) struct RuleSequence {
+  days : DaySelector
+  times : Array[TimeSpan]
+  kind : RuleKind
+  operator : RuleOperator
+  comment : String
+}
+pub impl Show for RuleSequence
+
+#derive(Eq, @debug.Debug)
+pub struct State {
+  kind : RuleKind
+  comment : String
+}
+pub fn State::to_string(Self) -> String
+pub impl Show for State
+
+#derive(Compare, Eq, Hash, @debug.Debug)
+pub(all) enum SunEvent {
+  Dawn
+  Sunrise
+  Sunset
+  Dusk
+}
+pub impl Show for SunEvent
+
+#derive(Compare, Eq, @debug.Debug)
+pub(all) enum Time {
+  Clock(Int32)
+  Sun(event~ : SunEvent, offset~ : Int32)
+}
+pub impl Show for Time
+
+#derive(Eq, @debug.Debug)
+pub struct TimeRange {
+  start : Int32
+  end : Int32
+  kind : RuleKind
+  comment : String
+}
+pub fn TimeRange::to_string(Self) -> String
+pub impl Show for TimeRange
+
+#derive(Eq, @debug.Debug)
+pub(all) struct TimeSpan {
+  start : Time
+  end : Time
+  open_end : Bool
+  repeats : Int32?
+}
+pub impl Show for TimeSpan
+
+#derive(Eq, @debug.Debug)
+pub(all) enum Warning {
+  ShouldBeCapitalized(position~ : Int32, text~ : String)
+  ShouldBeLowercase(position~ : Int32, text~ : String)
+}
+pub fn Warning::to_string(Self) -> String
+pub impl Show for Warning
+
+#derive(Eq, @debug.Debug)
+pub(all) struct WeekRange {
+  start : Int32
+  end : Int32
+  step : Int32
+}
+pub impl Show for WeekRange
+
+#derive(Compare, Eq, Hash, @debug.Debug)
+pub(all) enum Weekday {
+  Mon
+  Tue
+  Wed
+  Thu
+  Fri
+  Sat
+  Sun
+}
+pub fn Weekday::from_index(Int32) -> Self
+pub fn Weekday::index(Self) -> Int32
+pub fn Weekday::to_string(Self) -> String
+pub impl Show for Weekday
+
+#derive(Eq, @debug.Debug)
+pub(all) enum WeekdayRange {
+  Days(start~ : Weekday, end~ : Weekday, offset~ : Int32, nth_from_start~ : Int32, nth_from_end~ : Int32)
+  Holiday(kind~ : HolidayKind, offset~ : Int32)
+}
+pub impl Show for WeekdayRange
+
+#derive(Eq, @debug.Debug)
+pub(all) enum WeekdayShift {
+  Stay
+  Next(Weekday)
+  Previous(Weekday)
+}
+
+#derive(Eq, @debug.Debug)
+pub(all) struct YearRange {
+  start : Int32
+  end : Int32
+  step : Int32
+}
+pub impl Show for YearRange
+
+// Type aliases
+
+// Traits

@@ -1,0 +1,12 @@
+opening_hours for MoonBit
+Licensed under the Apache License, Version 2.0 (see LICENSE).
+
+This project is a port to MoonBit of opening-hours-rs, by Rémi Dupré and
+contributors, used here under the terms of the Apache License 2.0:
+
+    https://github.com/remi-dupre/opening-hours-rs (version 2.1.6)
+    licensed under MIT OR Apache-2.0
+
+The cases in src/upstream_data_test.mbt come from its test suite, and the
+expected answers in src/golden_data_test.mbt were computed by running it.
+Changes made to the original behaviour are listed in README.md.
