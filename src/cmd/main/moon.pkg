@@ -1,5 +1,5 @@
 import {
-  "xibei/opening_hours",
+  "xibei-597/opening_hours",
   "moonbitlang/core/env",
 }
 

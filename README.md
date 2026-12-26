@@ -14,7 +14,7 @@
 ## 安装
 
 ```sh
-moon add xibei/opening_hours
+moon add xibei-597/opening_hours
 ```
 
 ## 使用

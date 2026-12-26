@@ -1,5 +1,5 @@
 // Generated file, DON'T EDIT IT
-package "xibei/opening_hours"
+package "xibei-597/opening_hours"
 
 import {
   "moonbitlang/core/debug",
