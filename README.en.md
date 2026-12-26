@@ -27,8 +27,8 @@ moon run src/cmd/main -- "Mo-Fr 09:00-18:00; PH off" "2026-12-28 10:30" 2027-01-
 
 Ported from [opening-hours-rs](https://github.com/remi-dupre/opening-hours-rs) 2.1.6 by Rémi Dupré and contributors (MIT OR Apache-2.0), see [NOTICE](NOTICE). Two behaviours differ on purpose:
 
-- `||` fills every period left closed by the previous rules, as opening_hours.js does, instead of only the days without a match.
-- A single date that does not exist, such as `Feb 30`, never matches.
+- `||` fills every period left closed by the previous rules, instead of only applying on days that these rules leave entirely closed. opening_hours.js also works by period, but the results may differ on complex expressions.
+- A single date that does not exist, such as `Feb 30`, never matches; it always matches in the original.
 
 `moon test` runs cases ported from that project, and compares random expressions with answers it computed (`scripts/golden/golden.py`).
 

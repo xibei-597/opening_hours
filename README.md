@@ -109,8 +109,8 @@ moon test
 
 与原项目的行为差异：
 
-- `||` 按时段兜底。`10:00-12:00 || unknown` 在 10 点前和 12 点后是 `unknown`；原项目只要当天有规则命中，就不再使用兜底规则。这里的结果与 [opening_hours.js](https://github.com/opening-hours/opening_hours.js) 相同。
-- 不存在的单个日期（如 `Feb 30`）永远不匹配。
+- `||` 按时段兜底。`10:00-12:00 || unknown` 在 10 点前和 12 点后是 `unknown`；原项目只要前面的规则在当天留下任何非休息时段，就不再使用兜底规则。对这个例子，这里的结果与 [opening_hours.js](https://github.com/opening-hours/opening_hours.js) 一致；更复杂的组合可能不同。
+- 不存在的单个日期（如 `Feb 30`）永远不匹配；原项目会把 `Feb 30` 当成一直匹配。
 
 没有移植的部分：内置的各国节假日、根据坐标推断时区和国家、规则化简（`normalize`）。
 
