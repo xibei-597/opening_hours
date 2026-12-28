@@ -51,3 +51,30 @@ jobs:
         run: moon run src/cmd/main -- "Mo-Fr 09:00-18:00; PH off" "2026-12-28 10:30" 2027-01-01
       - name: Package
         run: moon package --list
+
+  # Follow the README in a new project, with the version on mooncakes.io.
+  published:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install MoonBit
+        run: |
+          curl -fsSL https://cli.moonbitlang.com/install/unix.sh | bash
+          echo "$HOME/.moon/bin" >> "$GITHUB_PATH"
+      - name: Install the library
+        run: |
+          moon new "$RUNNER_TEMP/demo"
+          cd "$RUNNER_TEMP/demo"
+          moon update
+          moon add xibei-597/opening_hours
+          printf 'import {\n  "xibei-597/opening_hours",\n}\n\npkgtype(kind: "executable")\n' > cmd/main/moon.pkg
+          awk '/^```moonbit$/ { on = 1; next } /^```$/ { if (on) exit } on' "$GITHUB_WORKSPACE/README.md" > cmd/main/main.mbt
+      - name: Run the example of the README
+        run: |
+          cd "$RUNNER_TEMP/demo"
+          for target in wasm wasm-gc js native; do
+            moon run --target $target cmd/main | tee output.txt
+            printf 'false\n2026-12-29 09:00\n' | diff - output.txt
+          done
+      - name: Run the command without installing it
+        run: moonx xibei-597/opening_hours/cmd/main "Mo-Fr 09:00-18:00" "2026-12-28 10:30"
