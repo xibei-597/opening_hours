@@ -1,4 +1,4 @@
-name = "XIBEI/opening_hours"
+name = "xibei-597/opening_hours"
 
 version = "0.1.0"
 

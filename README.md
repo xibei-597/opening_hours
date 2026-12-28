@@ -14,14 +14,14 @@
 ## 安装
 
 ```sh
-moon add XIBEI/opening_hours
+moon add xibei-597/opening_hours
 ```
 
 然后在要使用它的包的 `moon.pkg` 里引入：
 
 ```
 import {
-  "XIBEI/opening_hours",
+  "xibei-597/opening_hours",
 }
 ```
 
