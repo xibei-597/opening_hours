@@ -63,7 +63,7 @@ fn Expression::horizon(self : Expression, date : Date, ctx : Context) -> Date {
           }
       }
     }
-    if rule.times.any(span => span.start is Sun(_) || span.end is Sun(_)) {
+    if rule.uses_sun() {
       cycle = CALENDAR_CYCLE
     }
   }

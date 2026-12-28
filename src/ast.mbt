@@ -233,6 +233,11 @@ fn RuleSequence::is_full_day(self : RuleSequence) -> Bool {
 }
 
 ///|
+fn RuleSequence::uses_sun(self : RuleSequence) -> Bool {
+  self.times.any(span => span.start is Sun(_) || span.end is Sun(_))
+}
+
+///|
 fn RuleSequence::same_state(self : RuleSequence, other : RuleSequence) -> Bool {
   self.kind == other.kind && self.comment == other.comment
 }

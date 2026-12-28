@@ -179,7 +179,23 @@ fn WeekdayRange::next_change(
         }
       }
     }
-    Days(_) => if self.is_whole_week() { end_date } else { date.tomorrow() }
+    Days(start~, end~, offset~, nth_from_start~, ..) => {
+      if self.is_whole_week() {
+        return end_date
+      }
+      let weekday = date.add_days(-offset).weekday().index()
+      let after_start = floor_mod(weekday - start.index(), 7)
+      let length = floor_mod(end.index() - start.index(), 7) + 1
+      if after_start >= length {
+        // Until the range starts again.
+        date.add_days(7 - after_start)
+      } else if nth_from_start == ALL_NTH {
+        date.add_days(length - after_start)
+      } else {
+        // The occurrence in the month may be different for each day.
+        date.tomorrow()
+      }
+    }
   }
 }
 

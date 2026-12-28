@@ -135,9 +135,14 @@ fn OpeningHours::next_different_day(self : OpeningHours, date : Date) -> Date {
     self.expression.rules
     .iter()
     .map(rule => {
+      let today = rule.days.matches(date, ctx)
+      // The hours after midnight come from the day before. As long as both days
+      // are alike, only the sun can make a difference.
       let same_every_day = rule.is_full_day() ||
-        !(rule.days.matches(date, ctx) ||
-        rule.days.matches(date.add_days(-1), ctx))
+        (
+          today == rule.days.matches(date.add_days(-1), ctx) &&
+          !(today && rule.uses_sun())
+        )
       if same_every_day {
         rule.days.next_change(date, ctx)
       } else {
@@ -163,7 +168,13 @@ fn OpeningHours::end_of_state(
   }
   // Once a whole period went by without a change, there will never be one.
   let horizon = self.expression.horizon(date, self.context)
-  let mut date = self.next_different_day(date)
+  // When the state began during this day, the next one may not start with it
+  // even if both have the same schedule.
+  let mut date = if range.start > 0 {
+    date.tomorrow()
+  } else {
+    self.next_different_day(date)
+  }
   while date < limit && date < horizon {
     let first = self.schedule_at(date)[0]
     if !first.same_state(range) {
