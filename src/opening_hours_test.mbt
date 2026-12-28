@@ -164,3 +164,21 @@ test "sun near the poles" {
   inspect(describe(hours, "2026-06-21"), content="00:00-24:00 open")
   inspect(describe(hours, "2026-12-21"), content="")
 }
+
+///|
+test "a list of days may have spaces after its commas" {
+  let cases = [
+    ("Sa, Su 10:00-17:00", "Sa,Su 10:00-17:00"),
+    ("Mo, We-Fr, PH 10:00-17:00", "Mo,We-Fr,PH 10:00-17:00"),
+    ("Su, PH off", "Su,PH closed"),
+    ("Jan, Mar 10:00-17:00", "Jan,Mar 10:00-17:00"),
+    // A state or times end the list.
+    ("Sa open, Su 10:00-17:00", "Sa open, Su 10:00-17:00"),
+    ("Mo-Fr 09:00-18:00, Sa 10:00-17:00", "Mo-Fr 09:00-18:00, Sa 10:00-17:00"),
+  ]
+  for item in cases {
+    assert_eq(@opening_hours.Expression::parse(item.0).to_string(), item.1)
+  }
+  let hours = @opening_hours.OpeningHours::parse("Sa, Su 10:00-17:00")
+  inspect(describe(hours, "2027-01-02"), content="10:00-17:00 open")
+}

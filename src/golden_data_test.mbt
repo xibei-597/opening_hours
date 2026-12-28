@@ -420,7 +420,7 @@ let golden_data : String =
   #|2027-02-11 16:00: closed until 2031-03-22 16:00
   #|2027-04-20 17:15: closed until 2031-05-29 17:15
   #|2026-10-18 18:15: closed until 2030-11-26 18:15
-  #|> We, 24/7 "call us"; 00:30-09:00,05:00-(sunset+01:59) open; Sa[-1] +5 days
+  #|> We; 24/7 "call us"; 00:30-09:00,05:00-(sunset+01:59) open; Sa[-1] +5 days
   #|2024-02-29 12:00: open until 2024-03-01 00:00, closed until 2024-03-01 00:30, open until 2024-03-01 20:59
   #|2024-12-31 23:30: closed until 2025-01-01 00:30, open until 2025-01-01 20:59, closed until 2025-01-02 00:00
   #|2027-02-11 16:00: open until 2027-02-11 20:59, closed until 2027-02-12 00:30, open until 2027-02-12 20:59
@@ -678,11 +678,11 @@ let golden_data : String =
   #|2027-02-11 16:00: closed until 2031-03-22 16:00
   #|2027-04-20 17:15: closed until 2031-05-29 17:15
   #|2026-10-18 18:15: closed until 2030-11-26 18:15
-  #|> Mo-Th, Tu-Fr,Tu[2-4],We 21:30+, 05:00-26:00; Fr,Tu-Tu,PH 14:00-02:59,sunrise-05:00,15:00-09:59, 2026 We-Tu,Sa,Mo
+  #|> Mo-Th; Tu-Fr,Tu[2-4],We 21:30+, 05:00-26:00; Fr,Tu-Tu,PH 14:00-02:59,sunrise-05:00,15:00-09:59, 2026 We-Tu,Sa,Mo
   #|2024-02-29 12:00: open until 2024-03-01 00:00, closed until 2024-03-01 07:00, open until 2024-03-02 02:00
-  #|2024-12-31 23:30: open until 2025-01-03 00:00, closed until 2025-01-03 07:00, open until 2025-01-04 02:00
+  #|2024-12-31 23:30: open until 2025-01-02 02:00, closed until 2025-01-02 05:00, open until 2025-01-03 00:00
   #|2027-02-11 16:00: open until 2027-02-12 00:00, closed until 2027-02-12 07:00, open until 2027-02-13 02:00
-  #|2027-04-20 17:15: open until 2027-04-23 00:00, closed until 2027-04-23 07:00, open until 2027-04-24 02:00
+  #|2027-04-20 17:15: open until 2027-04-21 02:00, closed until 2027-04-21 05:00, open until 2027-04-22 02:00
   #|2026-10-18 18:15: open until 2027-01-01 00:00, closed until 2027-01-01 07:00, open until 2027-01-02 02:00
   #|> week 33-48 "按预约", Th-Su,Fr-We,SH 03:00-24:30 closed
   #|2024-02-29 12:00: closed until 2024-08-12 00:30, open "按预约" until 2024-08-12 03:00, closed until 2024-08-13 00:30
@@ -816,7 +816,7 @@ let golden_data : String =
   #|2027-02-11 16:00: closed "call us" until 2027-02-12 01:00, closed until 2027-02-12 03:00, closed "call us" until 2027-02-13 01:00
   #|2027-04-20 17:15: closed "call us" until 2027-04-21 01:00, closed until 2027-04-21 03:00, closed "call us" until 2027-04-22 01:00
   #|2026-10-18 18:15: closed "call us" until 2026-10-19 01:00, closed until 2026-10-19 03:00, closed "call us" until 2026-10-20 01:00
-  #|> Fr[1,3] +5 days,Mo[5] +5 days, 2021 Sep 14-Apr 28-Mo Su[2-4] +5 days
+  #|> Fr[1,3] +5 days,Mo[5] +5 days; 2021 Sep 14-Apr 28-Mo Su[2-4] +5 days
   #|2024-02-29 12:00: closed until 2024-03-06 00:00, open until 2024-03-07 00:00, closed until 2024-03-20 00:00
   #|2024-12-31 23:30: closed until 2025-01-04 00:00, open until 2025-01-05 00:00, closed until 2025-01-08 00:00
   #|2027-02-11 16:00: closed until 2027-02-24 00:00, open until 2027-02-25 00:00, closed until 2027-03-10 00:00
@@ -920,7 +920,7 @@ let golden_data : String =
   #|2027-02-11 16:00: closed until 2027-06-02 05:15, open until 2027-06-03 21:15, closed until 2027-06-06 15:15
   #|2027-04-20 17:15: closed until 2027-06-02 05:15, open until 2027-06-03 21:15, closed until 2027-06-06 15:15
   #|2026-10-18 18:15: open until 2026-10-20 09:30, closed until 2026-10-21 05:15, open until 2026-10-22 21:15
-  #|> 2024 Nov 27 Mo[2-4],Fr-Su,We-Su 15:00-08:59; 2020 Aug Mo-Mo, Feb,Nov-Feb Tu[2-4] +5 days "call us"
+  #|> 2024 Nov 27 Mo[2-4],Fr-Su,We-Su 15:00-08:59; 2020 Aug Mo-Mo; Feb,Nov-Feb Tu[2-4] +5 days "call us"
   #|2024-02-29 12:00: closed until 2024-11-17 00:00, open "call us" until 2024-11-18 00:00, closed until 2024-11-24 00:00
   #|2024-12-31 23:30: closed until 2025-01-19 00:00, open "call us" until 2025-01-20 00:00, closed until 2025-01-26 00:00
   #|2027-02-11 16:00: closed until 2027-02-14 00:00, open "call us" until 2027-02-15 00:00, closed until 2027-02-21 00:00
@@ -1100,12 +1100,12 @@ let golden_data : String =
   #|2027-02-11 16:00: closed until 2027-07-31 10:30, open until 2027-08-01 09:15, closed until 2027-08-14 10:30
   #|2027-04-20 17:15: closed until 2027-07-31 10:30, open until 2027-08-01 09:15, closed until 2027-08-14 10:30
   #|2026-10-18 18:15: closed until 2026-10-31 10:30, open until 2026-11-01 09:15, closed until 2026-11-14 10:30
-  #|> SH 08:15-06:15,12:59-11:15+,17:59-24:00; PH 10:59-10:30, easter-Dec 12,Apr 21-21 Su[-1],Tu-Su, 09:59-sunset,11:59-dusk,04:00-17:59
+  #|> SH 08:15-06:15,12:59-11:15+,17:59-24:00; PH 10:59-10:30, easter-Dec 12,Apr 21-21 Su[-1],Tu-Su; 09:59-sunset,11:59-dusk,04:00-17:59
   #|2024-02-29 12:00: open until 2024-02-29 20:00, closed until 2024-03-01 04:00, open until 2024-03-01 20:00
-  #|2024-12-31 23:30: closed until 2025-01-01 04:00, open until 2025-01-02 20:00, closed until 2025-01-03 04:00
+  #|2024-12-31 23:30: closed until 2025-01-01 04:00, open until 2025-01-01 20:00, closed until 2025-01-02 04:00
   #|2027-02-11 16:00: open until 2027-02-11 20:00, closed until 2027-02-12 04:00, open until 2027-02-12 20:00
-  #|2027-04-20 17:15: open until 2027-04-26 00:00, closed until 2027-04-26 04:00, open until 2027-04-26 20:00
-  #|2026-10-18 18:15: open until 2026-10-19 00:00, closed until 2026-10-19 04:00, open until 2026-10-19 20:00
+  #|2027-04-20 17:15: open until 2027-04-20 20:00, closed until 2027-04-21 04:00, open until 2027-04-21 20:00
+  #|2026-10-18 18:15: open until 2026-10-18 20:00, closed until 2026-10-19 04:00, open until 2026-10-19 20:00
   #|> Jun Tu[1]-Mar 14 Th[2-4] 15:00-17:15
   #|2024-02-29 12:00: closed until 2024-03-14 15:00, open until 2024-03-14 17:15, closed until 2024-06-13 15:00
   #|2024-12-31 23:30: closed until 2025-01-09 15:00, open until 2025-01-09 17:15, closed until 2025-01-16 15:00
@@ -1142,7 +1142,7 @@ let golden_data : String =
   #|2027-02-11 16:00: open until 2027-02-12 04:30, closed until 2027-02-12 13:59, open until 2027-02-13 04:30
   #|2027-04-20 17:15: open until 2027-04-21 04:30, closed until 2027-04-21 13:59, open until 2027-04-22 04:30
   #|2026-10-18 18:15: open until 2026-10-19 00:00, closed until 2026-10-19 15:30, open until 2026-10-20 04:59
-  #|> PH sunset-23:00,18:00-26:00 open; week 30, 15:00-26:15
+  #|> PH sunset-23:00,18:00-26:00 open; week 30; 15:00-26:15
   #|2024-02-29 12:00: closed until 2024-02-29 15:00, open until 2024-03-01 02:15, closed until 2024-03-01 15:00
   #|2024-12-31 23:30: open until 2025-01-01 02:15, closed until 2025-01-01 15:00, open until 2025-01-02 02:15
   #|2027-02-11 16:00: open until 2027-02-12 02:15, closed until 2027-02-12 15:00, open until 2027-02-13 02:15
@@ -1680,13 +1680,13 @@ let golden_data : String =
   #|2027-02-11 16:00: open until 2027-02-13 07:00, closed until 2027-02-18 01:59, open until 2027-02-20 07:00
   #|2027-04-20 17:15: closed until 2027-04-22 01:59, open until 2027-04-24 07:00, closed until 2027-04-29 01:59
   #|2026-10-18 18:15: open until 2026-11-08 00:00, closed until 2026-11-08 07:15, open until 2026-11-08 17:15
-  #|> Jan,Aug unknown; week 10-33 PH +5 days, 08:00-01:00; 14:30-24:59,22:30-21:30
+  #|> Jan,Aug unknown; week 10-33 PH +5 days; 08:00-01:00; 14:30-24:59,22:30-21:30
   #|2024-02-29 12:00: open until 2028-04-08 12:00
   #|2024-12-31 23:30: open until 2029-02-08 23:30
   #|2027-02-11 16:00: open until 2031-03-22 16:00
   #|2027-04-20 17:15: open until 2031-05-29 17:15
   #|2026-10-18 18:15: open until 2030-11-26 18:15
-  #|> 2021 Sa,SH, Nov 7-28 Tu-Fr,Fr[1,-1] -2 days,Mo-Mo 14:00-05:00 off; Su-Fr,Su[2-4],Mo-Sa 01:30-00:00; Jun 12-05,Jun 06:15-16:59+,17:30-13:59
+  #|> 2021 Sa,SH; Nov 7-28 Tu-Fr,Fr[1,-1] -2 days,Mo-Mo 14:00-05:00 off; Su-Fr,Su[2-4],Mo-Sa 01:30-00:00; Jun 12-05,Jun 06:15-16:59+,17:30-13:59
   #|2024-02-29 12:00: open until 2024-03-01 00:00, closed until 2024-03-01 01:30, open until 2024-03-02 00:00
   #|2024-12-31 23:30: open until 2025-01-01 00:00, closed until 2025-01-01 01:30, open until 2025-01-02 00:00
   #|2027-02-11 16:00: open until 2027-02-12 00:00, closed until 2027-02-12 01:30, open until 2027-02-13 00:00

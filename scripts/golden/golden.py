@@ -9,6 +9,7 @@ Needs Python 3 and Cargo. Do not commit the output of a large run.
 """
 
 import random
+import re
 import subprocess
 import sys
 from pathlib import Path
@@ -162,9 +163,15 @@ class Generator:
 
     def expression(self):
         # "||" is left out: see "Origin" in README.en.md.
-        result = self.rule()
+        rule = result = self.rule()
         for _ in range(self.pick([0, 0, 1, 1, 2, 3])):
-            result += self.pick(["; ", "; ", "; ", ", "]) + self.rule()
+            separator = self.pick(["; ", "; ", "; ", ", "])
+            if not re.search('[:"]|/7|off|closed|open|unknown', rule):
+                # The comma after "Sa" in "Sa, Su 10:00-17:00" is also read in
+                # another way.
+                separator = "; "
+            rule = self.rule()
+            result += separator + rule
         return result
 
     def moment(self):

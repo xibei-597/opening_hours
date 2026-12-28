@@ -236,7 +236,9 @@ fn Parser::warn_unless_capitalized(self : Parser, start : Int32) -> Unit {
 }
 
 ///|
-/// `item ("," item)*`
+/// `item ("," item)*`. With `allow_space`, spaces may follow the comma. This is
+/// for days: many people write "Sa, Su 10:00-17:00", whose first part would
+/// otherwise be a rule of its own that opens all day on Saturday.
 fn[T] Parser::comma_list(
   self : Parser,
   item : () -> T?,
@@ -709,7 +711,7 @@ fn Parser::week_range(self : Parser) -> WeekRange? {
 
 ///|
 fn Parser::monthday_selector(self : Parser) -> Array[MonthdayRange]? {
-  self.comma_list(() => self.monthday_range())
+  self.comma_list(() => self.monthday_range(), allow_space=true)
 }
 
 ///|
@@ -879,8 +881,10 @@ fn Parser::day_offset(self : Parser) -> Int32? {
 
 ///|
 fn Parser::weekday_selector(self : Parser) -> Array[WeekdayRange]? {
-  let holidays = () => self.comma_list(() => self.holiday())
-  let weekdays = () => self.comma_list(() => self.weekday_range())
+  let holidays = () => self.comma_list(() => self.holiday(), allow_space=true)
+  let weekdays = () => {
+    self.comma_list(() => self.weekday_range(), allow_space=true)
+  }
   let (first, others) = match holidays() {
     Some(ranges) => (ranges, weekdays)
     None =>
@@ -891,6 +895,7 @@ fn Parser::weekday_selector(self : Parser) -> Array[WeekdayRange]? {
   }
   if self.attempt(() => {
       guard self.token(",") || self.token(" ") else { return None }
+      self.skip_space()
       others()
     })
     is Some(ranges) {
