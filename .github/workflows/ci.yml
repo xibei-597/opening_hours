@@ -36,3 +36,18 @@ jobs:
         run: |
           moon info
           git diff --exit-code
+
+  windows:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install MoonBit
+        run: |
+          irm https://cli.moonbitlang.com/install/powershell.ps1 | iex
+          "$HOME\.moon\bin" | Out-File -FilePath $env:GITHUB_PATH -Append
+      - name: Test
+        run: moon test --target wasm,wasm-gc,js
+      - name: Example
+        run: moon run src/cmd/main -- "Mo-Fr 09:00-18:00; PH off" "2026-12-28 10:30" 2027-01-01
+      - name: Package
+        run: moon package --list
