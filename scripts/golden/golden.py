@@ -24,6 +24,7 @@ MONTHS = "Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec".split()
 class Generator:
     def __init__(self, seed):
         self.random = random.Random(seed)
+        self.overnight = True
 
     def maybe(self, probability):
         return self.random.random() < probability
@@ -48,6 +49,9 @@ class Generator:
         return f"({event}{self.pick('+-')}{self.clock(3)})"
 
     def span(self):
+        if not self.overnight:
+            start, end = sorted((self.clock(), self.clock()))
+            return f"{start}-{end if start < end else '24:00'}"
         start = self.time()
         if self.maybe(0.05):
             return start + "+"
@@ -162,7 +166,8 @@ class Generator:
         return " ".join(parts)
 
     def expression(self):
-        # "||" is left out: see "Origin" in README.en.md.
+        # "||" is left out, see "Origin" in README.en.md. The other differences
+        # listed there are avoided below.
         rule = result = self.rule()
         for _ in range(self.pick([0, 0, 1, 1, 2, 3])):
             separator = self.pick(["; ", "; ", "; ", ", "])
@@ -170,7 +175,11 @@ class Generator:
                 # The comma after "Sa" in "Sa, Su 10:00-17:00" is also read in
                 # another way.
                 separator = "; "
+            # What a rule after ";" does with the hours after midnight is one of
+            # the differences.
+            self.overnight = separator != "; "
             rule = self.rule()
+            self.overnight = True
             result += separator + rule
         return result
 

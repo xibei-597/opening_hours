@@ -35,12 +35,6 @@ priv struct Schedule {
 }
 
 ///|
-/// Only made of closed ranges without a comment.
-fn Schedule::says_nothing(self : Schedule) -> Bool {
-  self.ranges.all(range => range.is_plain_closed())
-}
-
-///|
 fn Schedule::without_plain_closed(self : Schedule) -> Schedule {
   { ranges: self.ranges.filter(range => !range.is_plain_closed()), }
 }

@@ -8,370 +8,356 @@ let golden_data : String =
   #|2027-02-11 16:00: closed until 2027-11-11 09:15, open until 2027-11-12 16:30, closed until 2028-11-11 09:15
   #|2027-04-20 17:15: closed until 2027-11-11 09:15, open until 2027-11-12 16:30, closed until 2028-11-11 09:15
   #|2026-10-18 18:15: closed until 2026-11-11 09:15, open until 2026-11-12 16:30, closed until 2027-11-11 09:15
-  #|> Th (dawn-03:59)-09:59, 15:15-08:00+ off, 01:30-dawn, sunset-(dusk-03:30); 17:30-04:00 off
-  #|2024-02-29 12:00: open until 2024-02-29 16:30, closed until 2024-03-01 04:00, open until 2024-03-01 16:30
-  #|2024-12-31 23:30: closed until 2025-01-01 04:00, open until 2025-01-01 16:30, closed until 2025-01-02 04:00
-  #|2027-02-11 16:00: open until 2027-02-11 16:30, closed until 2027-02-12 04:00, open until 2027-02-12 16:30
-  #|2027-04-20 17:15: closed until 2027-04-21 04:00, open until 2027-04-21 16:30, closed until 2027-04-22 04:00
-  #|2026-10-18 18:15: closed until 2026-10-19 04:00, open until 2026-10-19 16:30, closed until 2026-10-20 04:00
-  #|> Sa 05:00-sunset; Jan 17 +2 days-May 15 Su-Tu,Th-Fr,SH 22:00-20:00+,01:15-15:00,16:00-12:30
-  #|2024-02-29 12:00: open until 2024-02-29 15:00, closed until 2024-02-29 16:00, open until 2024-03-02 00:00
-  #|2024-12-31 23:30: closed until 2025-01-04 05:00, open until 2025-01-04 19:00, closed until 2025-01-11 05:00
-  #|2027-02-11 16:00: open until 2027-02-13 00:00, closed until 2027-02-13 05:00, open until 2027-02-13 19:00
-  #|2027-04-20 17:15: open until 2027-04-21 20:00, closed until 2027-04-22 01:15, open until 2027-04-22 15:00
-  #|2026-10-18 18:15: closed until 2026-10-24 05:00, open until 2026-10-24 19:00, closed until 2026-10-31 05:00
-  #|> 15:15-25:30 "call us"; 21:59-19:30 open
-  #|2024-02-29 12:00: open until 2024-02-29 19:30, closed until 2024-02-29 21:59, open until 2024-03-01 19:30
-  #|2024-12-31 23:30: open until 2025-01-01 19:30, closed until 2025-01-01 21:59, open until 2025-01-02 19:30
-  #|2027-02-11 16:00: open until 2027-02-11 19:30, closed until 2027-02-11 21:59, open until 2027-02-12 19:30
-  #|2027-04-20 17:15: open until 2027-04-20 19:30, closed until 2027-04-20 21:59, open until 2027-04-21 19:30
-  #|2026-10-18 18:15: open until 2026-10-18 19:30, closed until 2026-10-18 21:59, open until 2026-10-19 19:30
-  #|> week 17-23/2 Sa closed; Jul-May PH 11:30-20:59+,19:00-21:00,21:30-sunset; We-Tu 03:00+
-  #|2024-02-29 12:00: open until 2024-03-01 00:00, closed until 2024-03-01 03:00, open until 2024-03-02 00:00
-  #|2024-12-31 23:30: open until 2025-01-01 00:00, closed until 2025-01-01 03:00, open until 2025-01-02 00:00
-  #|2027-02-11 16:00: open until 2027-02-12 00:00, closed until 2027-02-12 03:00, open until 2027-02-13 00:00
-  #|2027-04-20 17:15: open until 2027-04-21 00:00, closed until 2027-04-21 03:00, open until 2027-04-22 00:00
-  #|2026-10-18 18:15: open until 2026-10-19 00:00, closed until 2026-10-19 03:00, open until 2026-10-20 00:00
-  #|> Th[2-4],Mo[-2],Tu 13:30-20:59 "按预约"; Su-Tu
-  #|2024-02-29 12:00: closed until 2024-03-03 00:00, open until 2024-03-06 00:00, closed until 2024-03-10 00:00
-  #|2024-12-31 23:30: open until 2025-01-01 00:00, closed until 2025-01-05 00:00, open until 2025-01-08 00:00
-  #|2027-02-11 16:00: open "按预约" until 2027-02-11 20:59, closed until 2027-02-14 00:00, open until 2027-02-17 00:00
-  #|2027-04-20 17:15: open until 2027-04-21 00:00, closed until 2027-04-22 13:30, open "按预约" until 2027-04-22 20:59
-  #|2026-10-18 18:15: open until 2026-10-21 00:00, closed until 2026-10-22 13:30, open "按预约" until 2026-10-22 20:59
-  #|> 17:15-09:00,15:00-26:59 closed; week 02 12:15-(sunrise+00:00),08:30+,06:00-09:30
-  #|2024-02-29 12:00: closed until 2025-01-06 06:00, open until 2025-01-13 07:00, closed until 2026-01-05 06:00
-  #|2024-12-31 23:30: closed until 2025-01-06 06:00, open until 2025-01-13 07:00, closed until 2026-01-05 06:00
-  #|2027-02-11 16:00: closed until 2028-01-10 06:00, open until 2028-01-17 07:00, closed until 2029-01-08 06:00
-  #|2027-04-20 17:15: closed until 2028-01-10 06:00, open until 2028-01-17 07:00, closed until 2029-01-08 06:00
-  #|2026-10-18 18:15: closed until 2027-01-11 06:00, open until 2027-01-18 07:00, closed until 2028-01-10 06:00
-  #|> Mo 00:00-(dawn+02:30), 19:00-dusk, 08:59-15:15, Nov 8-Sep 18 05:00-22:30,18:15-18:00, May Sa[4]-Sep 23 Su,Su-Sa,Fr 01:15-17:30 closed, Jun 1-Sep 9+Su Mo-Mo (sunrise+02:00)-21:59
-  #|2024-02-29 12:00: open until 2024-05-25 01:15, closed until 2024-05-25 17:30, open until 2024-05-26 01:15
-  #|2024-12-31 23:30: open until 2025-05-24 01:15, closed until 2025-05-24 17:30, open until 2025-05-25 01:15
-  #|2027-02-11 16:00: open until 2027-05-22 01:15, closed until 2027-05-22 17:30, open until 2027-05-23 01:15
-  #|2027-04-20 17:15: open until 2027-05-22 01:15, closed until 2027-05-22 17:30, open until 2027-05-23 01:15
-  #|2026-10-18 18:15: closed until 2026-10-19 00:00, open until 2026-10-19 08:30, closed until 2026-10-19 08:59
-  #|> 10:59-10:30+ "按预约", Su 09:15-16:59,10:30-(sunrise-00:59),07:00-04:59 unknown
-  #|2024-02-29 12:00: open "按预约" until 2024-03-01 10:30, closed until 2024-03-01 10:59, open "按预约" until 2024-03-02 10:30
-  #|2024-12-31 23:30: open "按预约" until 2025-01-01 10:30, closed until 2025-01-01 10:59, open "按预约" until 2025-01-02 10:30
-  #|2027-02-11 16:00: open "按预约" until 2027-02-12 10:30, closed until 2027-02-12 10:59, open "按预约" until 2027-02-13 10:30
-  #|2027-04-20 17:15: open "按预约" until 2027-04-21 10:30, closed until 2027-04-21 10:59, open "按预约" until 2027-04-22 10:30
-  #|2026-10-18 18:15: unknown until 2026-10-19 06:01, open "按预约" until 2026-10-19 10:30, closed until 2026-10-19 10:59
-  #|> 06:00-04:00, 21:59-01:30, sunrise-04:15; Mo,Sa-Th 16:00-11:59; Sa[1,-1] (dusk-02:00)-14:59, 06:00-22:59, 06:15-dusk closed; Tu-Mo,Fr 19:59+ closed
-  #|2024-02-29 12:00: closed until 2024-02-29 16:00, open until 2024-02-29 19:59, closed until 2024-03-01 00:00
-  #|2024-12-31 23:30: closed until 2025-01-01 00:00, open until 2025-01-01 11:59, closed until 2025-01-01 16:00
-  #|2027-02-11 16:00: open until 2027-02-11 19:59, closed until 2027-02-12 00:00, open until 2027-02-12 04:15
-  #|2027-04-20 17:15: open until 2027-04-20 19:59, closed until 2027-04-21 00:00, open until 2027-04-21 11:59
-  #|2026-10-18 18:15: open until 2026-10-18 19:59, closed until 2026-10-19 00:00, open until 2026-10-19 11:59
-  #|> Feb-Sep Mo-Fr off, 2023 Jan-May 23:30-15:00,sunrise-13:00,14:00-18:15, 18:00-05:59,06:59-12:00; dawn-17:00 closed "按预约"
-  #|2024-02-29 12:00: closed "按预约" until 2024-02-29 17:00, closed until 2024-03-01 06:00, closed "按预约" until 2024-03-01 17:00
-  #|2024-12-31 23:30: closed until 2025-01-01 06:00, closed "按预约" until 2025-01-01 17:00, closed until 2025-01-02 06:00
-  #|2027-02-11 16:00: closed "按预约" until 2027-02-11 17:00, closed until 2027-02-12 06:00, closed "按预约" until 2027-02-12 17:00
-  #|2027-04-20 17:15: closed until 2027-04-21 06:00, closed "按预约" until 2027-04-21 17:00, closed until 2027-04-22 06:00
-  #|2026-10-18 18:15: closed until 2026-10-19 06:00, closed "按预约" until 2026-10-19 17:00, closed until 2026-10-20 06:00
-  #|> 02:00-00:30, 08:00-05:59
+  #|> Th (dawn-03:59)-09:59, 15:15-08:00+ off, 01:30-dawn, sunset-(dusk-03:30); 17:30-19:00 unknown
+  #|2024-02-29 12:00: closed until 2024-02-29 17:30, unknown until 2024-02-29 19:00, closed until 2024-03-01 17:30
+  #|2024-12-31 23:30: closed until 2025-01-01 17:30, unknown until 2025-01-01 19:00, closed until 2025-01-02 17:30
+  #|2027-02-11 16:00: closed until 2027-02-11 17:30, unknown until 2027-02-11 19:00, closed until 2027-02-12 17:30
+  #|2027-04-20 17:15: closed until 2027-04-20 17:30, unknown until 2027-04-20 19:00, closed until 2027-04-21 17:30
+  #|2026-10-18 18:15: unknown until 2026-10-18 19:00, closed until 2026-10-19 17:30, unknown until 2026-10-19 19:00
+  #|> 15:59-22:59 closed
+  #|2024-02-29 12:00: closed until 2028-04-08 12:00
+  #|2024-12-31 23:30: closed until 2029-02-08 23:30
+  #|2027-02-11 16:00: closed until 2031-03-22 16:00
+  #|2027-04-20 17:15: closed until 2031-05-29 17:15
+  #|2026-10-18 18:15: closed until 2030-11-26 18:15
+  #|> 2024 Feb 13 week 23 21:30-(dusk+01:59),10:15-02:59,05:00-dawn
+  #|2024-02-29 12:00: closed until 2028-04-08 12:00
+  #|2024-12-31 23:30: closed until 2029-02-08 23:30
+  #|2027-02-11 16:00: closed until 2031-03-22 16:00
+  #|2027-04-20 17:15: closed until 2031-05-29 17:15
+  #|2026-10-18 18:15: closed until 2030-11-26 18:15
+  #|> 13:59-09:00; 00:00-06:00 closed
+  #|2024-02-29 12:00: closed until 2024-02-29 13:59, open until 2024-03-01 00:00, closed until 2024-03-01 06:00
+  #|2024-12-31 23:30: open until 2025-01-01 00:00, closed until 2025-01-01 06:00, open until 2025-01-01 09:00
+  #|2027-02-11 16:00: open until 2027-02-12 00:00, closed until 2027-02-12 06:00, open until 2027-02-12 09:00
+  #|2027-04-20 17:15: open until 2027-04-21 00:00, closed until 2027-04-21 06:00, open until 2027-04-21 09:00
+  #|2026-10-18 18:15: open until 2026-10-19 00:00, closed until 2026-10-19 06:00, open until 2026-10-19 09:00
+  #|> Sa-Fr; Mar 4-26 11:00-20:00; May We[2] 11:30-14:59,01:15-20:59,06:59-10:59; We,PH +1 day 09:15-23:00 off
+  #|2024-02-29 12:00: open until 2024-03-04 00:00, closed until 2024-03-04 11:00, open until 2024-03-04 20:00
+  #|2024-12-31 23:30: open until 2025-01-01 09:15, closed until 2025-01-01 23:00, open until 2025-01-02 09:15
+  #|2027-02-11 16:00: open until 2027-02-17 09:15, closed until 2027-02-17 23:00, open until 2027-02-24 09:15
+  #|2027-04-20 17:15: open until 2027-04-21 09:15, closed until 2027-04-21 23:00, open until 2027-04-28 09:15
+  #|2026-10-18 18:15: open until 2026-10-21 09:15, closed until 2026-10-21 23:00, open until 2026-10-28 09:15
+  #|> PH 20:30+,11:15-13:00,00:59-08:00; week 12
+  #|2024-02-29 12:00: closed until 2024-03-18 00:00, open until 2024-03-25 00:00, closed until 2024-03-29 00:59
+  #|2024-12-31 23:30: closed until 2025-01-01 00:59, open until 2025-01-01 08:00, closed until 2025-01-01 11:15
+  #|2027-02-11 16:00: closed until 2027-03-22 00:00, open until 2027-03-29 00:00, closed until 2028-03-20 00:00
+  #|2027-04-20 17:15: closed until 2028-03-20 00:00, open until 2028-03-27 00:00, closed until 2029-03-19 00:00
+  #|2026-10-18 18:15: closed until 2027-03-22 00:00, open until 2027-03-29 00:00, closed until 2028-03-20 00:00
+  #|> 2023 Nov 17-Jul 23 Tu[5],Th-Fr unknown; week 23-49/4 closed
+  #|2024-02-29 12:00: unknown until 2024-03-02 00:00, closed until 2024-03-07 00:00, unknown until 2024-03-09 00:00
+  #|2024-12-31 23:30: closed until 2029-02-08 23:30
+  #|2027-02-11 16:00: closed until 2031-03-22 16:00
+  #|2027-04-20 17:15: closed until 2031-05-29 17:15
+  #|2026-10-18 18:15: closed until 2030-11-26 18:15
+  #|> easter-Dec 19,Jul 18-17; 2025 May 12-Dec Su[1]+Su,Sep 6 -3 days-easter Sa-Sa "按预约"; Dec 3-May 21 07:30-21:15, 02:00-18:30, 02:15-09:30, 14:00-sunset
+  #|2024-02-29 12:00: open until 2024-02-29 21:15, closed until 2024-03-01 02:00, open until 2024-03-01 21:15
+  #|2024-12-31 23:30: closed until 2025-01-01 02:00, open until 2025-01-01 21:15, closed until 2025-01-02 02:00
+  #|2027-02-11 16:00: open until 2027-02-11 21:15, closed until 2027-02-12 02:00, open until 2027-02-12 21:15
+  #|2027-04-20 17:15: open until 2027-04-20 21:15, closed until 2027-04-21 02:00, open until 2027-04-21 21:15
+  #|2026-10-18 18:15: open until 2026-10-24 00:00, open "按预约" until 2026-10-25 00:00, open until 2026-10-31 00:00
+  #|> 2025 Aug Tu[2],Th[-2] +1 day 10:00-sunrise
+  #|2024-02-29 12:00: closed until 2025-08-12 10:00, open until 2025-08-13 07:00, closed until 2025-08-22 10:00
+  #|2024-12-31 23:30: closed until 2025-08-12 10:00, open until 2025-08-13 07:00, closed until 2025-08-22 10:00
+  #|2027-02-11 16:00: closed until 2031-03-22 16:00
+  #|2027-04-20 17:15: closed until 2031-05-29 17:15
+  #|2026-10-18 18:15: closed until 2030-11-26 18:15
+  #|> Aug 28 +2 days-Jan 25,Jun 1-Sep 9+Su Mo-Mo (sunrise+02:00)-21:59; 10:30-10:59
+  #|2024-02-29 12:00: closed until 2024-03-01 10:30, open until 2024-03-01 10:59, closed until 2024-03-02 10:30
+  #|2024-12-31 23:30: closed until 2025-01-01 10:30, open until 2025-01-01 10:59, closed until 2025-01-02 10:30
+  #|2027-02-11 16:00: closed until 2027-02-12 10:30, open until 2027-02-12 10:59, closed until 2027-02-13 10:30
+  #|2027-04-20 17:15: closed until 2027-04-21 10:30, open until 2027-04-21 10:59, closed until 2027-04-22 10:30
+  #|2026-10-18 18:15: closed until 2026-10-19 10:30, open until 2026-10-19 10:59, closed until 2026-10-20 10:30
+  #|> Su[1,-1],Fr-Su 01:15-20:59; week 36-41; week 16-29 04:59-08:15
+  #|2024-02-29 12:00: closed until 2024-03-01 01:15, open until 2024-03-01 20:59, closed until 2024-03-02 01:15
+  #|2024-12-31 23:30: closed until 2025-01-03 01:15, open until 2025-01-03 20:59, closed until 2025-01-04 01:15
+  #|2027-02-11 16:00: closed until 2027-02-12 01:15, open until 2027-02-12 20:59, closed until 2027-02-13 01:15
+  #|2027-04-20 17:15: closed until 2027-04-21 04:59, open until 2027-04-21 08:15, closed until 2027-04-22 04:59
+  #|2026-10-18 18:15: open until 2026-10-18 20:59, closed until 2026-10-23 01:15, open until 2026-10-23 20:59
+  #|> 04:59-01:30; 00:30-15:59,07:59-11:59,02:15-21:15; 2025+ Tu[2] +1 day 05:00-07:15
+  #|2024-02-29 12:00: open until 2024-02-29 21:15, closed until 2024-03-01 00:30, open until 2024-03-01 21:15
+  #|2024-12-31 23:30: closed until 2025-01-01 00:30, open until 2025-01-01 21:15, closed until 2025-01-02 00:30
+  #|2027-02-11 16:00: open until 2027-02-11 21:15, closed until 2027-02-12 00:30, open until 2027-02-12 21:15
+  #|2027-04-20 17:15: open until 2027-04-20 21:15, closed until 2027-04-21 00:30, open until 2027-04-21 21:15
+  #|2026-10-18 18:15: open until 2026-10-18 21:15, closed until 2026-10-19 00:30, open until 2026-10-19 21:15
+  #|> dusk-03:00,22:00-13:00
+  #|2024-02-29 12:00: open until 2024-02-29 13:00, closed until 2024-02-29 20:00, open until 2024-03-01 13:00
+  #|2024-12-31 23:30: open until 2025-01-01 13:00, closed until 2025-01-01 20:00, open until 2025-01-02 13:00
+  #|2027-02-11 16:00: closed until 2027-02-11 20:00, open until 2027-02-12 13:00, closed until 2027-02-12 20:00
+  #|2027-04-20 17:15: closed until 2027-04-20 20:00, open until 2027-04-21 13:00, closed until 2027-04-21 20:00
+  #|2026-10-18 18:15: closed until 2026-10-18 20:00, open until 2026-10-19 13:00, closed until 2026-10-19 20:00
+  #|> Th-We
   #|2024-02-29 12:00: open until 2028-04-08 12:00
   #|2024-12-31 23:30: open until 2029-02-08 23:30
   #|2027-02-11 16:00: open until 2031-03-22 16:00
   #|2027-04-20 17:15: open until 2031-05-29 17:15
   #|2026-10-18 18:15: open until 2030-11-26 18:15
-  #|> week 03 07:00-10:15,05:15-23:00,16:00-22:00
-  #|2024-02-29 12:00: closed until 2025-01-13 05:15, open until 2025-01-13 23:00, closed until 2025-01-14 05:15
-  #|2024-12-31 23:30: closed until 2025-01-13 05:15, open until 2025-01-13 23:00, closed until 2025-01-14 05:15
-  #|2027-02-11 16:00: closed until 2028-01-17 05:15, open until 2028-01-17 23:00, closed until 2028-01-18 05:15
-  #|2027-04-20 17:15: closed until 2028-01-17 05:15, open until 2028-01-17 23:00, closed until 2028-01-18 05:15
-  #|2026-10-18 18:15: closed until 2027-01-18 05:15, open until 2027-01-18 23:00, closed until 2027-01-19 05:15
-  #|> Sep 12,Apr 4-May 20-Mo 00:30-14:59,05:59-dusk,09:00-14:59
-  #|2024-02-29 12:00: closed until 2024-04-04 00:30, open until 2024-04-04 20:00, closed until 2024-04-05 00:30
-  #|2024-12-31 23:30: closed until 2025-04-04 00:30, open until 2025-04-04 20:00, closed until 2025-04-05 00:30
-  #|2027-02-11 16:00: closed until 2027-04-04 00:30, open until 2027-04-04 20:00, closed until 2027-04-05 00:30
+  #|> 08:00-26:59,sunset-16:15,20:59-17:00 "按预约"
+  #|2024-02-29 12:00: open "按预约" until 2028-04-08 12:00
+  #|2024-12-31 23:30: open "按预约" until 2029-02-08 23:30
+  #|2027-02-11 16:00: open "按预约" until 2031-03-22 16:00
+  #|2027-04-20 17:15: open "按预约" until 2031-05-29 17:15
+  #|2026-10-18 18:15: open "按预约" until 2030-11-26 18:15
+  #|> 2027 Dec 28-2025 Apr 11 +2 days Th-Tu,Th-Tu off, Sep-Apr,Oct week 39-52 18:00-25:00
+  #|2024-02-29 12:00: closed until 2024-09-23 18:00, open until 2024-09-24 01:00, closed until 2024-09-24 18:00
+  #|2024-12-31 23:30: closed until 2025-09-22 18:00, open until 2025-09-23 01:00, closed until 2025-09-23 18:00
+  #|2027-02-11 16:00: closed until 2027-09-27 18:00, open until 2027-09-28 01:00, closed until 2027-09-28 18:00
+  #|2027-04-20 17:15: closed until 2027-09-27 18:00, open until 2027-09-28 01:00, closed until 2027-09-28 18:00
+  #|2026-10-18 18:15: open until 2026-10-19 01:00, closed until 2026-10-19 18:00, open until 2026-10-20 01:00
+  #|> 2022+ week 11; 01:30-06:15
+  #|2024-02-29 12:00: closed until 2024-03-01 01:30, open until 2024-03-01 06:15, closed until 2024-03-02 01:30
+  #|2024-12-31 23:30: closed until 2025-01-01 01:30, open until 2025-01-01 06:15, closed until 2025-01-02 01:30
+  #|2027-02-11 16:00: closed until 2027-02-12 01:30, open until 2027-02-12 06:15, closed until 2027-02-13 01:30
+  #|2027-04-20 17:15: closed until 2027-04-21 01:30, open until 2027-04-21 06:15, closed until 2027-04-22 01:30
+  #|2026-10-18 18:15: closed until 2026-10-19 01:30, open until 2026-10-19 06:15, closed until 2026-10-20 01:30
+  #|> 2020 2027 Apr 16-2024 Aug 3,Nov-Aug Fr-Su sunrise+ open; Tu-Mo,Mo,Th 10:59-11:00,00:30-23:59,07:00-12:00 off; 03:00-21:15, 05:59-16:15, 03:00-04:00
+  #|2024-02-29 12:00: open until 2024-02-29 21:15, closed until 2024-03-01 03:00, open until 2024-03-01 21:15
+  #|2024-12-31 23:30: closed until 2025-01-01 03:00, open until 2025-01-01 21:15, closed until 2025-01-02 03:00
+  #|2027-02-11 16:00: open until 2027-02-11 21:15, closed until 2027-02-12 03:00, open until 2027-02-12 21:15
+  #|2027-04-20 17:15: open until 2027-04-20 21:15, closed until 2027-04-21 03:00, open until 2027-04-21 21:15
+  #|2026-10-18 18:15: open until 2026-10-18 21:15, closed until 2026-10-19 03:00, open until 2026-10-19 21:15
+  #|> Mo-Mo 02:15-14:30 off; 05:00-07:30,04:59-07:15 closed
+  #|2024-02-29 12:00: closed until 2028-04-08 12:00
+  #|2024-12-31 23:30: closed until 2029-02-08 23:30
+  #|2027-02-11 16:00: closed until 2031-03-22 16:00
+  #|2027-04-20 17:15: closed until 2031-05-29 17:15
+  #|2026-10-18 18:15: closed until 2030-11-26 18:15
+  #|> Th[2-4],Mo-Sa 13:59-(dusk-00:59)
+  #|2024-02-29 12:00: closed until 2024-02-29 13:59, open until 2024-02-29 19:01, closed until 2024-03-01 13:59
+  #|2024-12-31 23:30: closed until 2025-01-01 13:59, open until 2025-01-01 19:01, closed until 2025-01-02 13:59
+  #|2027-02-11 16:00: open until 2027-02-11 19:01, closed until 2027-02-12 13:59, open until 2027-02-12 19:01
+  #|2027-04-20 17:15: open until 2027-04-20 19:01, closed until 2027-04-21 13:59, open until 2027-04-21 19:01
+  #|2026-10-18 18:15: closed until 2026-10-19 13:59, open until 2026-10-19 19:01, closed until 2026-10-20 13:59
+  #|> 11:15-16:15,(sunset+03:30)-00:00,19:15-13:59
+  #|2024-02-29 12:00: open until 2024-02-29 16:15, closed until 2024-02-29 19:15, open until 2024-03-01 16:15
+  #|2024-12-31 23:30: open until 2025-01-01 16:15, closed until 2025-01-01 19:15, open until 2025-01-02 16:15
+  #|2027-02-11 16:00: open until 2027-02-11 16:15, closed until 2027-02-11 19:15, open until 2027-02-12 16:15
+  #|2027-04-20 17:15: closed until 2027-04-20 19:15, open until 2027-04-21 16:15, closed until 2027-04-21 19:15
+  #|2026-10-18 18:15: closed until 2026-10-18 19:15, open until 2026-10-19 16:15, closed until 2026-10-19 19:15
+  #|> We-We; Tu[2],Tu[1,-1] -2 days,Mo
+  #|2024-02-29 12:00: closed until 2024-03-03 00:00, open until 2024-03-05 00:00, closed until 2024-03-06 00:00
+  #|2024-12-31 23:30: closed until 2025-01-01 00:00, open until 2025-01-02 00:00, closed until 2025-01-05 00:00
+  #|2027-02-11 16:00: closed until 2027-02-15 00:00, open until 2027-02-16 00:00, closed until 2027-02-17 00:00
+  #|2027-04-20 17:15: closed until 2027-04-21 00:00, open until 2027-04-22 00:00, closed until 2027-04-25 00:00
+  #|2026-10-18 18:15: closed until 2026-10-19 00:00, open until 2026-10-20 00:00, closed until 2026-10-21 00:00
+  #|> easter +2 days,Jan Fr[2-4] +1 day 04:59-24:15
+  #|2024-02-29 12:00: closed until 2025-01-11 04:59, open until 2025-01-12 00:15, closed until 2025-01-18 04:59
+  #|2024-12-31 23:30: closed until 2025-01-11 04:59, open until 2025-01-12 00:15, closed until 2025-01-18 04:59
+  #|2027-02-11 16:00: closed until 2028-01-15 04:59, open until 2028-01-16 00:15, closed until 2028-01-22 04:59
+  #|2027-04-20 17:15: closed until 2028-01-15 04:59, open until 2028-01-16 00:15, closed until 2028-01-22 04:59
+  #|2026-10-18 18:15: closed until 2027-01-09 04:59, open until 2027-01-10 00:15, closed until 2027-01-16 04:59
+  #|> Su[-1] +5 days,Mo-Fr 13:30-dusk,08:30-00:00,10:00-13:59 closed, Jun 26 Fr-Mo,We,Fr-Su 12:30-sunset
+  #|2024-02-29 12:00: closed until 2024-06-26 12:30, open until 2024-06-26 19:00, closed until 2026-06-26 12:30
+  #|2024-12-31 23:30: closed until 2026-06-26 12:30, open until 2026-06-26 19:00, closed until 2027-06-26 12:30
+  #|2027-02-11 16:00: closed until 2027-06-26 12:30, open until 2027-06-26 19:00, closed until 2028-06-26 12:30
+  #|2027-04-20 17:15: closed until 2027-06-26 12:30, open until 2027-06-26 19:00, closed until 2028-06-26 12:30
+  #|2026-10-18 18:15: closed until 2027-06-26 12:30, open until 2027-06-26 19:00, closed until 2028-06-26 12:30
+  #|> Mo[-2] (dawn-00:00)-23:00, 2024 Mo,Fr-Th,Th 09:00-08:15; week 26-28 Tu[2-4] 03:59-17:59 open
+  #|2024-02-29 12:00: open until 2024-03-01 08:15, closed until 2024-03-01 09:00, open until 2024-03-02 08:15
+  #|2024-12-31 23:30: open until 2025-01-01 08:15, closed until 2025-01-20 06:00, open until 2025-01-20 23:00
+  #|2027-02-11 16:00: closed until 2027-02-15 06:00, open until 2027-02-15 23:00, closed until 2027-03-22 06:00
+  #|2027-04-20 17:15: closed until 2027-05-24 06:00, open until 2027-05-24 23:00, closed until 2027-06-21 06:00
+  #|2026-10-18 18:15: closed until 2026-10-19 06:00, open until 2026-10-19 23:00, closed until 2026-11-23 06:00
+  #|> Th-We,Th-We dusk-09:59+
+  #|2024-02-29 12:00: closed until 2024-02-29 20:00, open until 2024-03-01 09:59, closed until 2024-03-01 20:00
+  #|2024-12-31 23:30: open until 2025-01-01 09:59, closed until 2025-01-01 20:00, open until 2025-01-02 09:59
+  #|2027-02-11 16:00: closed until 2027-02-11 20:00, open until 2027-02-12 09:59, closed until 2027-02-12 20:00
+  #|2027-04-20 17:15: closed until 2027-04-20 20:00, open until 2027-04-21 09:59, closed until 2027-04-21 20:00
+  #|2026-10-18 18:15: closed until 2026-10-18 20:00, open until 2026-10-19 09:59, closed until 2026-10-19 20:00
+  #|> Su-Sa,PH,SH; 02:00-20:00,00:30-17:00
+  #|2024-02-29 12:00: open until 2024-02-29 20:00, closed until 2024-03-01 00:30, open until 2024-03-01 20:00
+  #|2024-12-31 23:30: closed until 2025-01-01 00:30, open until 2025-01-01 20:00, closed until 2025-01-02 00:30
+  #|2027-02-11 16:00: open until 2027-02-11 20:00, closed until 2027-02-12 00:30, open until 2027-02-12 20:00
   #|2027-04-20 17:15: open until 2027-04-20 20:00, closed until 2027-04-21 00:30, open until 2027-04-21 20:00
-  #|2026-10-18 18:15: closed until 2027-04-04 00:30, open until 2027-04-04 20:00, closed until 2027-04-05 00:30
-  #|> 2026 Aug 25 +2 days 09:30-17:00, (sunset-01:30)-12:00, 12:00-17:59; Tu-Th,Sa,Mo-Fr 16:30-07:59
-  #|2024-02-29 12:00: closed until 2024-02-29 16:30, open until 2024-03-01 07:59, closed until 2024-03-01 16:30
-  #|2024-12-31 23:30: open until 2025-01-01 07:59, closed until 2025-01-01 16:30, open until 2025-01-02 07:59
-  #|2027-02-11 16:00: closed until 2027-02-11 16:30, open until 2027-02-12 07:59, closed until 2027-02-12 16:30
-  #|2027-04-20 17:15: open until 2027-04-21 07:59, closed until 2027-04-21 16:30, open until 2027-04-22 07:59
-  #|2026-10-18 18:15: closed until 2026-10-19 16:30, open until 2026-10-20 07:59, closed until 2026-10-20 16:30
-  #|> 13:15-sunrise
-  #|2024-02-29 12:00: closed until 2024-02-29 13:15, open until 2024-03-01 07:00, closed until 2024-03-01 13:15
-  #|2024-12-31 23:30: open until 2025-01-01 07:00, closed until 2025-01-01 13:15, open until 2025-01-02 07:00
-  #|2027-02-11 16:00: open until 2027-02-12 07:00, closed until 2027-02-12 13:15, open until 2027-02-13 07:00
-  #|2027-04-20 17:15: open until 2027-04-21 07:00, closed until 2027-04-21 13:15, open until 2027-04-22 07:00
-  #|2026-10-18 18:15: open until 2026-10-19 07:00, closed until 2026-10-19 13:15, open until 2026-10-20 07:00
-  #|> Fr-Mo
-  #|2024-02-29 12:00: closed until 2024-03-01 00:00, open until 2024-03-05 00:00, closed until 2024-03-08 00:00
-  #|2024-12-31 23:30: closed until 2025-01-03 00:00, open until 2025-01-07 00:00, closed until 2025-01-10 00:00
-  #|2027-02-11 16:00: closed until 2027-02-12 00:00, open until 2027-02-16 00:00, closed until 2027-02-19 00:00
-  #|2027-04-20 17:15: closed until 2027-04-23 00:00, open until 2027-04-27 00:00, closed until 2027-04-30 00:00
-  #|2026-10-18 18:15: open until 2026-10-20 00:00, closed until 2026-10-23 00:00, open until 2026-10-27 00:00
-  #|> Mo[2] closed, 02:30-03:59,04:00+,02:15-11:00; 2024 May 9 20:00-10:15; Su,Sa[1,-1],Fr-We
-  #|2024-02-29 12:00: open until 2024-03-07 00:00, closed until 2024-03-07 02:15, open until 2024-03-14 00:00
-  #|2024-12-31 23:30: open until 2025-01-02 00:00, closed until 2025-01-02 02:15, open until 2025-01-09 00:00
-  #|2027-02-11 16:00: open until 2027-02-18 00:00, closed until 2027-02-18 02:15, open until 2027-02-25 00:00
-  #|2027-04-20 17:15: open until 2027-04-22 00:00, closed until 2027-04-22 02:15, open until 2027-04-29 00:00
-  #|2026-10-18 18:15: open until 2026-10-22 00:00, closed until 2026-10-22 02:15, open until 2026-10-29 00:00
-  #|> 2023+ 13:59-03:30 unknown; Mo,Th-Mo 17:00-08:15 "call us"; 17:59-04:00
-  #|2024-02-29 12:00: closed until 2024-02-29 17:59, open until 2024-03-01 04:00, closed until 2024-03-01 17:59
-  #|2024-12-31 23:30: open until 2025-01-01 04:00, closed until 2025-01-01 17:59, open until 2025-01-02 04:00
-  #|2027-02-11 16:00: closed until 2027-02-11 17:59, open until 2027-02-12 04:00, closed until 2027-02-12 17:59
-  #|2027-04-20 17:15: closed until 2027-04-20 17:59, open until 2027-04-21 04:00, closed until 2027-04-21 17:59
-  #|2026-10-18 18:15: open until 2026-10-19 04:00, closed until 2026-10-19 17:59, open until 2026-10-20 04:00
-  #|> 17:00-13:30; PH +1 day
-  #|2024-02-29 12:00: open until 2024-02-29 13:30, closed until 2024-02-29 17:00, open until 2024-03-01 13:30
-  #|2024-12-31 23:30: open until 2025-01-01 13:30, closed until 2025-01-01 17:00, open until 2025-01-03 13:30
-  #|2027-02-11 16:00: closed until 2027-02-11 17:00, open until 2027-02-12 13:30, closed until 2027-02-12 17:00
-  #|2027-04-20 17:15: open until 2027-04-21 13:30, closed until 2027-04-21 17:00, open until 2027-04-22 13:30
-  #|2026-10-18 18:15: open until 2026-10-19 13:30, closed until 2026-10-19 17:00, open until 2026-10-20 13:30
-  #|> 2021-2028 Mar Mo[-1],Jan-Feb 08:00-26:59
-  #|2024-02-29 12:00: open until 2024-03-01 02:59, closed until 2024-03-25 08:00, open until 2024-03-26 02:59
-  #|2024-12-31 23:30: closed until 2025-01-01 08:00, open until 2025-01-02 02:59, closed until 2025-01-02 08:00
-  #|2027-02-11 16:00: open until 2027-02-12 02:59, closed until 2027-02-12 08:00, open until 2027-02-13 02:59
-  #|2027-04-20 17:15: closed until 2028-01-01 08:00, open until 2028-01-02 02:59, closed until 2028-01-02 08:00
-  #|2026-10-18 18:15: closed until 2027-01-01 08:00, open until 2027-01-02 02:59, closed until 2027-01-02 08:00
-  #|> Apr 7 We-Su "按预约"
-  #|2024-02-29 12:00: closed until 2024-04-07 00:00, open "按预约" until 2024-04-08 00:00, closed until 2027-04-07 00:00
-  #|2024-12-31 23:30: closed until 2027-04-07 00:00, open "按预约" until 2027-04-08 00:00, closed until 2028-04-07 00:00
-  #|2027-02-11 16:00: closed until 2027-04-07 00:00, open "按预约" until 2027-04-08 00:00, closed until 2028-04-07 00:00
-  #|2027-04-20 17:15: closed until 2028-04-07 00:00, open "按预约" until 2028-04-08 00:00, closed until 2029-04-07 00:00
-  #|2026-10-18 18:15: closed until 2027-04-07 00:00, open "按预约" until 2027-04-08 00:00, closed until 2028-04-07 00:00
-  #|> Su-Sa,PH,SH; 06:00-10:00+, 03:30-13:30 "按预约"
-  #|2024-02-29 12:00: open "按预约" until 2024-02-29 13:30, closed until 2024-03-01 03:30, open "按预约" until 2024-03-01 13:30
-  #|2024-12-31 23:30: closed until 2025-01-01 03:30, open "按预约" until 2025-01-01 13:30, closed until 2025-01-02 03:30
-  #|2027-02-11 16:00: closed until 2027-02-12 03:30, open "按预约" until 2027-02-12 13:30, closed until 2027-02-13 03:30
-  #|2027-04-20 17:15: closed until 2027-04-21 03:30, open "按预约" until 2027-04-21 13:30, closed until 2027-04-22 03:30
-  #|2026-10-18 18:15: closed until 2026-10-19 03:30, open "按预约" until 2026-10-19 13:30, closed until 2026-10-20 03:30
-  #|> We[5] +1 day,Su-Mo 21:00-04:15 closed
-  #|2024-02-29 12:00: closed until 2028-04-08 12:00
-  #|2024-12-31 23:30: closed until 2029-02-08 23:30
-  #|2027-02-11 16:00: closed until 2031-03-22 16:00
-  #|2027-04-20 17:15: closed until 2031-05-29 17:15
-  #|2026-10-18 18:15: closed until 2030-11-26 18:15
-  #|> 2023 Sep-Dec Sa 13:30-13:00, 06:30-07:00, We-Su
-  #|2024-02-29 12:00: open until 2024-03-04 00:00, closed until 2024-03-06 00:00, open until 2024-03-11 00:00
-  #|2024-12-31 23:30: closed until 2025-01-01 00:00, open until 2025-01-06 00:00, closed until 2025-01-08 00:00
-  #|2027-02-11 16:00: open until 2027-02-15 00:00, closed until 2027-02-17 00:00, open until 2027-02-22 00:00
-  #|2027-04-20 17:15: closed until 2027-04-21 00:00, open until 2027-04-26 00:00, closed until 2027-04-28 00:00
-  #|2026-10-18 18:15: open until 2026-10-19 00:00, closed until 2026-10-21 00:00, open until 2026-10-26 00:00
-  #|> 08:00-04:00; 24/7
+  #|2026-10-18 18:15: open until 2026-10-18 20:00, closed until 2026-10-19 00:30, open until 2026-10-19 20:00
+  #|> 11:59-(dusk+02:30),(sunset+00:15)-20:59+,21:15-20:30
   #|2024-02-29 12:00: open until 2028-04-08 12:00
   #|2024-12-31 23:30: open until 2029-02-08 23:30
   #|2027-02-11 16:00: open until 2031-03-22 16:00
   #|2027-04-20 17:15: open until 2031-05-29 17:15
   #|2026-10-18 18:15: open until 2030-11-26 18:15
-  #|> Tu 05:15-12:59 "call us"
-  #|2024-02-29 12:00: closed until 2024-03-05 05:15, open "call us" until 2024-03-05 12:59, closed until 2024-03-12 05:15
-  #|2024-12-31 23:30: closed until 2025-01-07 05:15, open "call us" until 2025-01-07 12:59, closed until 2025-01-14 05:15
-  #|2027-02-11 16:00: closed until 2027-02-16 05:15, open "call us" until 2027-02-16 12:59, closed until 2027-02-23 05:15
-  #|2027-04-20 17:15: closed until 2027-04-27 05:15, open "call us" until 2027-04-27 12:59, closed until 2027-05-04 05:15
-  #|2026-10-18 18:15: closed until 2026-10-20 05:15, open "call us" until 2026-10-20 12:59, closed until 2026-10-27 05:15
-  #|> 2025+ 2023 Apr-Jan 14:00-16:15 open, 2024 easter -3 days PH,PH 14:00-10:30,01:00-14:00 unknown
+  #|> 2027 Jul-Mar,Apr Tu[-1]-May 14 We-Su,Fr[1,-1],Sa 06:30-07:00; 14:30-22:00
+  #|2024-02-29 12:00: closed until 2024-02-29 14:30, open until 2024-02-29 22:00, closed until 2024-03-01 14:30
+  #|2024-12-31 23:30: closed until 2025-01-01 14:30, open until 2025-01-01 22:00, closed until 2025-01-02 14:30
+  #|2027-02-11 16:00: open until 2027-02-11 22:00, closed until 2027-02-12 14:30, open until 2027-02-12 22:00
+  #|2027-04-20 17:15: open until 2027-04-20 22:00, closed until 2027-04-21 14:30, open until 2027-04-21 22:00
+  #|2026-10-18 18:15: open until 2026-10-18 22:00, closed until 2026-10-19 14:30, open until 2026-10-19 22:00
+  #|> Apr-Mar,Apr 9+Su-Jan 22 16:00-25:30,02:59-22:00 "call us"; 2023 Apr-Jan 01:30-14:00, sunset-05:00 "按预约"; 2020
+  #|2024-02-29 12:00: open "call us" until 2024-03-01 01:30, closed until 2024-03-01 02:59, open "call us" until 2024-03-02 01:30
+  #|2024-12-31 23:30: open "call us" until 2025-01-01 01:30, closed until 2025-01-01 02:59, open "call us" until 2025-01-02 01:30
+  #|2027-02-11 16:00: open "call us" until 2027-02-12 01:30, closed until 2027-02-12 02:59, open "call us" until 2027-02-13 01:30
+  #|2027-04-20 17:15: open "call us" until 2027-04-21 01:30, closed until 2027-04-21 02:59, open "call us" until 2027-04-22 01:30
+  #|2026-10-18 18:15: open "call us" until 2026-10-19 01:30, closed until 2026-10-19 02:59, open "call us" until 2026-10-20 01:30
+  #|> Mo-Fr 14:15+ unknown; Jan-Aug,Feb 17-Sep Tu[1]+Su 15:00-21:15; Su-Fr,We,SH 08:59-23:00; Tu-Fr 05:00-16:00,04:00-22:30,00:30-04:15
+  #|2024-02-29 12:00: open until 2024-02-29 22:30, closed until 2024-03-01 00:30, open until 2024-03-01 22:30
+  #|2024-12-31 23:30: closed until 2025-01-01 00:30, open until 2025-01-01 22:30, closed until 2025-01-02 00:30
+  #|2027-02-11 16:00: open until 2027-02-11 22:30, closed until 2027-02-12 00:30, open until 2027-02-12 22:30
+  #|2027-04-20 17:15: open until 2027-04-20 22:30, closed until 2027-04-21 00:30, open until 2027-04-21 22:30
+  #|2026-10-18 18:15: open until 2026-10-18 23:00, closed until 2026-10-19 08:59, open until 2026-10-19 23:00
+  #|> 20:00-21:59; 23:00-23:15
+  #|2024-02-29 12:00: closed until 2024-02-29 23:00, open until 2024-02-29 23:15, closed until 2024-03-01 23:00
+  #|2024-12-31 23:30: closed until 2025-01-01 23:00, open until 2025-01-01 23:15, closed until 2025-01-02 23:00
+  #|2027-02-11 16:00: closed until 2027-02-11 23:00, open until 2027-02-11 23:15, closed until 2027-02-12 23:00
+  #|2027-04-20 17:15: closed until 2027-04-20 23:00, open until 2027-04-20 23:15, closed until 2027-04-21 23:00
+  #|2026-10-18 18:15: closed until 2026-10-18 23:00, open until 2026-10-18 23:15, closed until 2026-10-19 23:00
+  #|> 03:00-11:15,05:00-24:59,sunrise-12:30; week 13-44/4; 2025 Jan 20 -3 days-2027 easter Mo,PH,SH 03:30-05:00 open; 00:59-03:59 unknown
+  #|2024-02-29 12:00: closed until 2024-03-01 00:59, unknown until 2024-03-01 03:59, closed until 2024-03-02 00:59
+  #|2024-12-31 23:30: closed until 2025-01-01 00:59, unknown until 2025-01-01 03:59, closed until 2025-01-02 00:59
+  #|2027-02-11 16:00: closed until 2027-02-12 00:59, unknown until 2027-02-12 03:59, closed until 2027-02-13 00:59
+  #|2027-04-20 17:15: closed until 2027-04-21 00:59, unknown until 2027-04-21 03:59, closed until 2027-04-22 00:59
+  #|2026-10-18 18:15: closed until 2026-10-19 00:59, unknown until 2026-10-19 03:59, closed until 2026-10-20 00:59
+  #|> 2023 Mar 6 closed
+  #|2024-02-29 12:00: closed until 2028-04-08 12:00
+  #|2024-12-31 23:30: closed until 2029-02-08 23:30
+  #|2027-02-11 16:00: closed until 2031-03-22 16:00
+  #|2027-04-20 17:15: closed until 2031-05-29 17:15
+  #|2026-10-18 18:15: closed until 2030-11-26 18:15
+  #|> We,Tu[1,3] +1 day 04:30-08:00 off, Mo-Sa,Mo-We,PH dawn+; Mo-Fr,Fr,We-We 07:15-09:00,05:00-10:15,04:15-17:00 closed, Th-Fr,Mo-Sa
+  #|2024-02-29 12:00: open until 2024-03-03 00:00, closed until 2024-03-04 00:00, open until 2024-03-10 00:00
+  #|2024-12-31 23:30: open until 2025-01-05 00:00, closed until 2025-01-06 00:00, open until 2025-01-12 00:00
+  #|2027-02-11 16:00: open until 2027-02-14 00:00, closed until 2027-02-15 00:00, open until 2027-02-21 00:00
+  #|2027-04-20 17:15: open until 2027-04-25 00:00, closed until 2027-04-26 00:00, open until 2027-05-02 00:00
+  #|2026-10-18 18:15: closed until 2026-10-19 00:00, open until 2026-10-25 00:00, closed until 2026-10-26 00:00
+  #|> Sa[1,-1],PH; 2022 2026 Mar Th[-1],Sa
   #|error
-  #|> 19:00-02:00; week 53 closed; Feb 13 +2 days 06:30-08:00 closed, 21:59-16:00
-  #|2024-02-29 12:00: open until 2024-02-29 16:00, closed until 2024-02-29 19:00, open until 2024-03-01 16:00
-  #|2024-12-31 23:30: open until 2025-01-01 16:00, closed until 2025-01-01 19:00, open until 2025-01-02 16:00
-  #|2027-02-11 16:00: closed until 2027-02-11 19:00, open until 2027-02-12 16:00, closed until 2027-02-12 19:00
-  #|2027-04-20 17:15: closed until 2027-04-20 19:00, open until 2027-04-21 16:00, closed until 2027-04-21 19:00
-  #|2026-10-18 18:15: closed until 2026-10-18 19:00, open until 2026-10-19 16:00, closed until 2026-10-19 19:00
-  #|> 24/7
+  #|> 2027-2032 Mo-Th 05:00-26:00, 09:30-21:15
+  #|2024-02-29 12:00: closed until 2027-01-04 05:00, open until 2027-01-05 02:00, closed until 2027-01-05 05:00
+  #|2024-12-31 23:30: closed until 2027-01-04 05:00, open until 2027-01-05 02:00, closed until 2027-01-05 05:00
+  #|2027-02-11 16:00: open until 2027-02-12 02:00, closed until 2027-02-15 05:00, open until 2027-02-16 02:00
+  #|2027-04-20 17:15: open until 2027-04-21 02:00, closed until 2027-04-21 05:00, open until 2027-04-22 02:00
+  #|2026-10-18 18:15: closed until 2027-01-04 05:00, open until 2027-01-05 02:00, closed until 2027-01-05 05:00
+  #|> 2026 Sep
+  #|2024-02-29 12:00: closed until 2026-09-01 00:00, open until 2026-10-01 00:00, closed until 2028-04-08 12:00
+  #|2024-12-31 23:30: closed until 2026-09-01 00:00, open until 2026-10-01 00:00, closed until 2029-02-08 23:30
+  #|2027-02-11 16:00: closed until 2031-03-22 16:00
+  #|2027-04-20 17:15: closed until 2031-05-29 17:15
+  #|2026-10-18 18:15: closed until 2030-11-26 18:15
+  #|> 21:00-20:59,01:15-10:15, 02:00-24:30; May 18-Feb 7 week 51-52 Su-Tu; PH 08:30-22:30
+  #|2024-02-29 12:00: open until 2024-03-29 00:00, closed until 2024-03-29 08:30, open until 2024-03-29 22:30
+  #|2024-12-31 23:30: open until 2025-01-01 00:00, closed until 2025-01-01 08:30, open until 2025-01-01 22:30
+  #|2027-02-11 16:00: open until 2031-03-22 16:00
+  #|2027-04-20 17:15: open until 2031-05-29 17:15
+  #|2026-10-18 18:15: open until 2030-11-26 18:15
+  #|> 05:30-01:59 closed; 2026 Apr 21-2026 Feb 14 -3 days 09:30-23:59, 00:30-18:30 "按预约"; 10:15-17:30
+  #|2024-02-29 12:00: open until 2024-02-29 17:30, closed until 2024-03-01 10:15, open until 2024-03-01 17:30
+  #|2024-12-31 23:30: closed until 2025-01-01 10:15, open until 2025-01-01 17:30, closed until 2025-01-02 10:15
+  #|2027-02-11 16:00: open until 2027-02-11 17:30, closed until 2027-02-12 10:15, open until 2027-02-12 17:30
+  #|2027-04-20 17:15: open until 2027-04-20 17:30, closed until 2027-04-21 10:15, open until 2027-04-21 17:30
+  #|2026-10-18 18:15: closed until 2026-10-19 10:15, open until 2026-10-19 17:30, closed until 2026-10-20 10:15
+  #|> 2026 Jan 14+Su Fr-Sa,Tu[2-4],SH (sunrise-02:15)-21:59 closed; week 28-30 We-Th,PH +1 day; 16:00-23:15
+  #|2024-02-29 12:00: closed until 2024-02-29 16:00, open until 2024-02-29 23:15, closed until 2024-03-01 16:00
+  #|2024-12-31 23:30: closed until 2025-01-01 16:00, open until 2025-01-01 23:15, closed until 2025-01-02 16:00
+  #|2027-02-11 16:00: open until 2027-02-11 23:15, closed until 2027-02-12 16:00, open until 2027-02-12 23:15
+  #|2027-04-20 17:15: open until 2027-04-20 23:15, closed until 2027-04-21 16:00, open until 2027-04-21 23:15
+  #|2026-10-18 18:15: open until 2026-10-18 23:15, closed until 2026-10-19 16:00, open until 2026-10-19 23:15
+  #|> Mo,PH 04:30-05:30 unknown, Mo,Th-Fr,Sa 13:00-24:30,23:15-23:15; week 29-37 01:00-04:00 off; 2027 easter +2 days open
+  #|2024-02-29 12:00: closed until 2024-02-29 13:00, open until 2024-03-03 23:15, closed until 2024-03-04 04:30
+  #|2024-12-31 23:30: closed until 2025-01-01 04:30, unknown until 2025-01-01 05:30, closed until 2025-01-02 13:00
+  #|2027-02-11 16:00: open until 2027-02-14 23:15, closed until 2027-02-15 04:30, unknown until 2027-02-15 05:30
+  #|2027-04-20 17:15: open until 2027-04-20 23:15, closed until 2027-04-22 13:00, open until 2027-04-25 23:15
+  #|2026-10-18 18:15: open until 2026-10-18 23:15, closed until 2026-10-19 04:30, unknown until 2026-10-19 05:30
+  #|> 2021-2030/3 14:00-08:30,sunset-18:00,06:15-25:30
+  #|2024-02-29 12:00: open until 2025-01-01 18:00, closed until 2027-01-01 06:15, open until 2028-01-01 18:00
+  #|2024-12-31 23:30: open until 2025-01-01 18:00, closed until 2027-01-01 06:15, open until 2028-01-01 18:00
+  #|2027-02-11 16:00: open until 2028-01-01 18:00, closed until 2030-01-01 06:15, open until 2031-01-01 18:00
+  #|2027-04-20 17:15: open until 2028-01-01 18:00, closed until 2030-01-01 06:15, open until 2031-01-01 18:00
+  #|2026-10-18 18:15: closed until 2027-01-01 06:15, open until 2028-01-01 18:00, closed until 2030-01-01 06:15
+  #|> Aug 16-Dec We[4] 13:30-26:00; We-Su,Su-Su; Mar 1,Feb 27-Mo-Dec 13
+  #|2024-02-29 12:00: open until 2024-12-16 02:00, closed until 2024-12-16 13:30, open until 2024-12-17 02:00
+  #|2024-12-31 23:30: closed until 2025-01-01 00:00, open until 2025-01-06 00:00, closed until 2025-01-08 00:00
+  #|2027-02-11 16:00: open until 2027-02-15 00:00, closed until 2027-02-17 00:00, open until 2027-12-14 02:00
+  #|2027-04-20 17:15: open until 2027-12-14 02:00, closed until 2027-12-14 13:30, open until 2027-12-20 02:00
+  #|2026-10-18 18:15: open until 2026-12-14 02:00, closed until 2026-12-14 13:30, open until 2026-12-15 02:00
+  #|> week 31 18:30-02:59,20:00-12:30; SH 16:59-19:00; 03:59-04:00,10:00-14:30; Jun,Oct 21-Mar 20 -3 days week 03-51 14:00-22:59 closed
+  #|2024-02-29 12:00: open until 2024-02-29 14:00, closed until 2024-03-01 03:59, open until 2024-03-01 04:00
+  #|2024-12-31 23:30: closed until 2025-01-01 03:59, open until 2025-01-01 04:00, closed until 2025-01-01 10:00
+  #|2027-02-11 16:00: closed until 2027-02-12 03:59, open until 2027-02-12 04:00, closed until 2027-02-12 10:00
+  #|2027-04-20 17:15: closed until 2027-04-21 03:59, open until 2027-04-21 04:00, closed until 2027-04-21 10:00
+  #|2026-10-18 18:15: closed until 2026-10-19 03:59, open until 2026-10-19 04:00, closed until 2026-10-19 10:00
+  #|> week 32-48 Su 21:15-07:59; Fr-Th
   #|2024-02-29 12:00: open until 2028-04-08 12:00
   #|2024-12-31 23:30: open until 2029-02-08 23:30
   #|2027-02-11 16:00: open until 2031-03-22 16:00
   #|2027-04-20 17:15: open until 2031-05-29 17:15
   #|2026-10-18 18:15: open until 2030-11-26 18:15
-  #|> week 44-53 Fr-Fr,Th-Mo,PH 17:00-23:00, 01:59-18:15,06:59-14:00+, Jun 2 01:15-(dusk-00:00); 03:30-02:00,00:00-03:30,22:00-04:59 unknown
-  #|2024-02-29 12:00: unknown until 2028-04-08 12:00
-  #|2024-12-31 23:30: unknown until 2029-02-08 23:30
-  #|2027-02-11 16:00: unknown until 2031-03-22 16:00
-  #|2027-04-20 17:15: unknown until 2031-05-29 17:15
-  #|2026-10-18 18:15: unknown until 2030-11-26 18:15
-  #|> 2027 Feb-Nov,Feb Tu[2]-Dec 26 -3 days 12:00-09:00,22:30-04:15,02:00-dusk, week 24 13:00-07:00, 21:59-15:15 unknown
-  #|2024-02-29 12:00: closed until 2024-06-10 13:00, unknown until 2024-06-17 15:15, closed until 2025-06-09 13:00
-  #|2024-12-31 23:30: closed until 2025-06-09 13:00, unknown until 2025-06-16 15:15, closed until 2026-06-08 13:00
-  #|2027-02-11 16:00: open until 2027-06-14 13:00, unknown until 2027-06-21 15:15, open until 2027-12-24 09:00
-  #|2027-04-20 17:15: open until 2027-06-14 13:00, unknown until 2027-06-21 15:15, open until 2027-12-24 09:00
-  #|2026-10-18 18:15: closed until 2027-02-01 02:00, open until 2027-06-14 13:00, unknown until 2027-06-21 15:15
-  #|> 00:30-04:15, easter PH +5 days
-  #|2024-02-29 12:00: closed until 2024-03-01 00:30, open until 2024-03-01 04:15, closed until 2024-03-02 00:30
-  #|2024-12-31 23:30: closed until 2025-01-01 00:30, open until 2025-01-01 04:15, closed until 2025-01-02 00:30
-  #|2027-02-11 16:00: closed until 2027-02-12 00:30, open until 2027-02-12 04:15, closed until 2027-02-13 00:30
-  #|2027-04-20 17:15: closed until 2027-04-21 00:30, open until 2027-04-21 04:15, closed until 2027-04-22 00:30
-  #|2026-10-18 18:15: closed until 2026-10-19 00:30, open until 2026-10-19 04:15, closed until 2026-10-20 00:30
-  #|> Fr 00:00-04:00, 00:00-19:00; 08:15-06:00, 22:15-05:00
-  #|2024-02-29 12:00: open until 2024-03-01 06:00, closed until 2024-03-01 08:15, open until 2024-03-02 06:00
-  #|2024-12-31 23:30: open until 2025-01-01 06:00, closed until 2025-01-01 08:15, open until 2025-01-02 06:00
-  #|2027-02-11 16:00: open until 2027-02-12 06:00, closed until 2027-02-12 08:15, open until 2027-02-13 06:00
-  #|2027-04-20 17:15: open until 2027-04-21 06:00, closed until 2027-04-21 08:15, open until 2027-04-22 06:00
-  #|2026-10-18 18:15: open until 2026-10-19 06:00, closed until 2026-10-19 08:15, open until 2026-10-20 06:00
-  #|> 20:30-18:59+, 05:00-12:59
-  #|2024-02-29 12:00: open until 2024-02-29 18:59, closed until 2024-02-29 20:30, open until 2024-03-01 18:59
-  #|2024-12-31 23:30: open until 2025-01-01 18:59, closed until 2025-01-01 20:30, open until 2025-01-02 18:59
-  #|2027-02-11 16:00: open until 2027-02-11 18:59, closed until 2027-02-11 20:30, open until 2027-02-12 18:59
-  #|2027-04-20 17:15: open until 2027-04-20 18:59, closed until 2027-04-20 20:30, open until 2027-04-21 18:59
-  #|2026-10-18 18:15: open until 2026-10-18 18:59, closed until 2026-10-18 20:30, open until 2026-10-19 18:59
-  #|> 2023-2026/2 (sunrise-01:59)-05:30
-  #|2024-02-29 12:00: closed until 2025-01-01 05:01, open until 2025-01-01 05:30, closed until 2025-01-02 05:01
-  #|2024-12-31 23:30: closed until 2025-01-01 05:01, open until 2025-01-01 05:30, closed until 2025-01-02 05:01
-  #|2027-02-11 16:00: closed until 2031-03-22 16:00
-  #|2027-04-20 17:15: closed until 2031-05-29 17:15
-  #|2026-10-18 18:15: closed until 2030-11-26 18:15
-  #|> Sa dawn-sunset; May 18-Feb 7 week 51-52 Su-Tu; PH 09:30-03:30 open; 2022 dawn-23:00
-  #|2024-02-29 12:00: closed until 2024-03-02 06:00, open until 2024-03-02 19:00, closed until 2024-03-09 06:00
-  #|2024-12-31 23:30: closed until 2025-01-01 09:30, open until 2025-01-02 03:30, closed until 2025-01-04 06:00
-  #|2027-02-11 16:00: closed until 2027-02-13 06:00, open until 2027-02-13 19:00, closed until 2027-02-20 06:00
-  #|2027-04-20 17:15: closed until 2027-04-24 06:00, open until 2027-04-24 19:00, closed until 2027-05-01 06:00
-  #|2026-10-18 18:15: closed until 2026-10-24 06:00, open until 2026-10-24 19:00, closed until 2026-10-31 06:00
-  #|> Aug,Feb 14-17 23:59+,19:59+, Th,We,PH +5 days 06:30-13:59
-  #|2024-02-29 12:00: open until 2024-02-29 13:59, closed until 2024-03-06 06:30, open until 2024-03-06 13:59
-  #|2024-12-31 23:30: closed until 2025-01-01 06:30, open until 2025-01-01 13:59, closed until 2025-01-02 06:30
-  #|2027-02-11 16:00: closed until 2027-02-14 19:59, open until 2027-02-15 00:00, closed until 2027-02-15 19:59
-  #|2027-04-20 17:15: closed until 2027-04-21 06:30, open until 2027-04-21 13:59, closed until 2027-04-22 06:30
-  #|2026-10-18 18:15: closed until 2026-10-21 06:30, open until 2026-10-21 13:59, closed until 2026-10-22 06:30
-  #|> 2026 Feb 9-2026 Aug 15 02:59+, 22:30-02:00 "按预约"; (dusk+00:15)-14:59; easter -3 days-Sep 11 Sa 21:15-12:59,18:59-21:00
-  #|2024-02-29 12:00: open until 2024-02-29 14:59, closed until 2024-02-29 20:15, open until 2024-03-01 14:59
-  #|2024-12-31 23:30: open until 2025-01-01 14:59, closed until 2025-01-01 20:15, open until 2025-01-02 14:59
-  #|2027-02-11 16:00: closed until 2027-02-11 20:15, open until 2027-02-12 14:59, closed until 2027-02-12 20:15
-  #|2027-04-20 17:15: closed until 2027-04-20 20:15, open until 2027-04-21 14:59, closed until 2027-04-21 20:15
-  #|2026-10-18 18:15: closed until 2026-10-18 20:15, open until 2026-10-19 14:59, closed until 2026-10-19 20:15
-  #|> 06:15-23:15
-  #|2024-02-29 12:00: open until 2024-02-29 23:15, closed until 2024-03-01 06:15, open until 2024-03-01 23:15
-  #|2024-12-31 23:30: closed until 2025-01-01 06:15, open until 2025-01-01 23:15, closed until 2025-01-02 06:15
-  #|2027-02-11 16:00: open until 2027-02-11 23:15, closed until 2027-02-12 06:15, open until 2027-02-12 23:15
-  #|2027-04-20 17:15: open until 2027-04-20 23:15, closed until 2027-04-21 06:15, open until 2027-04-21 23:15
-  #|2026-10-18 18:15: open until 2026-10-18 23:15, closed until 2026-10-19 06:15, open until 2026-10-19 23:15
-  #|> week 29-37 06:00+
-  #|2024-02-29 12:00: closed until 2024-07-15 06:00, open until 2024-07-16 00:00, closed until 2024-07-16 06:00
-  #|2024-12-31 23:30: closed until 2025-07-14 06:00, open until 2025-07-15 00:00, closed until 2025-07-15 06:00
-  #|2027-02-11 16:00: closed until 2027-07-19 06:00, open until 2027-07-20 00:00, closed until 2027-07-20 06:00
-  #|2027-04-20 17:15: closed until 2027-07-19 06:00, open until 2027-07-20 00:00, closed until 2027-07-20 06:00
-  #|2026-10-18 18:15: closed until 2027-07-19 06:00, open until 2027-07-20 00:00, closed until 2027-07-20 06:00
-  #|> Aug-Aug 18:00+ off
+  #|> Sep 25 Mo-Th,SH 03:30-20:30 open; 2021+; Mo[1,-1] 01:00-12:59,12:15-12:30; Sa,Tu,PH 01:00-13:15,07:15-13:59,10:30-23:15
+  #|2024-02-29 12:00: open until 2024-03-02 00:00, closed until 2024-03-02 01:00, open until 2024-03-02 23:15
+  #|2024-12-31 23:30: closed until 2025-01-01 01:00, open until 2025-01-01 23:15, closed until 2025-01-02 00:00
+  #|2027-02-11 16:00: open until 2027-02-13 00:00, closed until 2027-02-13 01:00, open until 2027-02-13 23:15
+  #|2027-04-20 17:15: open until 2027-04-20 23:15, closed until 2027-04-21 00:00, open until 2027-04-24 00:00
+  #|2026-10-18 18:15: open until 2026-10-20 00:00, closed until 2026-10-20 01:00, open until 2026-10-20 23:15
+  #|> Apr,Apr 1 SH 15:59-09:00; week 33 13:15-14:00
+  #|2024-02-29 12:00: closed until 2024-08-12 13:15, open until 2024-08-12 14:00, closed until 2024-08-13 13:15
+  #|2024-12-31 23:30: closed until 2025-08-11 13:15, open until 2025-08-11 14:00, closed until 2025-08-12 13:15
+  #|2027-02-11 16:00: closed until 2027-08-16 13:15, open until 2027-08-16 14:00, closed until 2027-08-17 13:15
+  #|2027-04-20 17:15: closed until 2027-08-16 13:15, open until 2027-08-16 14:00, closed until 2027-08-17 13:15
+  #|2026-10-18 18:15: closed until 2027-08-16 13:15, open until 2027-08-16 14:00, closed until 2027-08-17 13:15
+  #|> 14:30-13:00,01:00-dusk closed, Su-Mo,Sa-We
+  #|2024-02-29 12:00: closed until 2024-03-02 00:00, open until 2024-03-07 00:00, closed until 2024-03-09 00:00
+  #|2024-12-31 23:30: open until 2025-01-02 00:00, closed until 2025-01-04 00:00, open until 2025-01-09 00:00
+  #|2027-02-11 16:00: closed until 2027-02-13 00:00, open until 2027-02-18 00:00, closed until 2027-02-20 00:00
+  #|2027-04-20 17:15: open until 2027-04-22 00:00, closed until 2027-04-24 00:00, open until 2027-04-29 00:00
+  #|2026-10-18 18:15: open until 2026-10-22 00:00, closed until 2026-10-24 00:00, open until 2026-10-29 00:00
+  #|> 12:00-20:59+, 03:59-17:00; May 10-Jun 6,Jul 8-18 Mo[1,-1] +1 day,PH open; 05:00-12:00, 05:00-09:59
+  #|2024-02-29 12:00: closed until 2024-03-01 05:00, open until 2024-03-01 12:00, closed until 2024-03-02 05:00
+  #|2024-12-31 23:30: closed until 2025-01-01 05:00, open until 2025-01-01 12:00, closed until 2025-01-02 05:00
+  #|2027-02-11 16:00: closed until 2027-02-12 05:00, open until 2027-02-12 12:00, closed until 2027-02-13 05:00
+  #|2027-04-20 17:15: closed until 2027-04-21 05:00, open until 2027-04-21 12:00, closed until 2027-04-22 05:00
+  #|2026-10-18 18:15: closed until 2026-10-19 05:00, open until 2026-10-19 12:00, closed until 2026-10-20 05:00
+  #|> 24/7, Tu-Tu,Sa[5] 02:59-08:00; 05:00-22:15; easter+ Su,We,Fr-Fr 00:59-01:00
+  #|2024-02-29 12:00: open until 2024-02-29 22:15, closed until 2024-03-01 05:00, open until 2024-03-01 22:15
+  #|2024-12-31 23:30: closed until 2025-01-01 05:00, open until 2025-01-01 22:15, closed until 2025-01-02 05:00
+  #|2027-02-11 16:00: open until 2027-02-11 22:15, closed until 2027-02-12 05:00, open until 2027-02-12 22:15
+  #|2027-04-20 17:15: open until 2027-04-20 22:15, closed until 2027-04-21 00:59, open until 2027-04-21 01:00
+  #|2026-10-18 18:15: closed until 2026-10-19 05:00, open until 2026-10-19 22:15, closed until 2026-10-20 05:00
+  #|> 2023
   #|2024-02-29 12:00: closed until 2028-04-08 12:00
   #|2024-12-31 23:30: closed until 2029-02-08 23:30
   #|2027-02-11 16:00: closed until 2031-03-22 16:00
   #|2027-04-20 17:15: closed until 2031-05-29 17:15
   #|2026-10-18 18:15: closed until 2030-11-26 18:15
-  #|> Su; Jul-Jul,May 16 Tu[1,3] dusk-08:30, 09:00-13:30, 06:00-06:30 unknown; Th,PH 04:30-25:30, 02:00-22:15; 12:30-00:30
-  #|2024-02-29 12:00: closed until 2024-02-29 12:30, open until 2024-03-01 00:30, closed until 2024-03-01 12:30
-  #|2024-12-31 23:30: open until 2025-01-01 00:30, closed until 2025-01-01 12:30, open until 2025-01-02 00:30
-  #|2027-02-11 16:00: open until 2027-02-12 00:30, closed until 2027-02-12 12:30, open until 2027-02-13 00:30
-  #|2027-04-20 17:15: open until 2027-04-21 00:30, closed until 2027-04-21 12:30, open until 2027-04-22 00:30
-  #|2026-10-18 18:15: open until 2026-10-19 00:30, closed until 2026-10-19 12:30, open until 2026-10-20 00:30
-  #|> 24/7 closed "call us", 2025 Sep 8-Jul We[-1]+Su Fr[1,3] 18:00-19:00
-  #|2024-02-29 12:00: closed "call us" until 2025-09-19 18:00, open until 2025-09-19 19:00, closed "call us" until 2025-10-03 18:00
-  #|2024-12-31 23:30: closed "call us" until 2025-09-19 18:00, open until 2025-09-19 19:00, closed "call us" until 2025-10-03 18:00
-  #|2027-02-11 16:00: closed "call us" until 2031-03-22 16:00
-  #|2027-04-20 17:15: closed "call us" until 2031-05-29 17:15
-  #|2026-10-18 18:15: closed "call us" until 2030-11-26 18:15
-  #|> We[2],Su 06:59-17:00
-  #|2024-02-29 12:00: closed until 2024-03-03 06:59, open until 2024-03-03 17:00, closed until 2024-03-10 06:59
-  #|2024-12-31 23:30: closed until 2025-01-05 06:59, open until 2025-01-05 17:00, closed until 2025-01-08 06:59
-  #|2027-02-11 16:00: closed until 2027-02-14 06:59, open until 2027-02-14 17:00, closed until 2027-02-21 06:59
-  #|2027-04-20 17:15: closed until 2027-04-25 06:59, open until 2027-04-25 17:00, closed until 2027-05-02 06:59
-  #|2026-10-18 18:15: closed until 2026-10-25 06:59, open until 2026-10-25 17:00, closed until 2026-11-01 06:59
-  #|> week 16 16:15-03:59 closed
-  #|2024-02-29 12:00: closed until 2028-04-08 12:00
-  #|2024-12-31 23:30: closed until 2029-02-08 23:30
-  #|2027-02-11 16:00: closed until 2031-03-22 16:00
-  #|2027-04-20 17:15: closed until 2031-05-29 17:15
-  #|2026-10-18 18:15: closed until 2030-11-26 18:15
-  #|> 07:15+,06:00-17:15; Mo[1] 12:00-05:30
-  #|2024-02-29 12:00: open until 2024-03-01 00:00, closed until 2024-03-01 06:00, open until 2024-03-02 00:00
-  #|2024-12-31 23:30: open until 2025-01-01 00:00, closed until 2025-01-01 06:00, open until 2025-01-02 00:00
-  #|2027-02-11 16:00: open until 2027-02-12 00:00, closed until 2027-02-12 06:00, open until 2027-02-13 00:00
-  #|2027-04-20 17:15: open until 2027-04-21 00:00, closed until 2027-04-21 06:00, open until 2027-04-22 00:00
-  #|2026-10-18 18:15: open until 2026-10-19 00:00, closed until 2026-10-19 06:00, open until 2026-10-20 00:00
-  #|> dawn-16:59 unknown
-  #|2024-02-29 12:00: unknown until 2024-02-29 16:59, closed until 2024-03-01 06:00, unknown until 2024-03-01 16:59
-  #|2024-12-31 23:30: closed until 2025-01-01 06:00, unknown until 2025-01-01 16:59, closed until 2025-01-02 06:00
-  #|2027-02-11 16:00: unknown until 2027-02-11 16:59, closed until 2027-02-12 06:00, unknown until 2027-02-12 16:59
-  #|2027-04-20 17:15: closed until 2027-04-21 06:00, unknown until 2027-04-21 16:59, closed until 2027-04-22 06:00
-  #|2026-10-18 18:15: closed until 2026-10-19 06:00, unknown until 2026-10-19 16:59, closed until 2026-10-20 06:00
-  #|> 07:00-12:00; Sa-Su,Th,Sa 09:00-22:59 "按预约"
-  #|2024-02-29 12:00: open "按预约" until 2024-02-29 22:59, closed until 2024-03-01 07:00, open until 2024-03-01 12:00
-  #|2024-12-31 23:30: closed until 2025-01-01 07:00, open until 2025-01-01 12:00, closed until 2025-01-02 09:00
-  #|2027-02-11 16:00: open "按预约" until 2027-02-11 22:59, closed until 2027-02-12 07:00, open until 2027-02-12 12:00
-  #|2027-04-20 17:15: closed until 2027-04-21 07:00, open until 2027-04-21 12:00, closed until 2027-04-22 09:00
-  #|2026-10-18 18:15: open "按预约" until 2026-10-18 22:59, closed until 2026-10-19 07:00, open until 2026-10-19 12:00
-  #|> We[1,-1] -2 days 14:30-13:15; 2023 Mar 2-2025 Jun 7,Sep-Aug Sa 15:30-24:15,20:30-10:00
-  #|2024-02-29 12:00: closed until 2024-03-02 15:30, open until 2024-03-03 10:00, closed until 2024-03-04 14:30
-  #|2024-12-31 23:30: closed until 2025-01-04 15:30, open until 2025-01-05 10:00, closed until 2025-01-11 15:30
-  #|2027-02-11 16:00: closed until 2027-02-13 15:30, open until 2027-02-14 10:00, closed until 2027-02-20 15:30
-  #|2027-04-20 17:15: closed until 2027-04-24 15:30, open until 2027-04-25 10:00, closed until 2027-04-26 14:30
-  #|2026-10-18 18:15: closed until 2026-10-24 15:30, open until 2026-10-25 10:00, closed until 2026-10-26 14:30
-  #|> 2021 Th-Tu 13:59-(dusk+03:30),18:59-(dawn+03:59)
-  #|2024-02-29 12:00: closed until 2028-04-08 12:00
-  #|2024-12-31 23:30: closed until 2029-02-08 23:30
-  #|2027-02-11 16:00: closed until 2031-03-22 16:00
-  #|2027-04-20 17:15: closed until 2031-05-29 17:15
-  #|2026-10-18 18:15: closed until 2030-11-26 18:15
-  #|> week 17 17:00-(sunset+02:00),sunset-03:59,07:59-11:00, Fr-Mo,Sa-Tu,Sa 21:15-17:59, 23:30-17:30, 05:30-07:30; Fr-Tu 03:15-00:30
-  #|2024-02-29 12:00: closed until 2024-03-01 03:15, open until 2024-03-02 00:30, closed until 2024-03-02 03:15
-  #|2024-12-31 23:30: open until 2025-01-01 17:59, closed until 2025-01-03 03:15, open until 2025-01-04 00:30
-  #|2027-02-11 16:00: closed until 2027-02-12 03:15, open until 2027-02-13 00:30, closed until 2027-02-13 03:15
-  #|2027-04-20 17:15: open until 2027-04-21 17:59, closed until 2027-04-23 03:15, open until 2027-04-24 00:30
-  #|2026-10-18 18:15: open until 2026-10-19 00:30, closed until 2026-10-19 03:15, open until 2026-10-20 00:30
-  #|> Su,PH -2 days 16:59-22:00+
-  #|2024-02-29 12:00: closed until 2024-03-03 16:59, open until 2024-03-03 22:00, closed until 2024-03-10 16:59
-  #|2024-12-31 23:30: closed until 2025-01-05 16:59, open until 2025-01-05 22:00, closed until 2025-01-12 16:59
-  #|2027-02-11 16:00: closed until 2027-02-14 16:59, open until 2027-02-14 22:00, closed until 2027-02-21 16:59
-  #|2027-04-20 17:15: closed until 2027-04-25 16:59, open until 2027-04-25 22:00, closed until 2027-05-02 16:59
-  #|2026-10-18 18:15: open until 2026-10-18 22:00, closed until 2026-10-25 16:59, open until 2026-10-25 22:00
-  #|> week 24
-  #|2024-02-29 12:00: closed until 2024-06-10 00:00, open until 2024-06-17 00:00, closed until 2025-06-09 00:00
-  #|2024-12-31 23:30: closed until 2025-06-09 00:00, open until 2025-06-16 00:00, closed until 2026-06-08 00:00
-  #|2027-02-11 16:00: closed until 2027-06-14 00:00, open until 2027-06-21 00:00, closed until 2028-06-12 00:00
-  #|2027-04-20 17:15: closed until 2027-06-14 00:00, open until 2027-06-21 00:00, closed until 2028-06-12 00:00
-  #|2026-10-18 18:15: closed until 2027-06-14 00:00, open until 2027-06-21 00:00, closed until 2028-06-12 00:00
-  #|> 08:30-02:15; week 06 13:00-10:30, 07:00-26:00 unknown "按预约"
+  #|> 08:30-02:15; week 06 03:00-12:15, 00:30-10:59 unknown
   #|2024-02-29 12:00: open until 2024-03-01 02:15, closed until 2024-03-01 08:30, open until 2024-03-02 02:15
   #|2024-12-31 23:30: open until 2025-01-01 02:15, closed until 2025-01-01 08:30, open until 2025-01-02 02:15
-  #|2027-02-11 16:00: unknown "按预约" until 2027-02-15 00:00, open until 2027-02-15 02:15, closed until 2027-02-15 08:30
+  #|2027-02-11 16:00: closed until 2027-02-12 00:30, unknown until 2027-02-12 12:15, closed until 2027-02-13 00:30
   #|2027-04-20 17:15: open until 2027-04-21 02:15, closed until 2027-04-21 08:30, open until 2027-04-22 02:15
   #|2026-10-18 18:15: open until 2026-10-19 02:15, closed until 2026-10-19 08:30, open until 2026-10-20 02:15
-  #|> 2027 easter-Mo Sa,Su-Su 10:59-04:15; We 07:00-15:15 unknown; 19:30-10:30,20:00-13:59
-  #|2024-02-29 12:00: open until 2024-02-29 13:59, closed until 2024-02-29 19:30, open until 2024-03-01 13:59
-  #|2024-12-31 23:30: open until 2025-01-01 13:59, closed until 2025-01-01 19:30, open until 2025-01-02 13:59
-  #|2027-02-11 16:00: closed until 2027-02-11 19:30, open until 2027-02-12 13:59, closed until 2027-02-12 19:30
-  #|2027-04-20 17:15: closed until 2027-04-20 19:30, open until 2027-04-21 13:59, closed until 2027-04-21 19:30
-  #|2026-10-18 18:15: closed until 2026-10-18 19:30, open until 2026-10-19 13:59, closed until 2026-10-19 19:30
-  #|> 2026 Feb 3 09:30-22:30,15:00-26:00 open; week 41-42 Th 20:00+,00:30-16:00,(sunset+00:59)-12:30
-  #|2024-02-29 12:00: closed until 2024-10-10 00:30, open until 2024-10-10 16:00, closed until 2024-10-10 19:59
-  #|2024-12-31 23:30: closed until 2025-10-09 00:30, open until 2025-10-09 16:00, closed until 2025-10-09 19:59
-  #|2027-02-11 16:00: closed until 2027-10-14 00:30, open until 2027-10-14 16:00, closed until 2027-10-14 19:59
-  #|2027-04-20 17:15: closed until 2027-10-14 00:30, open until 2027-10-14 16:00, closed until 2027-10-14 19:59
-  #|2026-10-18 18:15: closed until 2027-10-14 00:30, open until 2027-10-14 16:00, closed until 2027-10-14 19:59
-  #|> Jun-Feb
-  #|2024-02-29 12:00: open until 2024-03-01 00:00, closed until 2024-06-01 00:00, open until 2025-03-01 00:00
-  #|2024-12-31 23:30: open until 2025-03-01 00:00, closed until 2025-06-01 00:00, open until 2026-03-01 00:00
-  #|2027-02-11 16:00: open until 2027-03-01 00:00, closed until 2027-06-01 00:00, open until 2028-03-01 00:00
-  #|2027-04-20 17:15: closed until 2027-06-01 00:00, open until 2028-03-01 00:00, closed until 2028-06-01 00:00
-  #|2026-10-18 18:15: open until 2027-03-01 00:00, closed until 2027-06-01 00:00, open until 2028-03-01 00:00
-  #|> Mo 07:00-22:00,11:00-03:00; Tu[2-4]
-  #|2024-02-29 12:00: closed until 2024-03-04 07:00, open until 2024-03-05 03:00, closed until 2024-03-11 07:00
-  #|2024-12-31 23:30: closed until 2025-01-06 07:00, open until 2025-01-07 03:00, closed until 2025-01-13 07:00
-  #|2027-02-11 16:00: closed until 2027-02-15 07:00, open until 2027-02-17 00:00, closed until 2027-02-22 07:00
-  #|2027-04-20 17:15: open until 2027-04-21 00:00, closed until 2027-04-26 07:00, open until 2027-04-28 00:00
-  #|2026-10-18 18:15: closed until 2026-10-19 07:00, open until 2026-10-21 00:00, closed until 2026-10-26 07:00
-  #|> 2022 week 36-39 12:15-05:30,(dusk-03:59)-14:59
+  #|> PH +1 day 13:30-02:00,03:30-21:00+ unknown; 04:59-10:00,01:00-05:59,05:30-09:59; 2023 Sep 27-Aug 24+Su; Su 15:00-17:30,03:30-08:00,05:00-13:15
+  #|2024-02-29 12:00: open until 2024-03-03 00:00, closed until 2024-03-03 03:30, open until 2024-03-03 13:15
+  #|2024-12-31 23:30: closed until 2025-01-01 01:00, open until 2025-01-01 10:00, closed until 2025-01-02 01:00
+  #|2027-02-11 16:00: closed until 2027-02-12 01:00, open until 2027-02-12 10:00, closed until 2027-02-13 01:00
+  #|2027-04-20 17:15: closed until 2027-04-21 01:00, open until 2027-04-21 10:00, closed until 2027-04-22 01:00
+  #|2026-10-18 18:15: closed until 2026-10-19 01:00, open until 2026-10-19 10:00, closed until 2026-10-20 01:00
+  #|> week 26 Fr-We,Fr-Su 07:59-(sunrise-00:00) "按预约"; Dec 19-Jan 12-Mo PH unknown
+  #|2024-02-29 12:00: closed until 2024-06-24 07:59, open "按预约" until 2024-06-25 07:00, closed until 2024-06-25 07:59
+  #|2024-12-31 23:30: closed until 2025-01-01 00:00, unknown until 2025-01-02 00:00, closed until 2025-06-23 07:59
+  #|2027-02-11 16:00: closed until 2027-06-28 07:59, open "按预约" until 2027-06-29 07:00, closed until 2027-06-29 07:59
+  #|2027-04-20 17:15: closed until 2027-06-28 07:59, open "按预约" until 2027-06-29 07:00, closed until 2027-06-29 07:59
+  #|2026-10-18 18:15: closed until 2027-06-28 07:59, open "按预约" until 2027-06-29 07:00, closed until 2027-06-29 07:59
+  #|> 2024 Jul 10-May 19 +2 days We[-2] unknown
+  #|2024-02-29 12:00: closed until 2024-07-24 00:00, unknown until 2024-07-25 00:00, closed until 2024-08-21 00:00
+  #|2024-12-31 23:30: closed until 2025-01-22 00:00, unknown until 2025-01-23 00:00, closed until 2025-02-19 00:00
+  #|2027-02-11 16:00: closed until 2031-03-22 16:00
+  #|2027-04-20 17:15: closed until 2031-05-29 17:15
+  #|2026-10-18 18:15: closed until 2030-11-26 18:15
+  #|> 2027 Dec 21-Apr 16+Su 15:00-09:30,09:59-11:00 closed
   #|2024-02-29 12:00: closed until 2028-04-08 12:00
   #|2024-12-31 23:30: closed until 2029-02-08 23:30
   #|2027-02-11 16:00: closed until 2031-03-22 16:00
   #|2027-04-20 17:15: closed until 2031-05-29 17:15
   #|2026-10-18 18:15: closed until 2030-11-26 18:15
-  #|> 11:00-24:59,sunset-19:15
-  #|2024-02-29 12:00: open until 2024-03-01 00:59, closed until 2024-03-01 11:00, open until 2024-03-02 00:59
-  #|2024-12-31 23:30: open until 2025-01-01 00:59, closed until 2025-01-01 11:00, open until 2025-01-02 00:59
-  #|2027-02-11 16:00: open until 2027-02-12 00:59, closed until 2027-02-12 11:00, open until 2027-02-13 00:59
-  #|2027-04-20 17:15: open until 2027-04-21 00:59, closed until 2027-04-21 11:00, open until 2027-04-22 00:59
-  #|2026-10-18 18:15: open until 2026-10-19 00:59, closed until 2026-10-19 11:00, open until 2026-10-20 00:59
-  #|> We-Fr 23:30-10:00 closed "按预约"; Sep We[2] +1 day,Sa,SH
-  #|error
-  #|> 2022 Th-Fr 16:15-15:15,23:00-15:30 "call us", Sa 15:59-01:30
-  #|2024-02-29 12:00: closed until 2024-03-02 15:59, open until 2024-03-03 01:30, closed until 2024-03-09 15:59
-  #|2024-12-31 23:30: closed until 2025-01-04 15:59, open until 2025-01-05 01:30, closed until 2025-01-11 15:59
-  #|2027-02-11 16:00: closed until 2027-02-13 15:59, open until 2027-02-14 01:30, closed until 2027-02-20 15:59
-  #|2027-04-20 17:15: closed until 2027-04-24 15:59, open until 2027-04-25 01:30, closed until 2027-05-01 15:59
-  #|2026-10-18 18:15: closed until 2026-10-24 15:59, open until 2026-10-25 01:30, closed until 2026-10-31 15:59
+  #|> 2025 Jan 21 -3 days-2026 Nov 7,Apr-Feb Sa-Su,Sa-Sa,Fr-We 13:30-23:00,04:30-11:00 unknown
+  #|2024-02-29 12:00: closed until 2024-04-01 04:30, unknown until 2024-04-01 11:00, closed until 2024-04-01 13:30
+  #|2024-12-31 23:30: closed until 2025-01-01 04:30, unknown until 2025-01-01 11:00, closed until 2025-01-01 13:30
+  #|2027-02-11 16:00: closed until 2027-02-12 04:30, unknown until 2027-02-12 11:00, closed until 2027-02-12 13:30
+  #|2027-04-20 17:15: unknown until 2027-04-20 23:00, closed until 2027-04-21 04:30, unknown until 2027-04-21 11:00
+  #|2026-10-18 18:15: unknown until 2026-10-18 23:00, closed until 2026-10-19 04:30, unknown until 2026-10-19 11:00
+  #|> Jun week 30 09:00-12:30 "按预约"; Jul 21+Su-Apr 28,Jul 27-Sep 11-Mo PH 12:30-13:15, 2027 Jun 7 -3 days,Jul Su[-1] -3 days We; Tu[-2] 17:30-20:15,02:00-08:00 off
+  #|2024-02-29 12:00: closed until 2024-03-29 12:30, open until 2024-03-29 13:15, closed until 2024-12-25 12:30
+  #|2024-12-31 23:30: closed until 2025-01-01 12:30, open until 2025-01-01 13:15, closed until 2025-04-18 12:30
+  #|2027-02-11 16:00: closed until 2031-03-22 16:00
+  #|2027-04-20 17:15: closed until 2031-05-29 17:15
+  #|2026-10-18 18:15: closed until 2030-11-26 18:15
   #|> 10:00-16:59; easter
   #|2024-02-29 12:00: open until 2024-02-29 16:59, closed until 2024-03-01 10:00, open until 2024-03-01 16:59
   #|2024-12-31 23:30: closed until 2025-01-01 10:00, open until 2025-01-01 16:59, closed until 2025-01-02 10:00
@@ -384,108 +370,98 @@ let golden_data : String =
   #|2027-02-11 16:00: closed until 2027-02-12 07:30, open until 2027-02-12 11:00, closed until 2027-02-13 07:30
   #|2027-04-20 17:15: closed until 2027-04-21 07:30, open until 2027-04-21 11:00, closed until 2027-04-22 07:30
   #|2026-10-18 18:15: closed until 2026-10-19 07:30, open until 2026-10-19 11:00, closed until 2026-10-20 07:30
-  #|> 2026 easter-2025 May 19 week 21 05:30-09:00, 24/7, Sa-Sa,Mo sunrise-02:00; 19:00-10:00,17:59-18:30,01:00-17:15
-  #|2024-02-29 12:00: open until 2024-02-29 17:15, closed until 2024-02-29 17:59, open until 2024-02-29 18:30
-  #|2024-12-31 23:30: open until 2025-01-01 17:15, closed until 2025-01-01 17:59, open until 2025-01-01 18:30
-  #|2027-02-11 16:00: open until 2027-02-11 17:15, closed until 2027-02-11 17:59, open until 2027-02-11 18:30
-  #|2027-04-20 17:15: closed until 2027-04-20 17:59, open until 2027-04-20 18:30, closed until 2027-04-20 19:00
-  #|2026-10-18 18:15: open until 2026-10-18 18:30, closed until 2026-10-18 19:00, open until 2026-10-19 17:15
-  #|> sunset-18:30 open; Su-We,Tu-Tu,PH 03:00-sunset "call us"
-  #|2024-02-29 12:00: open until 2024-02-29 18:30, closed until 2024-02-29 19:00, open until 2024-03-01 18:30
-  #|2024-12-31 23:30: closed until 2025-01-01 03:00, open "call us" until 2025-01-01 19:00, closed until 2025-01-02 00:00
-  #|2027-02-11 16:00: open until 2027-02-11 18:30, closed until 2027-02-11 19:00, open until 2027-02-12 18:30
-  #|2027-04-20 17:15: open "call us" until 2027-04-20 19:00, closed until 2027-04-21 03:00, open "call us" until 2027-04-21 19:00
-  #|2026-10-18 18:15: open "call us" until 2026-10-18 19:00, closed until 2026-10-19 03:00, open "call us" until 2026-10-19 19:00
-  #|> Feb 22-Feb 12 +2 days open
-  #|2024-02-29 12:00: open until 2025-02-15 00:00, closed until 2025-02-22 00:00, open until 2026-02-15 00:00
-  #|2024-12-31 23:30: open until 2025-02-15 00:00, closed until 2025-02-22 00:00, open until 2026-02-15 00:00
-  #|2027-02-11 16:00: open until 2027-02-15 00:00, closed until 2027-02-22 00:00, open until 2028-02-15 00:00
-  #|2027-04-20 17:15: open until 2028-02-15 00:00, closed until 2028-02-22 00:00, open until 2029-02-15 00:00
-  #|2026-10-18 18:15: open until 2027-02-15 00:00, closed until 2027-02-22 00:00, open until 2028-02-15 00:00
-  #|> Fr,PH 15:00-07:00, 10:30+,19:30-19:00
-  #|2024-02-29 12:00: closed until 2024-03-01 10:30, open until 2024-03-02 19:00, closed until 2024-03-08 10:30
-  #|2024-12-31 23:30: closed until 2025-01-01 10:30, open until 2025-01-02 19:00, closed until 2025-01-03 10:30
-  #|2027-02-11 16:00: closed until 2027-02-12 10:30, open until 2027-02-13 19:00, closed until 2027-02-19 10:30
-  #|2027-04-20 17:15: closed until 2027-04-23 10:30, open until 2027-04-24 19:00, closed until 2027-04-30 10:30
-  #|2026-10-18 18:15: closed until 2026-10-23 10:30, open until 2026-10-24 19:00, closed until 2026-10-30 10:30
-  #|> week 39 Th,Fr 03:30-11:00, 08:00-00:30
-  #|2024-02-29 12:00: closed until 2024-09-26 03:30, open until 2024-09-27 00:30, closed until 2024-09-27 03:30
-  #|2024-12-31 23:30: closed until 2025-09-25 03:30, open until 2025-09-26 00:30, closed until 2025-09-26 03:30
-  #|2027-02-11 16:00: closed until 2027-09-30 03:30, open until 2027-10-01 00:30, closed until 2027-10-01 03:30
-  #|2027-04-20 17:15: closed until 2027-09-30 03:30, open until 2027-10-01 00:30, closed until 2027-10-01 03:30
-  #|2026-10-18 18:15: closed until 2027-09-30 03:30, open until 2027-10-01 00:30, closed until 2027-10-01 03:30
-  #|> PH 13:00-15:15,08:30-05:00 open
-  #|2024-02-29 12:00: closed until 2024-03-29 08:30, open until 2024-03-30 05:00, closed until 2024-05-01 08:30
-  #|2024-12-31 23:30: closed until 2025-01-01 08:30, open until 2025-01-02 05:00, closed until 2025-04-18 08:30
+  #|> 2026 easter-2025 May 19 week 21 05:30-09:00, 24/7, Sa-Sa,Mo sunrise-02:00; 15:59-20:00, 02:00-04:30, 03:30-15:59
+  #|2024-02-29 12:00: open until 2024-02-29 20:00, closed until 2024-03-01 02:00, open until 2024-03-01 20:00
+  #|2024-12-31 23:30: closed until 2025-01-01 02:00, open until 2025-01-01 20:00, closed until 2025-01-02 02:00
+  #|2027-02-11 16:00: open until 2027-02-11 20:00, closed until 2027-02-12 02:00, open until 2027-02-12 20:00
+  #|2027-04-20 17:15: open until 2027-04-20 20:00, closed until 2027-04-21 02:00, open until 2027-04-21 20:00
+  #|2026-10-18 18:15: open until 2026-10-18 20:00, closed until 2026-10-19 02:00, open until 2026-10-19 20:00
+  #|> Fr-Su,Th,We closed; 19:00-19:15,02:00-18:30,00:30-08:15 off, 2025 May 17-2026 Jun 7 -3 days,2026 May 22:00-16:15
+  #|error
+  #|> 2027 15:00-08:00 open
+  #|2024-02-29 12:00: closed until 2027-01-01 15:00, open until 2027-01-02 08:00, closed until 2027-01-02 15:00
+  #|2024-12-31 23:30: closed until 2027-01-01 15:00, open until 2027-01-02 08:00, closed until 2027-01-02 15:00
+  #|2027-02-11 16:00: open until 2027-02-12 08:00, closed until 2027-02-12 15:00, open until 2027-02-13 08:00
+  #|2027-04-20 17:15: open until 2027-04-21 08:00, closed until 2027-04-21 15:00, open until 2027-04-22 08:00
+  #|2026-10-18 18:15: closed until 2027-01-01 15:00, open until 2027-01-02 08:00, closed until 2027-01-02 15:00
+  #|> 2022 Fr open, 10:30+,19:30-19:00; 2020-2021 03:59-13:15, 03:30-17:00 closed; 24/7
+  #|2024-02-29 12:00: open until 2028-04-08 12:00
+  #|2024-12-31 23:30: open until 2029-02-08 23:30
+  #|2027-02-11 16:00: open until 2031-03-22 16:00
+  #|2027-04-20 17:15: open until 2031-05-29 17:15
+  #|2026-10-18 18:15: open until 2030-11-26 18:15
+  #|> Apr Mo-Tu,PH 13:00-15:15,08:30-05:00 open
+  #|2024-02-29 12:00: closed until 2024-04-01 08:30, open until 2024-04-02 05:00, closed until 2024-04-02 08:30
+  #|2024-12-31 23:30: closed until 2025-04-01 08:30, open until 2025-04-02 05:00, closed until 2025-04-07 08:30
+  #|2027-02-11 16:00: closed until 2027-04-05 08:30, open until 2027-04-06 05:00, closed until 2027-04-06 08:30
+  #|2027-04-20 17:15: open until 2027-04-21 05:00, closed until 2027-04-26 08:30, open until 2027-04-27 05:00
+  #|2026-10-18 18:15: closed until 2027-04-05 08:30, open until 2027-04-06 05:00, closed until 2027-04-06 08:30
+  #|> We; 24/7 "call us"; 10:00-10:30,07:30-09:00; 24/7 open
+  #|2024-02-29 12:00: open until 2028-04-08 12:00
+  #|2024-12-31 23:30: open until 2029-02-08 23:30
+  #|2027-02-11 16:00: open until 2031-03-22 16:00
+  #|2027-04-20 17:15: open until 2031-05-29 17:15
+  #|2026-10-18 18:15: open until 2030-11-26 18:15
+  #|> Jul 11-Apr 23 -3 days Tu-Th 02:00-05:59,14:00+,20:30-24:00 unknown; 2024 Sep 26-easter,Feb 11:00-12:30, 09:59-12:00 off
+  #|2024-02-29 12:00: closed until 2024-02-29 14:00, unknown until 2024-03-01 00:00, closed until 2024-03-05 02:00
+  #|2024-12-31 23:30: unknown until 2025-01-01 00:00, closed until 2025-01-01 02:00, unknown until 2025-01-01 05:59
+  #|2027-02-11 16:00: unknown until 2027-02-12 00:00, closed until 2027-02-16 02:00, unknown until 2027-02-16 05:59
+  #|2027-04-20 17:15: unknown until 2027-04-21 00:00, closed until 2027-07-13 02:00, unknown until 2027-07-13 05:59
+  #|2026-10-18 18:15: closed until 2026-10-20 02:00, unknown until 2026-10-20 05:59, closed until 2026-10-20 14:00
+  #|> 2024 sunset-15:00 unknown
+  #|2024-02-29 12:00: unknown until 2024-02-29 15:00, closed until 2024-02-29 19:00, unknown until 2024-03-01 15:00
+  #|2024-12-31 23:30: unknown until 2025-01-01 15:00, closed until 2029-02-08 23:30
   #|2027-02-11 16:00: closed until 2031-03-22 16:00
   #|2027-04-20 17:15: closed until 2031-05-29 17:15
   #|2026-10-18 18:15: closed until 2030-11-26 18:15
-  #|> We; 24/7 "call us"; 00:30-09:00,05:00-(sunset+01:59) open; Sa[-1] +5 days
-  #|2024-02-29 12:00: open until 2024-03-01 00:00, closed until 2024-03-01 00:30, open until 2024-03-01 20:59
-  #|2024-12-31 23:30: closed until 2025-01-01 00:30, open until 2025-01-01 20:59, closed until 2025-01-02 00:00
-  #|2027-02-11 16:00: open until 2027-02-11 20:59, closed until 2027-02-12 00:30, open until 2027-02-12 20:59
-  #|2027-04-20 17:15: open until 2027-04-20 20:59, closed until 2027-04-21 00:30, open until 2027-04-21 20:59
-  #|2026-10-18 18:15: open until 2026-10-18 20:59, closed until 2026-10-19 00:30, open until 2026-10-19 20:59
-  #|> SH
-  #|2024-02-29 12:00: closed until 2024-07-20 00:00, open until 2024-08-03 00:00, closed until 2028-04-08 12:00
+  #|> 02:00-08:30,10:59-03:59
+  #|2024-02-29 12:00: open until 2024-03-01 08:30, closed until 2024-03-01 10:59, open until 2024-03-02 08:30
+  #|2024-12-31 23:30: open until 2025-01-01 08:30, closed until 2025-01-01 10:59, open until 2025-01-02 08:30
+  #|2027-02-11 16:00: open until 2027-02-12 08:30, closed until 2027-02-12 10:59, open until 2027-02-13 08:30
+  #|2027-04-20 17:15: open until 2027-04-21 08:30, closed until 2027-04-21 10:59, open until 2027-04-22 08:30
+  #|2026-10-18 18:15: open until 2026-10-19 08:30, closed until 2026-10-19 10:59, open until 2026-10-20 08:30
+  #|> 24/7; Jan Mo[-1] Tu 04:00-09:00 closed
+  #|2024-02-29 12:00: open until 2028-04-08 12:00
+  #|2024-12-31 23:30: open until 2029-02-08 23:30
+  #|2027-02-11 16:00: open until 2031-03-22 16:00
+  #|2027-04-20 17:15: open until 2031-05-29 17:15
+  #|2026-10-18 18:15: open until 2030-11-26 18:15
+  #|> Th dusk-23:30; May 4-Mo-Jun 16 14:15-20:15, 07:30-08:59 "call us"; May 10-Apr 7,Dec 1-08 week 38-47/3 Su,Tu-Mo "call us", Feb 24 -3 days-Oct 10 unknown
+  #|2024-02-29 12:00: unknown until 2024-10-11 00:00, open "call us" until 2024-10-14 00:00, closed until 2024-10-17 20:00
+  #|2024-12-31 23:30: closed until 2025-01-02 20:00, open until 2025-01-02 23:30, closed until 2025-01-09 20:00
+  #|2027-02-11 16:00: closed until 2027-02-11 20:00, open until 2027-02-11 23:30, closed until 2027-02-18 20:00
+  #|2027-04-20 17:15: unknown until 2027-10-11 00:00, open "call us" until 2027-10-18 00:00, closed until 2027-10-21 20:00
+  #|2026-10-18 18:15: closed until 2026-10-22 20:00, open until 2026-10-22 23:30, closed until 2026-10-26 00:00
+  #|> Mo-Fr 03:30-15:00,15:30-04:00+ unknown; 17:00-24:00, 04:30-18:30, 19:00-21:59 unknown; Apr-Jul,Aug-Dec 05:30-18:00 unknown
+  #|2024-02-29 12:00: unknown until 2024-03-01 00:00, closed until 2024-03-01 04:30, unknown until 2024-03-02 00:00
+  #|2024-12-31 23:30: closed until 2025-01-01 04:30, unknown until 2025-01-02 00:00, closed until 2025-01-02 04:30
+  #|2027-02-11 16:00: unknown until 2027-02-12 00:00, closed until 2027-02-12 04:30, unknown until 2027-02-13 00:00
+  #|2027-04-20 17:15: unknown until 2027-04-20 18:00, closed until 2027-04-21 05:30, unknown until 2027-04-21 18:00
+  #|2026-10-18 18:15: closed until 2026-10-19 05:30, unknown until 2026-10-19 18:00, closed until 2026-10-20 05:30
+  #|> week 40 Th,PH -2 days,SH 12:30-11:30; 04:59-07:00
+  #|2024-02-29 12:00: closed until 2024-03-01 04:59, open until 2024-03-01 07:00, closed until 2024-03-02 04:59
+  #|2024-12-31 23:30: closed until 2025-01-01 04:59, open until 2025-01-01 07:00, closed until 2025-01-02 04:59
+  #|2027-02-11 16:00: closed until 2027-02-12 04:59, open until 2027-02-12 07:00, closed until 2027-02-13 04:59
+  #|2027-04-20 17:15: closed until 2027-04-21 04:59, open until 2027-04-21 07:00, closed until 2027-04-22 04:59
+  #|2026-10-18 18:15: closed until 2026-10-19 04:59, open until 2026-10-19 07:00, closed until 2026-10-20 04:59
+  #|> 21:15-sunset,21:15-06:15,00:00-23:00+ off; Tu 11:59-15:00, 18:00-23:15, 01:00-02:00; Sa
+  #|2024-02-29 12:00: closed until 2024-03-02 00:00, open until 2024-03-03 00:00, closed until 2024-03-05 01:00
+  #|2024-12-31 23:30: closed until 2025-01-04 00:00, open until 2025-01-05 00:00, closed until 2025-01-07 01:00
+  #|2027-02-11 16:00: closed until 2027-02-13 00:00, open until 2027-02-14 00:00, closed until 2027-02-16 01:00
+  #|2027-04-20 17:15: closed until 2027-04-20 18:00, open until 2027-04-20 23:15, closed until 2027-04-24 00:00
+  #|2026-10-18 18:15: closed until 2026-10-20 01:00, open until 2026-10-20 02:00, closed until 2026-10-20 11:59
+  #|> 2027 Jan Th[2] Mo-We 02:15+
+  #|2024-02-29 12:00: closed until 2028-04-08 12:00
   #|2024-12-31 23:30: closed until 2029-02-08 23:30
   #|2027-02-11 16:00: closed until 2031-03-22 16:00
   #|2027-04-20 17:15: closed until 2031-05-29 17:15
   #|2026-10-18 18:15: closed until 2030-11-26 18:15
-  #|> Jan We[2]+Su-easter -3 days 09:30-20:00
-  #|2024-02-29 12:00: open until 2024-02-29 20:00, closed until 2024-03-01 09:30, open until 2024-03-01 20:00
-  #|2024-12-31 23:30: closed until 2025-01-12 09:30, open until 2025-01-12 20:00, closed until 2025-01-13 09:30
-  #|2027-02-11 16:00: open until 2027-02-11 20:00, closed until 2027-02-12 09:30, open until 2027-02-12 20:00
-  #|2027-04-20 17:15: closed until 2028-01-16 09:30, open until 2028-01-16 20:00, closed until 2028-01-17 09:30
-  #|2026-10-18 18:15: closed until 2027-01-17 09:30, open until 2027-01-17 20:00, closed until 2027-01-18 09:30
-  #|> Mo 12:30-16:59; Mar 14 -3 days week 32 Su,We-Fr,PH 02:00-08:30,10:59-03:59
-  #|2024-02-29 12:00: closed until 2024-03-04 12:30, open until 2024-03-04 16:59, closed until 2024-03-11 12:30
-  #|2024-12-31 23:30: closed until 2025-01-06 12:30, open until 2025-01-06 16:59, closed until 2025-01-13 12:30
-  #|2027-02-11 16:00: closed until 2027-02-15 12:30, open until 2027-02-15 16:59, closed until 2027-02-22 12:30
-  #|2027-04-20 17:15: closed until 2027-04-26 12:30, open until 2027-04-26 16:59, closed until 2027-05-03 12:30
-  #|2026-10-18 18:15: closed until 2026-10-19 12:30, open until 2026-10-19 16:59, closed until 2026-10-26 12:30
-  #|> Th[5],We-Mo 00:00-03:30,04:30-15:59
-  #|2024-02-29 12:00: open until 2024-02-29 15:59, closed until 2024-03-01 00:00, open until 2024-03-01 03:30
-  #|2024-12-31 23:30: closed until 2025-01-01 00:00, open until 2025-01-01 03:30, closed until 2025-01-01 04:30
-  #|2027-02-11 16:00: closed until 2027-02-12 00:00, open until 2027-02-12 03:30, closed until 2027-02-12 04:30
-  #|2027-04-20 17:15: closed until 2027-04-21 00:00, open until 2027-04-21 03:30, closed until 2027-04-21 04:30
-  #|2026-10-18 18:15: closed until 2026-10-19 00:00, open until 2026-10-19 03:30, closed until 2026-10-19 04:30
-  #|> 17:00-23:00,00:15-sunset; We[2] 07:30-20:59
-  #|2024-02-29 12:00: open until 2024-02-29 23:00, closed until 2024-03-01 00:15, open until 2024-03-01 23:00
-  #|2024-12-31 23:30: closed until 2025-01-01 00:15, open until 2025-01-01 23:00, closed until 2025-01-02 00:15
-  #|2027-02-11 16:00: open until 2027-02-11 23:00, closed until 2027-02-12 00:15, open until 2027-02-12 23:00
-  #|2027-04-20 17:15: open until 2027-04-20 23:00, closed until 2027-04-21 00:15, open until 2027-04-21 23:00
-  #|2026-10-18 18:15: open until 2026-10-18 23:00, closed until 2026-10-19 00:15, open until 2026-10-19 23:00
-  #|> 2025 Dec week 04-20 unknown, 2024 Aug-Mar week 13-15 Su 09:00-24:00, 23:00-13:30+
-  #|2024-02-29 12:00: closed until 2024-03-31 09:00, open until 2024-04-01 13:30, closed until 2028-04-08 12:00
-  #|2024-12-31 23:30: closed until 2029-02-08 23:30
-  #|2027-02-11 16:00: closed until 2031-03-22 16:00
-  #|2027-04-20 17:15: closed until 2031-05-29 17:15
-  #|2026-10-18 18:15: closed until 2030-11-26 18:15
-  #|> Tu 04:00-04:59 unknown; Nov-May Mo[1,3] +1 day,Tu-We; 20:59-02:30,16:00-19:00
-  #|2024-02-29 12:00: closed until 2024-02-29 16:00, open until 2024-02-29 19:00, closed until 2024-02-29 20:59
-  #|2024-12-31 23:30: open until 2025-01-01 02:30, closed until 2025-01-01 16:00, open until 2025-01-01 19:00
-  #|2027-02-11 16:00: open until 2027-02-11 19:00, closed until 2027-02-11 20:59, open until 2027-02-12 02:30
-  #|2027-04-20 17:15: open until 2027-04-20 19:00, closed until 2027-04-20 20:59, open until 2027-04-21 02:30
-  #|2026-10-18 18:15: open until 2026-10-18 19:00, closed until 2026-10-18 20:59, open until 2026-10-19 02:30
-  #|> Jun 13-Apr 7 Su[1,-1],Tu,We-Su 19:00-sunrise,sunset-16:15
-  #|2024-02-29 12:00: open until 2024-02-29 16:15, closed until 2024-02-29 19:00, open until 2024-03-01 16:15
-  #|2024-12-31 23:30: open until 2025-01-01 16:15, closed until 2025-01-01 19:00, open until 2025-01-02 16:15
-  #|2027-02-11 16:00: open until 2027-02-11 16:15, closed until 2027-02-11 19:00, open until 2027-02-12 16:15
-  #|2027-04-20 17:15: closed until 2027-06-13 19:00, open until 2027-06-14 16:15, closed until 2027-06-15 19:00
-  #|2026-10-18 18:15: closed until 2026-10-18 19:00, open until 2026-10-19 16:15, closed until 2026-10-20 19:00
-  #|> 07:59-26:00,05:00+ off; Tu 15:00-14:00,01:00-10:59,13:59-dawn; 2026 Feb-Sep week 37-53 Tu-Su 04:30-sunrise,01:59-11:15
-  #|2024-02-29 12:00: closed until 2024-03-05 01:00, open until 2024-03-05 10:59, closed until 2024-03-05 13:59
-  #|2024-12-31 23:30: open until 2025-01-01 14:00, closed until 2025-01-07 01:00, open until 2025-01-07 10:59
-  #|2027-02-11 16:00: closed until 2027-02-16 01:00, open until 2027-02-16 10:59, closed until 2027-02-16 13:59
-  #|2027-04-20 17:15: open until 2027-04-21 14:00, closed until 2027-04-27 01:00, open until 2027-04-27 10:59
-  #|2026-10-18 18:15: closed until 2026-10-20 01:00, open until 2026-10-20 10:59, closed until 2026-10-20 13:59
-  #|> Sa-Sa 08:59-(sunset-01:30), Th-Tu 00:00-24:30 open
-  #|2024-02-29 12:00: open until 2024-03-06 00:30, closed until 2024-03-07 00:00, open until 2024-03-13 00:30
-  #|2024-12-31 23:30: open until 2025-01-01 00:30, closed until 2025-01-02 00:00, open until 2025-01-08 00:30
-  #|2027-02-11 16:00: open until 2027-02-17 00:30, closed until 2027-02-18 00:00, open until 2027-02-24 00:30
+  #|> Sep Th[-1]-Apr 7 +2 days Fr-Th,Sa[-1],PH +5 days 08:59-(sunset-01:30), Th-Tu 00:00-24:30 open
+  #|2024-02-29 12:00: open until 2024-03-06 00:30, closed until 2024-03-06 08:59, open until 2024-03-06 17:30
+  #|2024-12-31 23:30: open until 2025-01-01 00:30, closed until 2025-01-01 08:59, open until 2025-01-01 17:30
+  #|2027-02-11 16:00: open until 2027-02-17 00:30, closed until 2027-02-17 08:59, open until 2027-02-17 17:30
   #|2027-04-20 17:15: open until 2027-04-21 00:30, closed until 2027-04-22 00:00, open until 2027-04-28 00:30
-  #|2026-10-18 18:15: open until 2026-10-21 00:30, closed until 2026-10-22 00:00, open until 2026-10-28 00:30
+  #|2026-10-18 18:15: open until 2026-10-21 00:30, closed until 2026-10-21 08:59, open until 2026-10-21 17:30
   #|> 2023+ week 50 SH 14:15-18:00
   #|2024-02-29 12:00: closed until 2028-04-08 12:00
   #|2024-12-31 23:30: closed until 2029-02-08 23:30
@@ -498,198 +474,210 @@ let golden_data : String =
   #|2027-02-11 16:00: closed until 2031-03-22 16:00
   #|2027-04-20 17:15: closed until 2031-05-29 17:15
   #|2026-10-18 18:15: closed until 2030-11-26 18:15
-  #|> 13:30-08:30; Su,We,SH 15:00-21:59,04:15-21:59
+  #|> 13:30-08:30; Su,We,SH 15:00-22:30, 15:15-16:30 unknown
   #|2024-02-29 12:00: closed until 2024-02-29 13:30, open until 2024-03-01 08:30, closed until 2024-03-01 13:30
-  #|2024-12-31 23:30: open until 2025-01-01 00:00, closed until 2025-01-01 04:15, open until 2025-01-01 21:59
+  #|2024-12-31 23:30: open until 2025-01-01 00:00, closed until 2025-01-01 15:00, unknown until 2025-01-01 22:30
   #|2027-02-11 16:00: open until 2027-02-12 08:30, closed until 2027-02-12 13:30, open until 2027-02-13 08:30
-  #|2027-04-20 17:15: open until 2027-04-21 00:00, closed until 2027-04-21 04:15, open until 2027-04-21 21:59
-  #|2026-10-18 18:15: open until 2026-10-18 21:59, closed until 2026-10-19 00:00, open until 2026-10-19 08:30
-  #|> Su 03:00-21:59 unknown, We,Tu-Tu 14:00-20:15; 15:15-22:15 unknown "call us"
-  #|2024-02-29 12:00: closed until 2024-02-29 15:15, unknown "call us" until 2024-02-29 22:15, closed until 2024-03-01 15:15
-  #|2024-12-31 23:30: closed until 2025-01-01 15:15, unknown "call us" until 2025-01-01 22:15, closed until 2025-01-02 15:15
-  #|2027-02-11 16:00: unknown "call us" until 2027-02-11 22:15, closed until 2027-02-12 15:15, unknown "call us" until 2027-02-12 22:15
-  #|2027-04-20 17:15: unknown "call us" until 2027-04-20 22:15, closed until 2027-04-21 15:15, unknown "call us" until 2027-04-21 22:15
-  #|2026-10-18 18:15: unknown "call us" until 2026-10-18 22:15, closed until 2026-10-19 15:15, unknown "call us" until 2026-10-19 22:15
-  #|> 20:00-18:00
-  #|2024-02-29 12:00: open until 2024-02-29 18:00, closed until 2024-02-29 20:00, open until 2024-03-01 18:00
-  #|2024-12-31 23:30: open until 2025-01-01 18:00, closed until 2025-01-01 20:00, open until 2025-01-02 18:00
-  #|2027-02-11 16:00: open until 2027-02-11 18:00, closed until 2027-02-11 20:00, open until 2027-02-12 18:00
-  #|2027-04-20 17:15: open until 2027-04-20 18:00, closed until 2027-04-20 20:00, open until 2027-04-21 18:00
-  #|2026-10-18 18:15: closed until 2026-10-18 20:00, open until 2026-10-19 18:00, closed until 2026-10-19 20:00
-  #|> Th,Sa[2-4],PH
-  #|2024-02-29 12:00: open until 2024-03-01 00:00, closed until 2024-03-07 00:00, open until 2024-03-08 00:00
-  #|2024-12-31 23:30: closed until 2025-01-01 00:00, open until 2025-01-03 00:00, closed until 2025-01-09 00:00
-  #|2027-02-11 16:00: open until 2027-02-12 00:00, closed until 2027-02-13 00:00, open until 2027-02-14 00:00
-  #|2027-04-20 17:15: closed until 2027-04-22 00:00, open until 2027-04-23 00:00, closed until 2027-04-24 00:00
-  #|2026-10-18 18:15: closed until 2026-10-22 00:00, open until 2026-10-23 00:00, closed until 2026-10-24 00:00
-  #|> 2025 Jan 17 +2 days-easter week 36 Tu,Th[2-4] 00:00-11:15; 2026 Tu,PH 13:00-19:00,10:00-dusk,09:00-dusk
-  #|2024-02-29 12:00: closed until 2026-01-01 09:00, open until 2026-01-01 20:00, closed until 2026-01-06 09:00
-  #|2024-12-31 23:30: closed until 2026-01-01 09:00, open until 2026-01-01 20:00, closed until 2026-01-06 09:00
-  #|2027-02-11 16:00: closed until 2031-03-22 16:00
-  #|2027-04-20 17:15: closed until 2031-05-29 17:15
-  #|2026-10-18 18:15: closed until 2026-10-20 09:00, open until 2026-10-20 20:00, closed until 2026-10-27 09:00
-  #|> Jul 23 20:15-15:00, sunset-15:00+; 2025 Fr-Su,Mo,Mo-Sa open
-  #|2024-02-29 12:00: closed until 2024-07-23 19:00, open until 2024-07-24 15:00, closed until 2025-01-01 00:00
-  #|2024-12-31 23:30: closed until 2025-01-01 00:00, open until 2026-01-01 00:00, closed until 2026-07-23 19:00
-  #|2027-02-11 16:00: closed until 2027-07-23 19:00, open until 2027-07-24 15:00, closed until 2028-07-23 19:00
-  #|2027-04-20 17:15: closed until 2027-07-23 19:00, open until 2027-07-24 15:00, closed until 2028-07-23 19:00
-  #|2026-10-18 18:15: closed until 2027-07-23 19:00, open until 2027-07-24 15:00, closed until 2028-07-23 19:00
-  #|> Sep 5 -3 days week 33 Tu-Su,SH 23:00-12:59; 13:00-23:00
-  #|2024-02-29 12:00: closed until 2024-02-29 13:00, open until 2024-02-29 23:00, closed until 2024-03-01 13:00
-  #|2024-12-31 23:30: closed until 2025-01-01 13:00, open until 2025-01-01 23:00, closed until 2025-01-02 13:00
-  #|2027-02-11 16:00: open until 2027-02-11 23:00, closed until 2027-02-12 13:00, open until 2027-02-12 23:00
-  #|2027-04-20 17:15: open until 2027-04-20 23:00, closed until 2027-04-21 13:00, open until 2027-04-21 23:00
-  #|2026-10-18 18:15: open until 2026-10-18 23:00, closed until 2026-10-19 13:00, open until 2026-10-19 23:00
-  #|> 22:15-08:15; Sep 17 We[5] 02:00-26:15+
-  #|2024-02-29 12:00: closed until 2024-02-29 22:15, open until 2024-03-01 08:15, closed until 2024-03-01 22:15
-  #|2024-12-31 23:30: open until 2025-01-01 08:15, closed until 2025-01-01 22:15, open until 2025-01-02 08:15
-  #|2027-02-11 16:00: closed until 2027-02-11 22:15, open until 2027-02-12 08:15, closed until 2027-02-12 22:15
-  #|2027-04-20 17:15: closed until 2027-04-20 22:15, open until 2027-04-21 08:15, closed until 2027-04-21 22:15
-  #|2026-10-18 18:15: closed until 2026-10-18 22:15, open until 2026-10-19 08:15, closed until 2026-10-19 22:15
-  #|> 2027 Mar-Apr 20:30-01:00,10:59-26:59 "按预约"; 07:30-24:00,14:00-00:00, 24/7
+  #|2027-04-20 17:15: open until 2027-04-21 00:00, closed until 2027-04-21 15:00, unknown until 2027-04-21 22:30
+  #|2026-10-18 18:15: unknown until 2026-10-18 22:30, closed until 2026-10-19 00:00, open until 2026-10-19 08:30
+  #|> easter -3 days,Aug 26-Sep 15
+  #|2024-02-29 12:00: closed until 2024-03-28 00:00, open until 2024-03-29 00:00, closed until 2024-08-26 00:00
+  #|2024-12-31 23:30: closed until 2025-04-17 00:00, open until 2025-04-18 00:00, closed until 2025-08-26 00:00
+  #|2027-02-11 16:00: closed until 2027-03-25 00:00, open until 2027-03-26 00:00, closed until 2027-08-26 00:00
+  #|2027-04-20 17:15: closed until 2027-08-26 00:00, open until 2027-09-16 00:00, closed until 2028-04-13 00:00
+  #|2026-10-18 18:15: closed until 2027-03-25 00:00, open until 2027-03-26 00:00, closed until 2027-08-26 00:00
+  #|> 04:00-21:15; easter +2 days
+  #|2024-02-29 12:00: open until 2024-02-29 21:15, closed until 2024-03-01 04:00, open until 2024-03-01 21:15
+  #|2024-12-31 23:30: closed until 2025-01-01 04:00, open until 2025-01-01 21:15, closed until 2025-01-02 04:00
+  #|2027-02-11 16:00: open until 2027-02-11 21:15, closed until 2027-02-12 04:00, open until 2027-02-12 21:15
+  #|2027-04-20 17:15: open until 2027-04-20 21:15, closed until 2027-04-21 04:00, open until 2027-04-21 21:15
+  #|2026-10-18 18:15: open until 2026-10-18 21:15, closed until 2026-10-19 04:00, open until 2026-10-19 21:15
+  #|> sunset-09:30
+  #|2024-02-29 12:00: closed until 2024-02-29 19:00, open until 2024-03-01 09:30, closed until 2024-03-01 19:00
+  #|2024-12-31 23:30: open until 2025-01-01 09:30, closed until 2025-01-01 19:00, open until 2025-01-02 09:30
+  #|2027-02-11 16:00: closed until 2027-02-11 19:00, open until 2027-02-12 09:30, closed until 2027-02-12 19:00
+  #|2027-04-20 17:15: closed until 2027-04-20 19:00, open until 2027-04-21 09:30, closed until 2027-04-21 19:00
+  #|2026-10-18 18:15: closed until 2026-10-18 19:00, open until 2026-10-19 09:30, closed until 2026-10-19 19:00
+  #|> Dec 24 18:00-03:00, week 25 02:00-01:00+, Th,PH +5 days 10:15-06:00 off
+  #|2024-02-29 12:00: closed until 2024-06-17 02:00, open until 2024-06-18 01:00, closed until 2024-06-18 02:00
+  #|2024-12-31 23:30: closed until 2025-06-16 02:00, open until 2025-06-17 01:00, closed until 2025-06-17 02:00
+  #|2027-02-11 16:00: closed until 2027-06-21 02:00, open until 2027-06-22 01:00, closed until 2027-06-22 02:00
+  #|2027-04-20 17:15: closed until 2027-06-21 02:00, open until 2027-06-22 01:00, closed until 2027-06-22 02:00
+  #|2026-10-18 18:15: closed until 2027-06-21 02:00, open until 2027-06-22 01:00, closed until 2027-06-22 02:00
+  #|> 24/7; Fr-Mo,Th-Sa,PH +1 day
   #|2024-02-29 12:00: open until 2028-04-08 12:00
   #|2024-12-31 23:30: open until 2029-02-08 23:30
   #|2027-02-11 16:00: open until 2031-03-22 16:00
   #|2027-04-20 17:15: open until 2031-05-29 17:15
   #|2026-10-18 18:15: open until 2030-11-26 18:15
-  #|> dusk-sunrise; May 15-Jan 7+Su Mo-We sunrise-15:30 unknown, 12:15-11:59 "call us"
-  #|2024-02-29 12:00: closed until 2024-02-29 12:15, open "call us" until 2024-03-01 11:59, closed until 2024-03-01 12:15
-  #|2024-12-31 23:30: open "call us" until 2025-01-01 11:59, unknown until 2025-01-01 12:15, open "call us" until 2025-01-02 11:59
-  #|2027-02-11 16:00: open "call us" until 2027-02-12 11:59, closed until 2027-02-12 12:15, open "call us" until 2027-02-13 11:59
-  #|2027-04-20 17:15: open "call us" until 2027-04-21 11:59, closed until 2027-04-21 12:15, open "call us" until 2027-04-22 11:59
-  #|2026-10-18 18:15: open "call us" until 2026-10-19 11:59, unknown until 2026-10-19 12:15, open "call us" until 2026-10-20 11:59
-  #|> 2026-2028 16:15-10:59,11:00-14:00,01:00-21:30
-  #|2024-02-29 12:00: closed until 2026-01-01 01:00, open until 2028-04-08 12:00
-  #|2024-12-31 23:30: closed until 2026-01-01 01:00, open until 2029-01-01 10:59, closed until 2029-02-08 23:30
-  #|2027-02-11 16:00: open until 2029-01-01 10:59, closed until 2031-03-22 16:00
-  #|2027-04-20 17:15: open until 2029-01-01 10:59, closed until 2031-05-29 17:15
-  #|2026-10-18 18:15: open until 2029-01-01 10:59, closed until 2030-11-26 18:15
-  #|> Apr-Apr week 50-51 sunrise-14:30,07:15-04:00,15:00-dusk; We-Th 04:30-15:00
-  #|2024-02-29 12:00: open until 2024-02-29 15:00, closed until 2024-03-06 04:30, open until 2024-03-06 15:00
-  #|2024-12-31 23:30: closed until 2025-01-01 04:30, open until 2025-01-01 15:00, closed until 2025-01-02 04:30
-  #|2027-02-11 16:00: closed until 2027-02-17 04:30, open until 2027-02-17 15:00, closed until 2027-02-18 04:30
-  #|2027-04-20 17:15: closed until 2027-04-21 04:30, open until 2027-04-21 15:00, closed until 2027-04-22 04:30
-  #|2026-10-18 18:15: closed until 2026-10-21 04:30, open until 2026-10-21 15:00, closed until 2026-10-22 04:30
-  #|> week 44 12:30-14:00, 20:00-08:30; Sa[-2],Su-Fr 09:59-09:00, 22:59-20:00; Su[2-4] 21:00-12:00 closed; Dec 14-Mo,Jun-Jul sunset-18:00
-  #|2024-02-29 12:00: open until 2024-03-02 20:00, closed until 2024-03-03 09:59, open until 2024-03-09 20:00
-  #|2024-12-31 23:30: open until 2025-01-04 20:00, closed until 2025-01-05 09:59, open until 2025-01-11 20:00
-  #|2027-02-11 16:00: open until 2027-02-13 20:00, closed until 2027-02-14 09:59, open until 2027-02-14 21:00
-  #|2027-04-20 17:15: open until 2027-04-24 20:00, closed until 2027-04-25 09:59, open until 2027-04-25 21:00
-  #|2026-10-18 18:15: open until 2026-10-18 21:00, closed until 2026-10-19 12:00, open until 2026-10-25 21:00
-  #|> 17:59-16:15; 13:59-03:00 unknown; 24/7; Tu-We,PH 01:30-13:00
-  #|2024-02-29 12:00: open until 2024-03-05 00:00, closed until 2024-03-05 01:30, open until 2024-03-05 13:00
-  #|2024-12-31 23:30: closed until 2025-01-01 01:30, open until 2025-01-01 13:00, closed until 2025-01-02 00:00
-  #|2027-02-11 16:00: open until 2027-02-16 00:00, closed until 2027-02-16 01:30, open until 2027-02-16 13:00
-  #|2027-04-20 17:15: closed until 2027-04-21 01:30, open until 2027-04-21 13:00, closed until 2027-04-22 00:00
-  #|2026-10-18 18:15: open until 2026-10-20 00:00, closed until 2026-10-20 01:30, open until 2026-10-20 13:00
-  #|> 2025 May 6-2024 Aug 4 Tu-Th sunset-08:30
+  #|> 13:59-dawn; We-Tu,Sa-Fr,Tu-Fr 15:00-16:00
+  #|2024-02-29 12:00: closed until 2024-02-29 15:00, open until 2024-02-29 16:00, closed until 2024-03-01 15:00
+  #|2024-12-31 23:30: closed until 2025-01-01 15:00, open until 2025-01-01 16:00, closed until 2025-01-02 15:00
+  #|2027-02-11 16:00: closed until 2027-02-12 15:00, open until 2027-02-12 16:00, closed until 2027-02-13 15:00
+  #|2027-04-20 17:15: closed until 2027-04-21 15:00, open until 2027-04-21 16:00, closed until 2027-04-22 15:00
+  #|2026-10-18 18:15: closed until 2026-10-19 15:00, open until 2026-10-19 16:00, closed until 2026-10-20 15:00
+  #|> 24/7 off, Sa[5],Tu-Mo,PH 13:30-21:30; PH 00:15-11:00
+  #|2024-02-29 12:00: closed until 2024-02-29 13:30, open until 2024-02-29 21:30, closed until 2024-03-01 13:30
+  #|2024-12-31 23:30: closed until 2025-01-01 00:15, open until 2025-01-01 11:00, closed until 2025-01-02 13:30
+  #|2027-02-11 16:00: open until 2027-02-11 21:30, closed until 2027-02-12 13:30, open until 2027-02-12 21:30
+  #|2027-04-20 17:15: open until 2027-04-20 21:30, closed until 2027-04-21 13:30, open until 2027-04-21 21:30
+  #|2026-10-18 18:15: open until 2026-10-18 21:30, closed until 2026-10-19 13:30, open until 2026-10-19 21:30
+  #|> 24/7
+  #|2024-02-29 12:00: open until 2028-04-08 12:00
+  #|2024-12-31 23:30: open until 2029-02-08 23:30
+  #|2027-02-11 16:00: open until 2031-03-22 16:00
+  #|2027-04-20 17:15: open until 2031-05-29 17:15
+  #|2026-10-18 18:15: open until 2030-11-26 18:15
+  #|> 2026 Dec 24-Apr 4 -3 days week 38-46/3 Th-Th,SH 22:30-15:15, week 08 We,Su-Tu,SH sunset-15:15,04:59-12:00+
+  #|2024-02-29 12:00: closed until 2025-02-17 04:59, open until 2025-02-17 12:00, closed until 2025-02-17 19:00
+  #|2024-12-31 23:30: closed until 2025-02-17 04:59, open until 2025-02-17 12:00, closed until 2025-02-17 19:00
+  #|2027-02-11 16:00: closed until 2027-02-22 04:59, open until 2027-02-22 12:00, closed until 2027-02-22 19:00
+  #|2027-04-20 17:15: closed until 2028-02-21 04:59, open until 2028-02-21 12:00, closed until 2028-02-21 19:00
+  #|2026-10-18 18:15: closed until 2027-02-22 04:59, open until 2027-02-22 12:00, closed until 2027-02-22 19:00
+  #|> Jan-Jul,2025 Mar 3 week 03-48/2 Tu 01:15-(sunset+03:59), 00:00-25:30+ off; 07:30-14:15,00:00-01:15, We-Th,Mo[5] 03:30-08:00
+  #|2024-02-29 12:00: open until 2024-02-29 14:15, closed until 2024-03-01 00:00, open until 2024-03-01 01:15
+  #|2024-12-31 23:30: closed until 2025-01-01 00:00, open until 2025-01-01 01:15, closed until 2025-01-01 03:30
+  #|2027-02-11 16:00: closed until 2027-02-12 00:00, open until 2027-02-12 01:15, closed until 2027-02-12 07:30
+  #|2027-04-20 17:15: closed until 2027-04-21 00:00, open until 2027-04-21 01:15, closed until 2027-04-21 03:30
+  #|2026-10-18 18:15: closed until 2026-10-19 00:00, open until 2026-10-19 01:15, closed until 2026-10-19 07:30
+  #|> Aug 4-27,May-Nov Fr 17:00-20:59; Sa; Sa
+  #|2024-02-29 12:00: closed until 2024-03-02 00:00, open until 2024-03-03 00:00, closed until 2024-03-09 00:00
+  #|2024-12-31 23:30: closed until 2025-01-04 00:00, open until 2025-01-05 00:00, closed until 2025-01-11 00:00
+  #|2027-02-11 16:00: closed until 2027-02-13 00:00, open until 2027-02-14 00:00, closed until 2027-02-20 00:00
+  #|2027-04-20 17:15: closed until 2027-04-24 00:00, open until 2027-04-25 00:00, closed until 2027-05-01 00:00
+  #|2026-10-18 18:15: closed until 2026-10-23 17:00, open until 2026-10-23 20:59, closed until 2026-10-24 00:00
+  #|> 20:59-21:59, 2023 Nov We[-1]+Su Fr[5]
+  #|2024-02-29 12:00: closed until 2024-02-29 20:59, open until 2024-02-29 21:59, closed until 2024-03-01 20:59
+  #|2024-12-31 23:30: closed until 2025-01-01 20:59, open until 2025-01-01 21:59, closed until 2025-01-02 20:59
+  #|2027-02-11 16:00: closed until 2027-02-11 20:59, open until 2027-02-11 21:59, closed until 2027-02-12 20:59
+  #|2027-04-20 17:15: closed until 2027-04-20 20:59, open until 2027-04-20 21:59, closed until 2027-04-21 20:59
+  #|2026-10-18 18:15: closed until 2026-10-18 20:59, open until 2026-10-18 21:59, closed until 2026-10-19 20:59
+  #|> Th-Fr,Mo-Tu,We[-1] 12:30-18:00,12:59-sunrise
+  #|2024-02-29 12:00: closed until 2024-02-29 12:30, open until 2024-03-01 07:00, closed until 2024-03-01 12:30
+  #|2024-12-31 23:30: open until 2025-01-01 07:00, closed until 2025-01-02 12:30, open until 2025-01-03 07:00
+  #|2027-02-11 16:00: open until 2027-02-12 07:00, closed until 2027-02-12 12:30, open until 2027-02-13 07:00
+  #|2027-04-20 17:15: open until 2027-04-21 07:00, closed until 2027-04-22 12:30, open until 2027-04-23 07:00
+  #|2026-10-18 18:15: closed until 2026-10-19 12:30, open until 2026-10-20 07:00, closed until 2026-10-20 12:30
+  #|> 2023 Sep-Jan PH 22:15-(dusk-03:00); 12:00-19:15
+  #|2024-02-29 12:00: open until 2024-02-29 19:15, closed until 2024-03-01 12:00, open until 2024-03-01 19:15
+  #|2024-12-31 23:30: closed until 2025-01-01 12:00, open until 2025-01-01 19:15, closed until 2025-01-02 12:00
+  #|2027-02-11 16:00: open until 2027-02-11 19:15, closed until 2027-02-12 12:00, open until 2027-02-12 19:15
+  #|2027-04-20 17:15: open until 2027-04-20 19:15, closed until 2027-04-21 12:00, open until 2027-04-21 19:15
+  #|2026-10-18 18:15: open until 2026-10-18 19:15, closed until 2026-10-19 12:00, open until 2026-10-19 19:15
+  #|> Th-Tu,PH +5 days 23:30-14:59,20:00-18:00,19:00-05:30; 2025-2028 Tu
+  #|2024-02-29 12:00: closed until 2024-02-29 19:00, open until 2024-03-01 18:00, closed until 2024-03-01 19:00
+  #|2024-12-31 23:30: open until 2025-01-01 18:00, closed until 2025-01-02 19:00, open until 2025-01-03 18:00
+  #|2027-02-11 16:00: closed until 2027-02-11 19:00, open until 2027-02-12 18:00, closed until 2027-02-12 19:00
+  #|2027-04-20 17:15: open until 2027-04-21 18:00, closed until 2027-04-22 19:00, open until 2027-04-23 18:00
+  #|2026-10-18 18:15: closed until 2026-10-18 19:00, open until 2026-10-19 18:00, closed until 2026-10-19 19:00
+  #|> 12:30-09:00, 2025 Jun 24 Mo-Th,PH,PH 18:59-24:00, 21:30-09:00, 09:00-02:15; 24/7 off
   #|2024-02-29 12:00: closed until 2028-04-08 12:00
   #|2024-12-31 23:30: closed until 2029-02-08 23:30
   #|2027-02-11 16:00: closed until 2031-03-22 16:00
   #|2027-04-20 17:15: closed until 2031-05-29 17:15
   #|2026-10-18 18:15: closed until 2030-11-26 18:15
-  #|> Mo-We,SH 09:00-sunset; Fr-Fr
-  #|2024-02-29 12:00: closed until 2024-03-01 00:00, open until 2024-03-02 00:00, closed until 2024-03-04 09:00
-  #|2024-12-31 23:30: closed until 2025-01-01 09:00, open until 2025-01-01 19:00, closed until 2025-01-03 00:00
-  #|2027-02-11 16:00: closed until 2027-02-12 00:00, open until 2027-02-13 00:00, closed until 2027-02-15 09:00
-  #|2027-04-20 17:15: open until 2027-04-20 19:00, closed until 2027-04-21 09:00, open until 2027-04-21 19:00
-  #|2026-10-18 18:15: closed until 2026-10-19 09:00, open until 2026-10-19 19:00, closed until 2026-10-20 09:00
-  #|> Aug 23+Su-Sep 1,Aug 1 Mo,Mo,We-Su 20:00-19:15; 2023 Jul-Sep Sa[1,-1],Fr,PH "call us"
-  #|2024-02-29 12:00: closed until 2024-08-01 20:00, open until 2024-08-02 19:15, closed until 2024-08-25 20:00
-  #|2024-12-31 23:30: closed until 2025-08-01 20:00, open until 2025-08-02 19:15, closed until 2025-08-24 20:00
-  #|2027-02-11 16:00: closed until 2027-08-01 20:00, open until 2027-08-02 19:15, closed until 2027-08-29 20:00
-  #|2027-04-20 17:15: closed until 2027-08-01 20:00, open until 2027-08-02 19:15, closed until 2027-08-29 20:00
-  #|2026-10-18 18:15: closed until 2027-08-01 20:00, open until 2027-08-02 19:15, closed until 2027-08-29 20:00
-  #|> 2021+ Sa[1,3],Sa closed; Feb 9 12:00-15:00+
-  #|2024-02-29 12:00: closed until 2025-02-09 12:00, open until 2025-02-09 15:00, closed until 2026-02-09 12:00
-  #|2024-12-31 23:30: closed until 2025-02-09 12:00, open until 2025-02-09 15:00, closed until 2026-02-09 12:00
-  #|2027-02-11 16:00: closed until 2028-02-09 12:00, open until 2028-02-09 15:00, closed until 2029-02-09 12:00
-  #|2027-04-20 17:15: closed until 2028-02-09 12:00, open until 2028-02-09 15:00, closed until 2029-02-09 12:00
-  #|2026-10-18 18:15: closed until 2027-02-09 12:00, open until 2027-02-09 15:00, closed until 2028-02-09 12:00
-  #|> 2021 Su-Sa,PH -2 days,PH 00:59-24:30, 12:30-22:30, 14:00+; Su,Su-We 01:30-14:30,16:59-05:00,12:00-24:00 unknown, 16:15-00:00
-  #|2024-02-29 12:00: closed until 2024-02-29 16:15, open until 2024-03-01 00:00, closed until 2024-03-01 16:15
-  #|2024-12-31 23:30: open until 2025-01-01 00:00, unknown until 2025-01-01 16:15, open until 2025-01-02 00:00
-  #|2027-02-11 16:00: closed until 2027-02-11 16:15, open until 2027-02-12 00:00, closed until 2027-02-12 16:15
-  #|2027-04-20 17:15: open until 2027-04-21 00:00, unknown until 2027-04-21 16:15, open until 2027-04-22 00:00
-  #|2026-10-18 18:15: open until 2026-10-19 00:00, unknown until 2026-10-19 16:15, open until 2026-10-20 00:00
-  #|> Feb Th[2] +2 days-Jul 12,Jun-Sep We[1,3] +5 days,PH 00:59-01:00; 2025 Sep-Oct,Jun 24-Aug 16 Mo 18:00-00:00 unknown
-  #|2024-02-29 12:00: closed until 2024-03-11 00:59, open until 2024-03-11 01:00, closed until 2024-03-25 00:59
-  #|2024-12-31 23:30: closed until 2025-02-24 00:59, open until 2025-02-24 01:00, closed until 2025-03-10 00:59
-  #|2027-02-11 16:00: closed until 2027-02-22 00:59, open until 2027-02-22 01:00, closed until 2027-03-08 00:59
-  #|2027-04-20 17:15: closed until 2027-04-26 00:59, open until 2027-04-26 01:00, closed until 2027-05-10 00:59
-  #|2026-10-18 18:15: closed until 2027-02-22 00:59, open until 2027-02-22 01:00, closed until 2027-03-08 00:59
-  #|> 2023 Apr 22+Su-2025 Apr 24-Mo Tu-Sa,Th,Th-Fr; Dec 1-Sep We[-1]
-  #|2024-02-29 12:00: open until 2024-09-29 00:00, closed until 2024-10-01 00:00, open until 2024-10-06 00:00
-  #|2024-12-31 23:30: open until 2025-09-25 00:00, closed until 2025-12-01 00:00, open until 2026-10-01 00:00
-  #|2027-02-11 16:00: open until 2027-09-30 00:00, closed until 2027-12-01 00:00, open until 2028-09-28 00:00
-  #|2027-04-20 17:15: open until 2027-09-30 00:00, closed until 2027-12-01 00:00, open until 2028-09-28 00:00
-  #|2026-10-18 18:15: closed until 2026-12-01 00:00, open until 2027-09-30 00:00, closed until 2027-12-01 00:00
-  #|> Jul We[2]-Nov 13 04:30-15:00
-  #|2024-02-29 12:00: closed until 2024-07-10 04:30, open until 2024-07-10 15:00, closed until 2024-07-11 04:30
-  #|2024-12-31 23:30: closed until 2025-07-09 04:30, open until 2025-07-09 15:00, closed until 2025-07-10 04:30
-  #|2027-02-11 16:00: closed until 2027-07-14 04:30, open until 2027-07-14 15:00, closed until 2027-07-15 04:30
-  #|2027-04-20 17:15: closed until 2027-07-14 04:30, open until 2027-07-14 15:00, closed until 2027-07-15 04:30
-  #|2026-10-18 18:15: closed until 2026-10-19 04:30, open until 2026-10-19 15:00, closed until 2026-10-20 04:30
-  #|> 08:15-20:00 "按预约"; We-Th,Fr-Su 12:00-dawn; Su,Tu
-  #|2024-02-29 12:00: open until 2024-03-01 06:00, closed until 2024-03-01 12:00, open until 2024-03-02 06:00
-  #|2024-12-31 23:30: open until 2025-01-01 00:00, closed until 2025-01-01 12:00, open until 2025-01-02 06:00
-  #|2027-02-11 16:00: open until 2027-02-12 06:00, closed until 2027-02-12 12:00, open until 2027-02-13 06:00
-  #|2027-04-20 17:15: open until 2027-04-21 00:00, closed until 2027-04-21 12:00, open until 2027-04-22 06:00
-  #|2026-10-18 18:15: open until 2026-10-19 00:00, closed until 2026-10-19 08:15, open "按预约" until 2026-10-19 20:00
-  #|> Apr 24 -3 days-Feb Tu[1],2027 Aug 22 PH +1 day; Jul 26-Mo-Jan 5,easter+Su-Oct 17 Su 19:30-10:00 "按预约"
-  #|2024-02-29 12:00: closed until 2024-03-31 19:30, open "按预约" until 2024-04-01 10:00, closed until 2024-04-07 19:30
-  #|2024-12-31 23:30: closed until 2025-01-02 00:00, open until 2025-01-03 00:00, closed until 2025-01-05 19:30
-  #|2027-02-11 16:00: closed until 2027-03-28 19:30, open "按预约" until 2027-03-29 10:00, closed until 2027-04-04 19:30
-  #|2027-04-20 17:15: closed until 2027-04-25 19:30, open "按预约" until 2027-04-26 10:00, closed until 2027-05-02 19:30
-  #|2026-10-18 18:15: closed until 2026-10-18 19:30, open "按预约" until 2026-10-19 10:00, closed until 2026-10-25 19:30
-  #|> Jan 3-May 8,May 4-Dec 17-Mo week 46 Sa-Tu 12:15-19:15; Apr-Aug Su[-2] 12:15-(dawn-01:00),dawn-(dusk-03:15) closed, 09:00-00:59 unknown, 14:30-01:30 closed
-  #|2024-02-29 12:00: unknown until 2024-02-29 14:30, closed until 2024-03-01 09:00, unknown until 2024-03-01 14:30
-  #|2024-12-31 23:30: closed until 2025-01-01 09:00, unknown until 2025-01-01 14:30, closed until 2025-01-02 09:00
-  #|2027-02-11 16:00: closed until 2027-02-12 09:00, unknown until 2027-02-12 14:30, closed until 2027-02-13 09:00
-  #|2027-04-20 17:15: closed until 2027-04-21 09:00, unknown until 2027-04-21 14:30, closed until 2027-04-22 09:00
-  #|2026-10-18 18:15: closed until 2026-10-19 09:00, unknown until 2026-10-19 14:30, closed until 2026-10-20 09:00
-  #|> Fr[5]; Nov-Apr We-We sunrise-06:15 "按预约"; Jun-Feb (sunrise+01:00)+,08:15-24:15,18:59-08:00
-  #|2024-02-29 12:00: open until 2024-03-01 08:00, closed until 2024-03-06 07:00, open "按预约" until 2024-03-07 06:15
-  #|2024-12-31 23:30: open until 2025-03-01 08:00, closed until 2025-03-05 07:00, open "按预约" until 2025-03-06 06:15
-  #|2027-02-11 16:00: open until 2027-03-01 08:00, closed until 2027-03-03 07:00, open "按预约" until 2027-03-04 06:15
-  #|2027-04-20 17:15: closed until 2027-04-21 07:00, open "按预约" until 2027-04-22 06:15, closed until 2027-04-28 07:00
-  #|2026-10-18 18:15: open until 2027-03-01 08:00, closed until 2027-03-03 07:00, open "按预约" until 2027-03-04 06:15
-  #|> Su[-1] +5 days 23:59-08:00,13:00-24:00 "按预约"; Tu[1,3] (sunset-02:59)-07:00,21:15-08:00,sunset-26:30
-  #|2024-02-29 12:00: closed until 2024-03-01 13:00, open "按预约" until 2024-03-02 08:00, closed until 2024-03-05 16:01
-  #|2024-12-31 23:30: closed until 2025-01-03 13:00, open "按预约" until 2025-01-04 08:00, closed until 2025-01-07 16:01
-  #|2027-02-11 16:00: closed until 2027-02-16 16:01, open until 2027-02-17 08:00, closed until 2027-03-02 16:01
-  #|2027-04-20 17:15: open until 2027-04-21 08:00, closed until 2027-04-30 13:00, open "按预约" until 2027-05-01 08:00
-  #|2026-10-18 18:15: closed until 2026-10-20 16:01, open until 2026-10-21 08:00, closed until 2026-10-30 13:00
-  #|> week 21 Sa-Sa closed
+  #|> 22:15-07:30 unknown
+  #|2024-02-29 12:00: closed until 2024-02-29 22:15, unknown until 2024-03-01 07:30, closed until 2024-03-01 22:15
+  #|2024-12-31 23:30: unknown until 2025-01-01 07:30, closed until 2025-01-01 22:15, unknown until 2025-01-02 07:30
+  #|2027-02-11 16:00: closed until 2027-02-11 22:15, unknown until 2027-02-12 07:30, closed until 2027-02-12 22:15
+  #|2027-04-20 17:15: closed until 2027-04-20 22:15, unknown until 2027-04-21 07:30, closed until 2027-04-21 22:15
+  #|2026-10-18 18:15: closed until 2026-10-18 22:15, unknown until 2026-10-19 07:30, closed until 2026-10-19 22:15
+  #|> Su[2-4],Mo-Su,SH 00:30-14:30
+  #|2024-02-29 12:00: open until 2024-02-29 14:30, closed until 2024-03-01 00:30, open until 2024-03-01 14:30
+  #|2024-12-31 23:30: closed until 2025-01-01 00:30, open until 2025-01-01 14:30, closed until 2025-01-02 00:30
+  #|2027-02-11 16:00: closed until 2027-02-12 00:30, open until 2027-02-12 14:30, closed until 2027-02-13 00:30
+  #|2027-04-20 17:15: closed until 2027-04-21 00:30, open until 2027-04-21 14:30, closed until 2027-04-22 00:30
+  #|2026-10-18 18:15: closed until 2026-10-19 00:30, open until 2026-10-19 14:30, closed until 2026-10-20 00:30
+  #|> Tu-Sa 23:00-16:15+ "call us"; 08:00-14:30 unknown
+  #|2024-02-29 12:00: unknown until 2024-02-29 14:30, closed until 2024-03-01 08:00, unknown until 2024-03-01 14:30
+  #|2024-12-31 23:30: closed until 2025-01-01 08:00, unknown until 2025-01-01 14:30, closed until 2025-01-02 08:00
+  #|2027-02-11 16:00: closed until 2027-02-12 08:00, unknown until 2027-02-12 14:30, closed until 2027-02-13 08:00
+  #|2027-04-20 17:15: closed until 2027-04-21 08:00, unknown until 2027-04-21 14:30, closed until 2027-04-22 08:00
+  #|2026-10-18 18:15: closed until 2026-10-19 08:00, unknown until 2026-10-19 14:30, closed until 2026-10-20 08:00
+  #|> 10:00-21:00,20:59-22:59,11:15-sunset unknown, PH closed "按预约"; Mar 21-Jun 9 Sa-Su 00:00-09:59, 09:30-20:15 "call us"; week 42 Tu-Sa,Su[2],Fr-Sa 11:30-13:59, 09:00-12:30 off
+  #|2024-02-29 12:00: unknown until 2024-02-29 22:59, closed until 2024-03-01 10:00, unknown until 2024-03-01 22:59
+  #|2024-12-31 23:30: closed until 2025-01-01 00:00, closed "按预约" until 2025-01-02 00:00, closed until 2025-01-02 10:00
+  #|2027-02-11 16:00: unknown until 2027-02-11 22:59, closed until 2027-02-12 10:00, unknown until 2027-02-12 22:59
+  #|2027-04-20 17:15: unknown until 2027-04-20 22:59, closed until 2027-04-21 10:00, unknown until 2027-04-21 22:59
+  #|2026-10-18 18:15: unknown until 2026-10-18 22:59, closed until 2026-10-19 10:00, unknown until 2026-10-19 22:59
+  #|> week 13; 24/7 open, Sa,Sa-Sa 14:00-24:30, 00:59-24:30; easter-Mo-Mar 19 Su-We,Su 18:15-18:59 unknown
+  #|2024-02-29 12:00: open until 2024-03-03 00:00, closed until 2024-03-03 18:15, unknown until 2024-03-03 18:59
+  #|2024-12-31 23:30: closed until 2025-01-01 18:15, unknown until 2025-01-01 18:59, closed until 2025-01-02 00:00
+  #|2027-02-11 16:00: open until 2027-02-14 00:00, closed until 2027-02-14 18:15, unknown until 2027-02-14 18:59
+  #|2027-04-20 17:15: closed until 2027-04-20 18:15, unknown until 2027-04-20 18:59, closed until 2027-04-21 18:15
+  #|2026-10-18 18:15: unknown until 2026-10-18 18:59, closed until 2026-10-19 18:15, unknown until 2026-10-19 18:59
+  #|> 17:00-26:00,12:00-24:00,07:59-(dusk-03:00), Dec 5 Mo[2-4] +1 day 03:59-24:59, 00:30-(dawn-02:30)
+  #|2024-02-29 12:00: open until 2024-03-01 02:00, closed until 2024-03-01 07:59, open until 2024-03-02 02:00
+  #|2024-12-31 23:30: open until 2025-01-01 02:00, closed until 2025-01-01 07:59, open until 2025-01-02 02:00
+  #|2027-02-11 16:00: open until 2027-02-12 02:00, closed until 2027-02-12 07:59, open until 2027-02-13 02:00
+  #|2027-04-20 17:15: open until 2027-04-21 02:00, closed until 2027-04-21 07:59, open until 2027-04-22 02:00
+  #|2026-10-18 18:15: open until 2026-10-19 02:00, closed until 2026-10-19 07:59, open until 2026-10-20 02:00
+  #|> 2020-2027 May-Mar PH 18:59-25:59; Jan-Oct
+  #|2024-02-29 12:00: open until 2024-11-01 00:00, closed until 2024-12-25 18:59, open until 2024-12-26 01:59
+  #|2024-12-31 23:30: closed until 2025-01-01 00:00, open until 2025-11-01 00:00, closed until 2026-01-01 00:00
+  #|2027-02-11 16:00: open until 2027-11-01 00:00, closed until 2028-01-01 00:00, open until 2028-11-01 00:00
+  #|2027-04-20 17:15: open until 2027-11-01 00:00, closed until 2028-01-01 00:00, open until 2028-11-01 00:00
+  #|2026-10-18 18:15: open until 2026-11-01 00:00, closed until 2027-01-01 00:00, open until 2027-11-01 00:00
+  #|> 2026 Jan 3 unknown; 03:15-16:15, 13:15-23:30, 2026 Tu[1,-1],Su off; 2026 Nov 7,Apr-Mar
+  #|2024-02-29 12:00: open until 2028-04-08 12:00
+  #|2024-12-31 23:30: open until 2029-02-08 23:30
+  #|2027-02-11 16:00: open until 2031-03-22 16:00
+  #|2027-04-20 17:15: open until 2031-05-29 17:15
+  #|2026-10-18 18:15: open until 2030-11-26 18:15
+  #|> Apr 26 week 16-37 We-Th 20:00-15:00; Oct-Jun,Aug 13-Jan 27 01:15-07:00, 08:59-14:30; Feb 00:00-13:00; 2020 Tu,Th,Su 07:30-22:00, 04:00-13:00
+  #|2024-02-29 12:00: open until 2024-02-29 13:00, closed until 2024-03-01 01:15, open until 2024-03-01 07:00
+  #|2024-12-31 23:30: closed until 2025-01-01 01:15, open until 2025-01-01 07:00, closed until 2025-01-01 08:59
+  #|2027-02-11 16:00: closed until 2027-02-12 00:00, open until 2027-02-12 13:00, closed until 2027-02-13 00:00
+  #|2027-04-20 17:15: closed until 2027-04-21 01:15, open until 2027-04-21 07:00, closed until 2027-04-21 08:59
+  #|2026-10-18 18:15: closed until 2026-10-19 01:15, open until 2026-10-19 07:00, closed until 2026-10-19 08:59
+  #|> 24/7 off; week 28-53 Sa-We,Tu[1],Fr 01:30-10:15, 2026 Apr Sa-Fr,SH 19:00-02:15,07:30-15:59,18:00-01:15 "按预约"
+  #|2024-02-29 12:00: closed until 2024-07-08 01:30, open until 2024-07-08 10:15, closed until 2024-07-09 01:30
+  #|2024-12-31 23:30: closed until 2025-07-07 01:30, open until 2025-07-07 10:15, closed until 2025-07-08 01:30
+  #|2027-02-11 16:00: closed until 2027-07-12 01:30, open until 2027-07-12 10:15, closed until 2027-07-13 01:30
+  #|2027-04-20 17:15: closed until 2027-07-12 01:30, open until 2027-07-12 10:15, closed until 2027-07-13 01:30
+  #|2026-10-18 18:15: closed until 2026-10-19 01:30, open until 2026-10-19 10:15, closed until 2026-10-20 01:30
+  #|> Mar-Jul,Aug 13-easter+Su dawn-(dusk-03:15) closed; 11:00-16:00 off
   #|2024-02-29 12:00: closed until 2028-04-08 12:00
   #|2024-12-31 23:30: closed until 2029-02-08 23:30
   #|2027-02-11 16:00: closed until 2031-03-22 16:00
   #|2027-04-20 17:15: closed until 2031-05-29 17:15
   #|2026-10-18 18:15: closed until 2030-11-26 18:15
-  #|> Sa-Mo,PH closed; 18:00-20:15,dawn-dawn unknown
-  #|2024-02-29 12:00: unknown until 2028-04-08 12:00
-  #|2024-12-31 23:30: unknown until 2029-02-08 23:30
-  #|2027-02-11 16:00: unknown until 2031-03-22 16:00
-  #|2027-04-20 17:15: unknown until 2031-05-29 17:15
-  #|2026-10-18 18:15: unknown until 2030-11-26 18:15
-  #|> Sa,Sa-Th 07:00-14:30 closed
-  #|2024-02-29 12:00: closed until 2028-04-08 12:00
-  #|2024-12-31 23:30: closed until 2029-02-08 23:30
-  #|2027-02-11 16:00: closed until 2031-03-22 16:00
-  #|2027-04-20 17:15: closed until 2031-05-29 17:15
-  #|2026-10-18 18:15: closed until 2030-11-26 18:15
-  #|> Mo-Th; Tu-Fr,Tu[2-4],We 21:30+, 05:00-26:00; Fr,Tu-Tu,PH 14:00-02:59,sunrise-05:00,15:00-09:59, 2026 We-Tu,Sa,Mo
-  #|2024-02-29 12:00: open until 2024-03-01 00:00, closed until 2024-03-01 07:00, open until 2024-03-02 02:00
-  #|2024-12-31 23:30: open until 2025-01-02 02:00, closed until 2025-01-02 05:00, open until 2025-01-03 00:00
-  #|2027-02-11 16:00: open until 2027-02-12 00:00, closed until 2027-02-12 07:00, open until 2027-02-13 02:00
-  #|2027-04-20 17:15: open until 2027-04-21 02:00, closed until 2027-04-21 05:00, open until 2027-04-22 02:00
-  #|2026-10-18 18:15: open until 2027-01-01 00:00, closed until 2027-01-01 07:00, open until 2027-01-02 02:00
-  #|> week 33-48 "按预约", Th-Su,Fr-We,SH 03:00-24:30 closed
-  #|2024-02-29 12:00: closed until 2024-08-12 00:30, open "按预约" until 2024-08-12 03:00, closed until 2024-08-13 00:30
-  #|2024-12-31 23:30: closed until 2025-08-11 00:30, open "按预约" until 2025-08-11 03:00, closed until 2025-08-12 00:30
-  #|2027-02-11 16:00: closed until 2027-08-16 00:30, open "按预约" until 2027-08-16 03:00, closed until 2027-08-17 00:30
-  #|2027-04-20 17:15: closed until 2027-08-16 00:30, open "按预约" until 2027-08-16 03:00, closed until 2027-08-17 00:30
-  #|2026-10-18 18:15: closed until 2026-10-19 00:30, open "按预约" until 2026-10-19 03:00, closed until 2026-10-20 00:30
+  #|> Tu-Su,Su,We[1] closed; Fr[5]; Nov-Apr We-We 05:00-09:30 open; 24/7 "按预约"
+  #|2024-02-29 12:00: open "按预约" until 2028-04-08 12:00
+  #|2024-12-31 23:30: open "按预约" until 2029-02-08 23:30
+  #|2027-02-11 16:00: open "按预约" until 2031-03-22 16:00
+  #|2027-04-20 17:15: open "按预约" until 2031-05-29 17:15
+  #|2026-10-18 18:15: open "按预约" until 2030-11-26 18:15
+  #|> week 29-35 Th; 16:15-20:30, 2026 23:30-dawn; Th[-1] +5 days,We,Tu 02:15-11:00 open
+  #|2024-02-29 12:00: closed until 2024-02-29 16:15, open until 2024-02-29 20:30, closed until 2024-03-01 16:15
+  #|2024-12-31 23:30: closed until 2025-01-01 02:15, open until 2025-01-01 11:00, closed until 2025-01-02 16:15
+  #|2027-02-11 16:00: closed until 2027-02-11 16:15, open until 2027-02-11 20:30, closed until 2027-02-12 16:15
+  #|2027-04-20 17:15: closed until 2027-04-21 02:15, open until 2027-04-21 11:00, closed until 2027-04-22 16:15
+  #|2026-10-18 18:15: open until 2026-10-18 20:30, closed until 2026-10-18 23:30, open until 2026-10-19 06:00
+  #|> week 29 Fr-Fr 17:15-24:00,21:15-08:00,sunset-26:30; Dec-Sep Tu,Fr,Fr[1,-1] 11:00-20:00 closed, 08:59+ closed; 09:15-12:59,04:59-14:00
+  #|2024-02-29 12:00: open until 2024-02-29 14:00, closed until 2024-03-01 04:59, open until 2024-03-01 14:00
+  #|2024-12-31 23:30: closed until 2025-01-01 04:59, open until 2025-01-01 14:00, closed until 2025-01-02 04:59
+  #|2027-02-11 16:00: closed until 2027-02-12 04:59, open until 2027-02-12 14:00, closed until 2027-02-13 04:59
+  #|2027-04-20 17:15: closed until 2027-04-21 04:59, open until 2027-04-21 14:00, closed until 2027-04-22 04:59
+  #|2026-10-18 18:15: closed until 2026-10-19 04:59, open until 2026-10-19 14:00, closed until 2026-10-20 04:59
+  #|> Sa[2] -2 days,Mo,PH 23:00-25:59, 18:00-20:00, 14:00-26:59
+  #|2024-02-29 12:00: closed until 2024-03-04 14:00, open until 2024-03-05 02:59, closed until 2024-03-07 14:00
+  #|2024-12-31 23:30: closed until 2025-01-01 14:00, open until 2025-01-02 02:59, closed until 2025-01-06 14:00
+  #|2027-02-11 16:00: open until 2027-02-12 02:59, closed until 2027-02-15 14:00, open until 2027-02-16 02:59
+  #|2027-04-20 17:15: closed until 2027-04-26 14:00, open until 2027-04-27 02:59, closed until 2027-05-03 14:00
+  #|2026-10-18 18:15: closed until 2026-10-19 14:00, open until 2026-10-20 02:59, closed until 2026-10-26 14:00
+  #|> 21:30+, 05:00-26:00; Fr,Tu-Tu,PH 14:00-14:59,02:59-04:30,04:00-06:00; Tu-Tu,Th
+  #|2024-02-29 12:00: open until 2024-03-01 00:00, closed until 2024-03-01 02:59, open until 2024-03-01 06:00
+  #|2024-12-31 23:30: open until 2025-01-01 00:00, closed until 2025-01-01 02:59, open until 2025-01-01 06:00
+  #|2027-02-11 16:00: open until 2027-02-12 00:00, closed until 2027-02-12 02:59, open until 2027-02-12 06:00
+  #|2027-04-20 17:15: open until 2027-04-21 02:00, closed until 2027-04-21 05:00, open until 2027-04-23 00:00
+  #|2026-10-18 18:15: open until 2026-10-19 02:00, closed until 2026-10-19 05:00, open until 2026-10-21 02:00
+  #|> Apr-May; Mo 09:15-16:15,09:00-16:59,02:59-08:00 closed; 00:30-17:30
+  #|2024-02-29 12:00: open until 2024-02-29 17:30, closed until 2024-03-01 00:30, open until 2024-03-01 17:30
+  #|2024-12-31 23:30: closed until 2025-01-01 00:30, open until 2025-01-01 17:30, closed until 2025-01-02 00:30
+  #|2027-02-11 16:00: open until 2027-02-11 17:30, closed until 2027-02-12 00:30, open until 2027-02-12 17:30
+  #|2027-04-20 17:15: open until 2027-04-20 17:30, closed until 2027-04-21 00:30, open until 2027-04-21 17:30
+  #|2026-10-18 18:15: closed until 2026-10-19 00:30, open until 2026-10-19 17:30, closed until 2026-10-20 00:30
   #|> We[5] -2 days,Su-Th (dusk+02:00)-20:59 closed, Nov 23-Apr 25+Su unknown; Nov 25-Nov Fr[-1] Th-Sa,Su-We
   #|2024-02-29 12:00: open until 2024-11-30 00:00, unknown until 2025-04-28 00:00, closed until 2025-11-23 00:00
   #|2024-12-31 23:30: unknown until 2025-04-28 00:00, closed until 2025-11-23 00:00, unknown until 2025-11-25 00:00
@@ -702,272 +690,302 @@ let golden_data : String =
   #|2027-02-11 16:00: open until 2027-02-12 00:15, closed until 2027-02-12 02:59, open until 2027-02-13 00:15
   #|2027-04-20 17:15: open until 2027-04-21 00:15, closed until 2027-04-22 02:59, open until 2027-04-23 00:15
   #|2026-10-18 18:15: open until 2026-10-19 00:15, closed until 2026-10-19 02:59, open until 2026-10-20 00:15
-  #|> Su[-2] sunrise-15:15,09:15-dawn,09:15-11:15; 21:30-dawn, sunrise-05:59
-  #|2024-02-29 12:00: open until 2024-03-01 06:00, closed until 2024-03-01 07:00, open until 2024-03-02 06:00
-  #|2024-12-31 23:30: open until 2025-01-01 06:00, closed until 2025-01-01 07:00, open until 2025-01-02 06:00
-  #|2027-02-11 16:00: open until 2027-02-12 06:00, closed until 2027-02-12 07:00, open until 2027-02-13 06:00
-  #|2027-04-20 17:15: open until 2027-04-21 06:00, closed until 2027-04-21 07:00, open until 2027-04-22 06:00
-  #|2026-10-18 18:15: open until 2026-10-19 06:00, closed until 2026-10-19 07:00, open until 2026-10-20 06:00
-  #|> Jun 20-23
-  #|2024-02-29 12:00: closed until 2024-06-20 00:00, open until 2024-06-24 00:00, closed until 2025-06-20 00:00
-  #|2024-12-31 23:30: closed until 2025-06-20 00:00, open until 2025-06-24 00:00, closed until 2026-06-20 00:00
-  #|2027-02-11 16:00: closed until 2027-06-20 00:00, open until 2027-06-24 00:00, closed until 2028-06-20 00:00
-  #|2027-04-20 17:15: closed until 2027-06-20 00:00, open until 2027-06-24 00:00, closed until 2028-06-20 00:00
-  #|2026-10-18 18:15: closed until 2027-06-20 00:00, open until 2027-06-24 00:00, closed until 2028-06-20 00:00
-  #|> Sa-Th
-  #|2024-02-29 12:00: open until 2024-03-01 00:00, closed until 2024-03-02 00:00, open until 2024-03-08 00:00
-  #|2024-12-31 23:30: open until 2025-01-03 00:00, closed until 2025-01-04 00:00, open until 2025-01-10 00:00
-  #|2027-02-11 16:00: open until 2027-02-12 00:00, closed until 2027-02-13 00:00, open until 2027-02-19 00:00
-  #|2027-04-20 17:15: open until 2027-04-23 00:00, closed until 2027-04-24 00:00, open until 2027-04-30 00:00
-  #|2026-10-18 18:15: open until 2026-10-23 00:00, closed until 2026-10-24 00:00, open until 2026-10-30 00:00
-  #|> Nov 9-Apr 25-Mo,Nov Th[4] -3 days-Mar Tu[1] 00:30-dawn, week 07-47 12:00-(sunrise-03:15)+,11:00-25:30,23:15-22:00 closed, Su-Sa sunset-19:15
-  #|2024-02-29 12:00: closed until 2024-02-29 19:00, open until 2024-02-29 19:15, closed until 2024-03-01 19:00
-  #|2024-12-31 23:30: closed until 2025-01-01 00:30, open until 2025-01-01 06:00, closed until 2025-01-01 19:00
-  #|2027-02-11 16:00: closed until 2027-02-11 19:00, open until 2027-02-11 19:15, closed until 2027-02-12 00:30
-  #|2027-04-20 17:15: closed until 2027-04-20 19:00, open until 2027-04-20 19:15, closed until 2027-04-21 19:00
-  #|2026-10-18 18:15: closed until 2026-10-18 19:00, open until 2026-10-18 19:15, closed until 2026-10-19 19:00
-  #|> 24/7; 09:30-00:59,14:00-04:00,20:59-(dusk+02:00)+
-  #|2024-02-29 12:00: open until 2024-03-01 04:00, closed until 2024-03-01 09:30, open until 2024-03-02 04:00
-  #|2024-12-31 23:30: open until 2025-01-01 04:00, closed until 2025-01-01 09:30, open until 2025-01-02 04:00
-  #|2027-02-11 16:00: open until 2027-02-12 04:00, closed until 2027-02-12 09:30, open until 2027-02-13 04:00
-  #|2027-04-20 17:15: open until 2027-04-21 04:00, closed until 2027-04-21 09:30, open until 2027-04-22 04:00
-  #|2026-10-18 18:15: open until 2026-10-19 04:00, closed until 2026-10-19 09:30, open until 2026-10-20 04:00
-  #|> 13:15-09:30,dusk-01:00 open; Mar 3-Nov 12 -3 days We 01:15-26:15,11:59-22:30
-  #|2024-02-29 12:00: closed until 2024-02-29 13:15, open until 2024-03-01 09:30, closed until 2024-03-01 13:15
-  #|2024-12-31 23:30: open until 2025-01-01 09:30, closed until 2025-01-01 13:15, open until 2025-01-02 09:30
-  #|2027-02-11 16:00: open until 2027-02-12 09:30, closed until 2027-02-12 13:15, open until 2027-02-13 09:30
-  #|2027-04-20 17:15: open until 2027-04-21 00:00, closed until 2027-04-21 01:15, open until 2027-04-22 09:30
-  #|2026-10-18 18:15: open until 2026-10-19 09:30, closed until 2026-10-19 13:15, open until 2026-10-20 09:30
-  #|> 17:00-(dawn-00:00)
-  #|2024-02-29 12:00: closed until 2024-02-29 17:00, open until 2024-03-01 06:00, closed until 2024-03-01 17:00
-  #|2024-12-31 23:30: open until 2025-01-01 06:00, closed until 2025-01-01 17:00, open until 2025-01-02 06:00
-  #|2027-02-11 16:00: closed until 2027-02-11 17:00, open until 2027-02-12 06:00, closed until 2027-02-12 17:00
-  #|2027-04-20 17:15: open until 2027-04-21 06:00, closed until 2027-04-21 17:00, open until 2027-04-22 06:00
-  #|2026-10-18 18:15: open until 2026-10-19 06:00, closed until 2026-10-19 17:00, open until 2026-10-20 06:00
-  #|> 2024 easter-2024 Dec 23 +2 days,Nov-Sep
-  #|2024-02-29 12:00: open until 2025-10-01 00:00, closed until 2025-11-01 00:00, open until 2026-10-01 00:00
-  #|2024-12-31 23:30: open until 2025-10-01 00:00, closed until 2025-11-01 00:00, open until 2026-10-01 00:00
-  #|2027-02-11 16:00: open until 2027-10-01 00:00, closed until 2027-11-01 00:00, open until 2028-10-01 00:00
-  #|2027-04-20 17:15: open until 2027-10-01 00:00, closed until 2027-11-01 00:00, open until 2028-10-01 00:00
-  #|2026-10-18 18:15: closed until 2026-11-01 00:00, open until 2027-10-01 00:00, closed until 2027-11-01 00:00
-  #|> 2021-2025 2024 Mar 10 (sunset-01:00)-08:30, (dawn-00:59)-13:00; Nov 27-06,2026 Nov Mo[2]-2024 Oct 13+Su (sunrise+03:59)-06:30,23:59-14:00
-  #|2024-02-29 12:00: closed until 2024-03-10 05:01, open until 2024-03-10 13:00, closed until 2024-03-10 18:00
-  #|2024-12-31 23:30: closed until 2025-11-27 10:59, open until 2025-12-07 14:00, closed until 2026-11-27 10:59
-  #|2027-02-11 16:00: closed until 2027-11-27 10:59, open until 2027-12-07 14:00, closed until 2028-11-27 10:59
-  #|2027-04-20 17:15: closed until 2027-11-27 10:59, open until 2027-12-07 14:00, closed until 2028-11-27 10:59
-  #|2026-10-18 18:15: closed until 2026-11-27 10:59, open until 2026-12-07 14:00, closed until 2027-11-27 10:59
-  #|> 2021 Dec-Dec,Jan 14-01 Fr 03:15-20:00; May-Oct,Jan-Feb Mo-We,Sa[2-4] 17:30-08:59 off, 10:00-12:15, Jun 23+ Fr-Mo,PH 22:00-04:15 closed
-  #|2024-02-29 12:00: open until 2024-02-29 12:15, closed until 2024-03-01 10:00, open until 2024-03-01 12:15
-  #|2024-12-31 23:30: closed until 2025-01-01 10:00, open until 2025-01-01 12:15, closed until 2025-01-02 10:00
-  #|2027-02-11 16:00: closed until 2027-02-12 10:00, open until 2027-02-12 12:15, closed until 2027-02-13 10:00
-  #|2027-04-20 17:15: closed until 2027-04-21 10:00, open until 2027-04-21 12:15, closed until 2027-04-22 10:00
-  #|2026-10-18 18:15: closed until 2026-10-19 10:00, open until 2026-10-19 12:15, closed until 2026-10-20 10:00
-  #|> SH 13:00-16:30 open "call us"; Sa-Tu,Tu-Fr,SH 14:15-09:00
-  #|2024-02-29 12:00: closed until 2024-02-29 14:15, open until 2024-03-01 09:00, closed until 2024-03-01 14:15
-  #|2024-12-31 23:30: open until 2025-01-01 09:00, closed until 2025-01-01 14:15, open until 2025-01-02 09:00
-  #|2027-02-11 16:00: open until 2027-02-12 09:00, closed until 2027-02-12 14:15, open until 2027-02-13 09:00
-  #|2027-04-20 17:15: open until 2027-04-21 09:00, closed until 2027-04-21 14:15, open until 2027-04-22 09:00
-  #|2026-10-18 18:15: open until 2026-10-19 09:00, closed until 2026-10-19 14:15, open until 2026-10-20 09:00
-  #|> 24/7 closed; easter-Mar 7 14:00-11:15; Jan Tu[-1]-Mar Mo[2] week 52 We-Mo,We[5] 18:15-04:15
-  #|2024-02-29 12:00: closed until 2024-02-29 14:00, open until 2024-03-01 11:15, closed until 2024-03-01 14:00
-  #|2024-12-31 23:30: open until 2025-01-01 11:15, closed until 2025-01-01 14:00, open until 2025-01-02 11:15
-  #|2027-02-11 16:00: open until 2027-02-12 11:15, closed until 2027-02-12 14:00, open until 2027-02-13 11:15
-  #|2027-04-20 17:15: open until 2027-04-21 11:15, closed until 2027-04-21 14:00, open until 2027-04-22 11:15
-  #|2026-10-18 18:15: open until 2026-10-19 11:15, closed until 2026-10-19 14:00, open until 2026-10-20 11:15
-  #|> 07:00-03:30+,09:30-02:00,06:59-09:59; Aug-Aug,Jan We[-1] -3 days-Jan Sa[2] 20:00-22:30 off, 07:00-21:00
-  #|2024-02-29 12:00: open until 2024-02-29 21:00, closed until 2024-02-29 22:30, open until 2024-03-01 03:30
-  #|2024-12-31 23:30: open until 2025-01-01 03:30, closed until 2025-01-01 06:59, open until 2025-01-01 21:00
-  #|2027-02-11 16:00: open until 2027-02-11 21:00, closed until 2027-02-11 22:30, open until 2027-02-12 03:30
-  #|2027-04-20 17:15: open until 2027-04-20 21:00, closed until 2027-04-20 22:30, open until 2027-04-21 03:30
-  #|2026-10-18 18:15: open until 2026-10-18 21:00, closed until 2026-10-18 22:30, open until 2026-10-19 03:30
-  #|> week 43 PH sunset+,dusk-06:00 open; 19:30-05:00, 21:15-00:15, 14:00-20:15
-  #|2024-02-29 12:00: closed until 2024-02-29 14:00, open until 2024-03-01 05:00, closed until 2024-03-01 14:00
-  #|2024-12-31 23:30: open until 2025-01-01 05:00, closed until 2025-01-01 14:00, open until 2025-01-02 05:00
-  #|2027-02-11 16:00: open until 2027-02-12 05:00, closed until 2027-02-12 14:00, open until 2027-02-13 05:00
-  #|2027-04-20 17:15: open until 2027-04-21 05:00, closed until 2027-04-21 14:00, open until 2027-04-22 05:00
-  #|2026-10-18 18:15: open until 2026-10-19 05:00, closed until 2026-10-19 14:00, open until 2026-10-20 05:00
-  #|> We-Fr,SH 23:00-sunrise, 12:59-21:00
-  #|2024-02-29 12:00: closed until 2024-02-29 12:59, open until 2024-02-29 21:00, closed until 2024-02-29 23:00
-  #|2024-12-31 23:30: closed until 2025-01-01 12:59, open until 2025-01-01 21:00, closed until 2025-01-01 23:00
-  #|2027-02-11 16:00: open until 2027-02-11 21:00, closed until 2027-02-11 23:00, open until 2027-02-12 07:00
-  #|2027-04-20 17:15: closed until 2027-04-21 12:59, open until 2027-04-21 21:00, closed until 2027-04-21 23:00
-  #|2026-10-18 18:15: closed until 2026-10-21 12:59, open until 2026-10-21 21:00, closed until 2026-10-21 23:00
-  #|> Apr 10 Tu[1,-1] +1 day 21:59-dawn off
+  #|> Su[-2] sunrise-15:15,09:15-dawn,09:15-11:15; 03:00-21:30,03:00-15:00
+  #|2024-02-29 12:00: open until 2024-02-29 21:30, closed until 2024-03-01 03:00, open until 2024-03-01 21:30
+  #|2024-12-31 23:30: closed until 2025-01-01 03:00, open until 2025-01-01 21:30, closed until 2025-01-02 03:00
+  #|2027-02-11 16:00: open until 2027-02-11 21:30, closed until 2027-02-12 03:00, open until 2027-02-12 21:30
+  #|2027-04-20 17:15: open until 2027-04-20 21:30, closed until 2027-04-21 03:00, open until 2027-04-21 21:30
+  #|2026-10-18 18:15: open until 2026-10-18 21:30, closed until 2026-10-19 03:00, open until 2026-10-19 21:30
+  #|> 2022-2025 03:00-05:00
+  #|2024-02-29 12:00: closed until 2024-03-01 03:00, open until 2024-03-01 05:00, closed until 2024-03-02 03:00
+  #|2024-12-31 23:30: closed until 2025-01-01 03:00, open until 2025-01-01 05:00, closed until 2025-01-02 03:00
+  #|2027-02-11 16:00: closed until 2031-03-22 16:00
+  #|2027-04-20 17:15: closed until 2031-05-29 17:15
+  #|2026-10-18 18:15: closed until 2030-11-26 18:15
+  #|> 07:15-13:00,04:59-16:30 unknown; Tu-Mo,Mo,Mo 03:00-12:30 open
+  #|2024-02-29 12:00: open until 2024-02-29 12:30, closed until 2024-03-01 03:00, open until 2024-03-01 12:30
+  #|2024-12-31 23:30: closed until 2025-01-01 03:00, open until 2025-01-01 12:30, closed until 2025-01-02 03:00
+  #|2027-02-11 16:00: closed until 2027-02-12 03:00, open until 2027-02-12 12:30, closed until 2027-02-13 03:00
+  #|2027-04-20 17:15: closed until 2027-04-21 03:00, open until 2027-04-21 12:30, closed until 2027-04-22 03:00
+  #|2026-10-18 18:15: closed until 2026-10-19 03:00, open until 2026-10-19 12:30, closed until 2026-10-20 03:00
+  #|> Th-Fr,Th-Fr,Mo 12:00-26:15; Tu[1,3],SH 09:30-15:00,03:00-21:30, Mar 5-Mo-Jul 22 09:00-13:00,19:15-sunrise
+  #|2024-02-29 12:00: open until 2024-03-01 02:15, closed until 2024-03-01 12:00, open until 2024-03-02 02:15
+  #|2024-12-31 23:30: closed until 2025-01-02 12:00, open until 2025-01-03 02:15, closed until 2025-01-03 12:00
+  #|2027-02-11 16:00: open until 2027-02-12 02:15, closed until 2027-02-12 12:00, open until 2027-02-13 02:15
+  #|2027-04-20 17:15: open until 2027-04-21 07:00, closed until 2027-04-21 09:00, open until 2027-04-21 13:00
+  #|2026-10-18 18:15: closed until 2026-10-19 12:00, open until 2026-10-20 00:00, closed until 2026-10-20 03:00
+  #|> 2025 2024 Mar-Apr,Sep 14 -3 days-easter week 04 Th,PH 15:30-08:00; Jan 20-Mar We[4] week 35-44/3 01:30-13:00,12:30-21:30, We,Th[2-4] 05:00-(sunrise+01:00), 20:30+, 02:30-13:59 open
+  #|error
+  #|> 10:00-21:15,13:30-sunset closed; Oct-Mar Th-Sa,Su[-1] 07:00-08:30
+  #|2024-02-29 12:00: closed until 2024-03-01 07:00, open until 2024-03-01 08:30, closed until 2024-03-02 07:00
+  #|2024-12-31 23:30: closed until 2025-01-02 07:00, open until 2025-01-02 08:30, closed until 2025-01-03 07:00
+  #|2027-02-11 16:00: closed until 2027-02-12 07:00, open until 2027-02-12 08:30, closed until 2027-02-13 07:00
+  #|2027-04-20 17:15: closed until 2027-10-01 07:00, open until 2027-10-01 08:30, closed until 2027-10-02 07:00
+  #|2026-10-18 18:15: closed until 2026-10-22 07:00, open until 2026-10-22 08:30, closed until 2026-10-23 07:00
+  #|> Sa[2] +5 days 12:00-09:00 unknown, week 06-16/4 Fr-Su,Fr,SH; PH -2 days 05:00-24:00,00:15-17:00; Jan 14-01,Mar 03:15-22:00
+  #|2024-02-29 12:00: closed until 2024-03-01 03:15, open until 2024-03-01 22:00, closed until 2024-03-02 03:15
+  #|2024-12-31 23:30: closed until 2025-01-14 03:15, open until 2025-01-14 22:00, closed until 2025-01-15 03:15
+  #|2027-02-11 16:00: closed until 2027-02-12 00:00, open until 2027-02-15 00:00, closed until 2027-02-18 12:00
+  #|2027-04-20 17:15: closed until 2027-05-13 12:00, unknown until 2027-05-14 09:00, closed until 2027-06-17 12:00
+  #|2026-10-18 18:15: closed until 2026-11-19 12:00, unknown until 2026-11-20 09:00, closed until 2026-12-17 12:00
+  #|> 04:59-00:15 off
   #|2024-02-29 12:00: closed until 2028-04-08 12:00
   #|2024-12-31 23:30: closed until 2029-02-08 23:30
   #|2027-02-11 16:00: closed until 2031-03-22 16:00
   #|2027-04-20 17:15: closed until 2031-05-29 17:15
   #|2026-10-18 18:15: closed until 2030-11-26 18:15
-  #|> Fr-Fr,Tu,PH 09:00-19:59, 15:30-sunrise, 17:00-02:00; week 35-50 Fr-Fr,We[1],Mo 00:59-22:00 "按预约"; week 03-13 PH +1 day
-  #|2024-02-29 12:00: closed until 2024-03-01 09:00, open until 2024-03-02 07:00, closed until 2024-03-05 09:00
-  #|2024-12-31 23:30: open until 2025-01-01 07:00, closed until 2025-01-01 09:00, open until 2025-01-02 07:00
-  #|2027-02-11 16:00: closed until 2027-02-12 09:00, open until 2027-02-13 07:00, closed until 2027-02-16 09:00
-  #|2027-04-20 17:15: open until 2027-04-21 07:00, closed until 2027-04-23 09:00, open until 2027-04-24 07:00
-  #|2026-10-18 18:15: closed until 2026-10-19 00:59, open "按预约" until 2026-10-19 22:00, closed until 2026-10-20 09:00
-  #|> Jun 5 +2 days-Jan 22 21:15-10:15; week 11-45 Mo-Sa,Fr,Tu-Su 01:00-12:30; Mo,Su,PH 18:59-00:15,11:15-07:00,11:00-00:15
-  #|2024-02-29 12:00: closed until 2024-03-03 11:00, open until 2024-03-04 07:00, closed until 2024-03-04 11:00
-  #|2024-12-31 23:30: open until 2025-01-01 00:00, closed until 2025-01-01 11:00, open until 2025-01-02 10:15
-  #|2027-02-11 16:00: closed until 2027-02-14 11:00, open until 2027-02-15 07:00, closed until 2027-02-15 11:00
-  #|2027-04-20 17:15: closed until 2027-04-21 01:00, open until 2027-04-21 12:30, closed until 2027-04-22 01:00
-  #|2026-10-18 18:15: open until 2026-10-19 07:00, closed until 2026-10-19 11:00, open until 2026-10-20 00:00
-  #|> 03:15-22:15, 13:00-25:00, 03:00-(dusk+00:30) off "call us", week 53 Su,Mo[1],Fr
-  #|2024-02-29 12:00: closed "call us" until 2024-03-01 01:00, closed until 2024-03-01 03:00, closed "call us" until 2024-03-02 01:00
-  #|2024-12-31 23:30: closed "call us" until 2025-01-01 01:00, closed until 2025-01-01 03:00, closed "call us" until 2025-01-02 01:00
-  #|2027-02-11 16:00: closed "call us" until 2027-02-12 01:00, closed until 2027-02-12 03:00, closed "call us" until 2027-02-13 01:00
-  #|2027-04-20 17:15: closed "call us" until 2027-04-21 01:00, closed until 2027-04-21 03:00, closed "call us" until 2027-04-22 01:00
-  #|2026-10-18 18:15: closed "call us" until 2026-10-19 01:00, closed until 2026-10-19 03:00, closed "call us" until 2026-10-20 01:00
-  #|> Fr[1,3] +5 days,Mo[5] +5 days; 2021 Sep 14-Apr 28-Mo Su[2-4] +5 days
-  #|2024-02-29 12:00: closed until 2024-03-06 00:00, open until 2024-03-07 00:00, closed until 2024-03-20 00:00
-  #|2024-12-31 23:30: closed until 2025-01-04 00:00, open until 2025-01-05 00:00, closed until 2025-01-08 00:00
-  #|2027-02-11 16:00: closed until 2027-02-24 00:00, open until 2027-02-25 00:00, closed until 2027-03-10 00:00
-  #|2027-04-20 17:15: closed until 2027-04-21 00:00, open until 2027-04-22 00:00, closed until 2027-05-12 00:00
-  #|2026-10-18 18:15: closed until 2026-10-21 00:00, open until 2026-10-22 00:00, closed until 2026-11-11 00:00
-  #|> 03:30-20:30
-  #|2024-02-29 12:00: open until 2024-02-29 20:30, closed until 2024-03-01 03:30, open until 2024-03-01 20:30
-  #|2024-12-31 23:30: closed until 2025-01-01 03:30, open until 2025-01-01 20:30, closed until 2025-01-02 03:30
-  #|2027-02-11 16:00: open until 2027-02-11 20:30, closed until 2027-02-12 03:30, open until 2027-02-12 20:30
-  #|2027-04-20 17:15: open until 2027-04-20 20:30, closed until 2027-04-21 03:30, open until 2027-04-21 20:30
-  #|2026-10-18 18:15: open until 2026-10-18 20:30, closed until 2026-10-19 03:30, open until 2026-10-19 20:30
-  #|> 20:00-sunrise; May,2027 May Fr-We,Tu,Su-Su 11:59-sunset closed; week 08-11; Tu[-1],Tu-We,Su open
-  #|error
-  #|> Sep We[1]-Jan 11 We 09:59-20:15
-  #|2024-02-29 12:00: closed until 2024-09-04 09:59, open until 2024-09-04 20:15, closed until 2024-09-11 09:59
-  #|2024-12-31 23:30: closed until 2025-01-01 09:59, open until 2025-01-01 20:15, closed until 2025-01-08 09:59
-  #|2027-02-11 16:00: closed until 2027-09-01 09:59, open until 2027-09-01 20:15, closed until 2027-09-08 09:59
-  #|2027-04-20 17:15: closed until 2027-09-01 09:59, open until 2027-09-01 20:15, closed until 2027-09-08 09:59
-  #|2026-10-18 18:15: closed until 2026-10-21 09:59, open until 2026-10-21 20:15, closed until 2026-10-28 09:59
-  #|> Feb Sa 19:15-13:15+,(dusk-01:00)-26:30,20:00-15:30 "按预约"; 2024 Jul 10 Tu[-2] -2 days
-  #|2024-02-29 12:00: closed until 2025-02-01 19:00, open "按预约" until 2025-02-02 15:30, closed until 2025-02-08 19:00
-  #|2024-12-31 23:30: closed until 2025-02-01 19:00, open "按预约" until 2025-02-02 15:30, closed until 2025-02-08 19:00
-  #|2027-02-11 16:00: closed until 2027-02-13 19:00, open "按预约" until 2027-02-14 15:30, closed until 2027-02-20 19:00
-  #|2027-04-20 17:15: closed until 2028-02-05 19:00, open "按预约" until 2028-02-06 15:30, closed until 2028-02-12 19:00
-  #|2026-10-18 18:15: closed until 2027-02-06 19:00, open "按预约" until 2027-02-07 15:30, closed until 2027-02-13 19:00
-  #|> 05:59-24:15, 14:59-19:15, dusk-11:15, Sa-Su 03:00-11:00 open "call us", We-Fr,PH -2 days 14:00-11:15
-  #|2024-02-29 12:00: open until 2024-03-03 03:00, open "call us" until 2024-03-03 11:00, open until 2024-03-10 03:00
-  #|2024-12-31 23:30: open until 2025-01-05 03:00, open "call us" until 2025-01-05 11:00, open until 2025-01-12 03:00
-  #|2027-02-11 16:00: open until 2027-02-14 03:00, open "call us" until 2027-02-14 11:00, open until 2027-02-21 03:00
-  #|2027-04-20 17:15: open until 2027-04-25 03:00, open "call us" until 2027-04-25 11:00, open until 2027-05-02 03:00
-  #|2026-10-18 18:15: open until 2026-10-25 03:00, open "call us" until 2026-10-25 11:00, open until 2026-11-01 03:00
+  #|> 2025 Feb 11 17:59-10:30,22:00-12:30
+  #|2024-02-29 12:00: closed until 2025-02-11 17:59, open until 2025-02-12 12:30, closed until 2028-04-08 12:00
+  #|2024-12-31 23:30: closed until 2025-02-11 17:59, open until 2025-02-12 12:30, closed until 2029-02-08 23:30
+  #|2027-02-11 16:00: closed until 2031-03-22 16:00
+  #|2027-04-20 17:15: closed until 2031-05-29 17:15
+  #|2026-10-18 18:15: closed until 2030-11-26 18:15
+  #|> 2025-2030/3 Fr,Tu-Th 22:15-11:15
+  #|2024-02-29 12:00: closed until 2025-01-01 22:15, open until 2025-01-02 11:15, closed until 2025-01-02 22:15
+  #|2024-12-31 23:30: closed until 2025-01-01 22:15, open until 2025-01-02 11:15, closed until 2025-01-02 22:15
+  #|2027-02-11 16:00: closed until 2028-01-04 22:15, open until 2028-01-05 11:15, closed until 2028-01-05 22:15
+  #|2027-04-20 17:15: closed until 2028-01-04 22:15, open until 2028-01-05 11:15, closed until 2028-01-05 22:15
+  #|2026-10-18 18:15: closed until 2028-01-04 22:15, open until 2028-01-05 11:15, closed until 2028-01-05 22:15
+  #|> Mar 13 08:59-dusk; Tu[1,3] +5 days 09:30-18:30,14:00-20:15,04:59-22:00 open
+  #|2024-02-29 12:00: closed until 2024-03-10 04:59, open until 2024-03-10 22:00, closed until 2024-03-13 08:59
+  #|2024-12-31 23:30: closed until 2025-01-12 04:59, open until 2025-01-12 22:00, closed until 2025-01-26 04:59
+  #|2027-02-11 16:00: closed until 2027-02-21 04:59, open until 2027-02-21 22:00, closed until 2027-03-07 04:59
+  #|2027-04-20 17:15: closed until 2027-04-25 04:59, open until 2027-04-25 22:00, closed until 2027-05-09 04:59
+  #|2026-10-18 18:15: closed until 2026-10-25 04:59, open until 2026-10-25 22:00, closed until 2026-11-08 04:59
+  #|> 05:30-20:00,06:15-18:00,04:00-13:59
+  #|2024-02-29 12:00: open until 2024-02-29 20:00, closed until 2024-03-01 04:00, open until 2024-03-01 20:00
+  #|2024-12-31 23:30: closed until 2025-01-01 04:00, open until 2025-01-01 20:00, closed until 2025-01-02 04:00
+  #|2027-02-11 16:00: open until 2027-02-11 20:00, closed until 2027-02-12 04:00, open until 2027-02-12 20:00
+  #|2027-04-20 17:15: open until 2027-04-20 20:00, closed until 2027-04-21 04:00, open until 2027-04-21 20:00
+  #|2026-10-18 18:15: open until 2026-10-18 20:00, closed until 2026-10-19 04:00, open until 2026-10-19 20:00
+  #|> 20:00-05:15,22:30-05:00; Jan-Jan,Oct 16 -3 days-Dec 14-Mo 04:15-20:30,00:00-18:59,00:59-01:00 "call us"; week 43-52/4; PH 09:59-14:15 open
+  #|2024-02-29 12:00: closed until 2024-02-29 20:00, open until 2024-03-01 05:15, closed until 2024-03-01 20:00
+  #|2024-12-31 23:30: open until 2025-01-01 00:00, closed until 2025-01-01 09:59, open until 2025-01-01 14:15
+  #|2027-02-11 16:00: closed until 2027-02-11 20:00, open until 2027-02-12 05:15, closed until 2027-02-12 20:00
+  #|2027-04-20 17:15: closed until 2027-04-20 20:00, open until 2027-04-21 05:15, closed until 2027-04-21 20:00
+  #|2026-10-18 18:15: open "call us" until 2026-10-18 20:30, closed until 2026-10-19 00:00, open until 2026-10-26 00:00
+  #|> 2024 Dec 22:30-21:15; 2025 Mar,Nov-Feb Sa-Th 07:00-13:00,05:15-09:30 "按预约"
+  #|2024-02-29 12:00: closed until 2024-12-01 22:30, open until 2024-12-02 21:15, closed until 2024-12-02 22:30
+  #|2024-12-31 23:30: open until 2025-01-01 00:00, closed until 2025-01-01 05:15, open "按预约" until 2025-01-01 13:00
+  #|2027-02-11 16:00: closed until 2031-03-22 16:00
+  #|2027-04-20 17:15: closed until 2031-05-29 17:15
+  #|2026-10-18 18:15: closed until 2030-11-26 18:15
+  #|> 12:15-12:59
+  #|2024-02-29 12:00: closed until 2024-02-29 12:15, open until 2024-02-29 12:59, closed until 2024-03-01 12:15
+  #|2024-12-31 23:30: closed until 2025-01-01 12:15, open until 2025-01-01 12:59, closed until 2025-01-02 12:15
+  #|2027-02-11 16:00: closed until 2027-02-12 12:15, open until 2027-02-12 12:59, closed until 2027-02-13 12:15
+  #|2027-04-20 17:15: closed until 2027-04-21 12:15, open until 2027-04-21 12:59, closed until 2027-04-22 12:15
+  #|2026-10-18 18:15: closed until 2026-10-19 12:15, open until 2026-10-19 12:59, closed until 2026-10-20 12:15
+  #|> 2021; 24/7
+  #|2024-02-29 12:00: open until 2028-04-08 12:00
+  #|2024-12-31 23:30: open until 2029-02-08 23:30
+  #|2027-02-11 16:00: open until 2031-03-22 16:00
+  #|2027-04-20 17:15: open until 2031-05-29 17:15
+  #|2026-10-18 18:15: open until 2030-11-26 18:15
+  #|> Th,We-Th 04:59-12:15
+  #|2024-02-29 12:00: open until 2024-02-29 12:15, closed until 2024-03-06 04:59, open until 2024-03-06 12:15
+  #|2024-12-31 23:30: closed until 2025-01-01 04:59, open until 2025-01-01 12:15, closed until 2025-01-02 04:59
+  #|2027-02-11 16:00: closed until 2027-02-17 04:59, open until 2027-02-17 12:15, closed until 2027-02-18 04:59
+  #|2027-04-20 17:15: closed until 2027-04-21 04:59, open until 2027-04-21 12:15, closed until 2027-04-22 04:59
+  #|2026-10-18 18:15: closed until 2026-10-21 04:59, open until 2026-10-21 12:15, closed until 2026-10-22 04:59
+  #|> 2023 Dec 16-2027 easter 13:00-05:00 open; Fr-Su; Jan 26,2026 Oct 16 -3 days-2027 Oct 20-Mo Sa-Tu,Su-Th 01:59-07:30, 02:00-11:59, 15:30-17:00 closed
+  #|2024-02-29 12:00: closed until 2024-02-29 13:00, open until 2024-03-04 05:00, closed until 2024-03-04 13:00
+  #|2024-12-31 23:30: open until 2025-01-01 05:00, closed until 2025-01-01 13:00, open until 2025-01-02 05:00
+  #|2027-02-11 16:00: closed until 2027-02-11 17:00, open until 2027-02-13 01:59, closed until 2027-02-13 11:59
+  #|2027-04-20 17:15: closed until 2027-04-23 00:00, open until 2027-04-24 01:59, closed until 2027-04-24 11:59
+  #|2026-10-18 18:15: open until 2026-10-19 01:59, closed until 2026-10-19 13:00, open until 2026-10-19 15:30
+  #|> week 53 PH off; 24/7
+  #|2024-02-29 12:00: open until 2028-04-08 12:00
+  #|2024-12-31 23:30: open until 2029-02-08 23:30
+  #|2027-02-11 16:00: open until 2031-03-22 16:00
+  #|2027-04-20 17:15: open until 2031-05-29 17:15
+  #|2026-10-18 18:15: open until 2030-11-26 18:15
+  #|> 24/7 off, Tu-Sa,PH 05:59+ "按预约", Su,Su[1,-1] -2 days,Sa-We 08:15-10:00, 00:00-21:00; Nov 7+Su-Mar 26,2023 Feb 28+Su-2026 Jun 25-Mo
+  #|2024-02-29 12:00: open until 2026-06-23 21:00, open "按预约" until 2026-06-24 00:00, open until 2026-06-24 21:00
+  #|2024-12-31 23:30: open until 2026-06-23 21:00, open "按预约" until 2026-06-24 00:00, open until 2026-06-24 21:00
+  #|2027-02-11 16:00: open until 2027-03-27 21:00, open "按预约" until 2027-03-28 00:00, open until 2027-03-28 21:00
+  #|2027-04-20 17:15: open until 2027-04-20 21:00, open "按预约" until 2027-04-21 00:00, open until 2027-04-21 21:00
+  #|2026-10-18 18:15: open until 2026-10-18 21:00, closed until 2026-10-19 00:00, open until 2026-10-19 21:00
+  #|> 2026 Su-Su
+  #|2024-02-29 12:00: closed until 2026-01-04 00:00, open until 2026-01-05 00:00, closed until 2026-01-11 00:00
+  #|2024-12-31 23:30: closed until 2026-01-04 00:00, open until 2026-01-05 00:00, closed until 2026-01-11 00:00
+  #|2027-02-11 16:00: closed until 2031-03-22 16:00
+  #|2027-04-20 17:15: closed until 2031-05-29 17:15
+  #|2026-10-18 18:15: open until 2026-10-19 00:00, closed until 2026-10-25 00:00, open until 2026-10-26 00:00
+  #|> PH 07:30-24:30,19:00-13:30; 24/7 off
+  #|2024-02-29 12:00: closed until 2028-04-08 12:00
+  #|2024-12-31 23:30: closed until 2029-02-08 23:30
+  #|2027-02-11 16:00: closed until 2031-03-22 16:00
+  #|2027-04-20 17:15: closed until 2031-05-29 17:15
+  #|2026-10-18 18:15: closed until 2030-11-26 18:15
+  #|> Th,Th,Mo-Th 16:15-10:15; We[2] off; Aug-Apr 16:30-23:00
+  #|2024-02-29 12:00: closed until 2024-02-29 16:30, open until 2024-02-29 23:00, closed until 2024-03-01 16:30
+  #|2024-12-31 23:30: closed until 2025-01-01 16:30, open until 2025-01-01 23:00, closed until 2025-01-02 16:30
+  #|2027-02-11 16:00: closed until 2027-02-11 16:30, open until 2027-02-11 23:00, closed until 2027-02-12 16:30
+  #|2027-04-20 17:15: open until 2027-04-20 23:00, closed until 2027-04-21 16:30, open until 2027-04-21 23:00
+  #|2026-10-18 18:15: open until 2026-10-18 23:00, closed until 2026-10-19 16:30, open until 2026-10-19 23:00
+  #|> Jul 15+,2023 Mar Sa[4]+Su Su,Su-Sa,Mo
+  #|2024-02-29 12:00: closed until 2024-07-15 00:00, open until 2025-01-01 00:00, closed until 2025-07-15 00:00
+  #|2024-12-31 23:30: open until 2025-01-01 00:00, closed until 2025-07-15 00:00, open until 2026-01-01 00:00
+  #|2027-02-11 16:00: closed until 2027-07-15 00:00, open until 2028-01-01 00:00, closed until 2028-07-15 00:00
+  #|2027-04-20 17:15: closed until 2027-07-15 00:00, open until 2028-01-01 00:00, closed until 2028-07-15 00:00
+  #|2026-10-18 18:15: open until 2027-01-01 00:00, closed until 2027-07-15 00:00, open until 2028-01-01 00:00
+  #|> 21:30-21:00,21:30-09:00,04:15-26:15; 2025 Apr-Oct 01:00-20:30,12:59-20:59,09:15-14:30; 14:30-19:00 closed, Feb Tu 05:30-07:59
+  #|2024-02-29 12:00: open until 2024-02-29 14:30, closed until 2024-02-29 19:00, open until 2024-03-01 14:30
+  #|2024-12-31 23:30: open until 2025-01-01 14:30, closed until 2025-01-01 19:00, open until 2025-01-02 14:30
+  #|2027-02-11 16:00: closed until 2027-02-11 19:00, open until 2027-02-12 14:30, closed until 2027-02-12 19:00
+  #|2027-04-20 17:15: closed until 2027-04-20 19:00, open until 2027-04-21 14:30, closed until 2027-04-21 19:00
+  #|2026-10-18 18:15: closed until 2026-10-18 19:00, open until 2026-10-19 14:30, closed until 2026-10-19 19:00
+  #|> Sa[-2] 20:00-01:30+,09:00-01:00,02:30-19:00; 2027 Nov 19 -3 days-2027 Aug 17 Th,Tu,Th-Sa; 2027 Tu[1,-1],Mo-Su,PH -2 days 03:30-12:30
+  #|2024-02-29 12:00: closed until 2024-03-23 02:30, open until 2024-03-24 01:30, closed until 2024-04-20 02:30
+  #|2024-12-31 23:30: closed until 2025-01-18 02:30, open until 2025-01-19 01:30, closed until 2025-02-15 02:30
+  #|2027-02-11 16:00: closed until 2027-02-12 03:30, open until 2027-02-12 12:30, closed until 2027-02-13 03:30
+  #|2027-04-20 17:15: closed until 2027-04-21 03:30, open until 2027-04-21 12:30, closed until 2027-04-22 03:30
+  #|2026-10-18 18:15: closed until 2026-10-24 02:30, open until 2026-10-25 01:30, closed until 2026-11-21 02:30
+  #|> We-Sa 01:00-04:15, 17:15-dusk, 13:59-11:15, Sa-Su 03:00-11:00 open "call us", We-Fr,PH -2 days 14:00-11:15
+  #|2024-02-29 12:00: closed until 2024-02-29 13:59, open until 2024-03-01 11:15, closed until 2024-03-01 13:59
+  #|2024-12-31 23:30: closed until 2025-01-01 01:00, open until 2025-01-01 04:15, closed until 2025-01-01 13:59
+  #|2027-02-11 16:00: open until 2027-02-12 11:15, closed until 2027-02-12 13:59, open until 2027-02-13 11:15
+  #|2027-04-20 17:15: closed until 2027-04-21 01:00, open until 2027-04-21 04:15, closed until 2027-04-21 13:59
+  #|2026-10-18 18:15: closed until 2026-10-21 01:00, open until 2026-10-21 04:15, closed until 2026-10-21 13:59
   #|> week 16-25 Tu[2],Fr,Th[5] 11:15-08:00,03:00-01:59,08:00-26:59
   #|2024-02-29 12:00: closed until 2024-04-19 03:00, open until 2024-04-20 08:00, closed until 2024-04-26 03:00
   #|2024-12-31 23:30: closed until 2025-04-18 03:00, open until 2025-04-19 08:00, closed until 2025-04-25 03:00
   #|2027-02-11 16:00: closed until 2027-04-23 03:00, open until 2027-04-24 08:00, closed until 2027-04-29 03:00
   #|2027-04-20 17:15: closed until 2027-04-23 03:00, open until 2027-04-24 08:00, closed until 2027-04-29 03:00
   #|2026-10-18 18:15: closed until 2027-04-23 03:00, open until 2027-04-24 08:00, closed until 2027-04-29 03:00
-  #|> Aug 07:00-01:00,dusk-19:30 open; Su[2-4]; 02:00-09:59, 06:00-01:30, dusk-26:00; 03:00-13:15
-  #|2024-02-29 12:00: open until 2024-02-29 13:15, closed until 2024-03-01 03:00, open until 2024-03-01 13:15
-  #|2024-12-31 23:30: closed until 2025-01-01 03:00, open until 2025-01-01 13:15, closed until 2025-01-02 03:00
-  #|2027-02-11 16:00: closed until 2027-02-12 03:00, open until 2027-02-12 13:15, closed until 2027-02-13 03:00
-  #|2027-04-20 17:15: closed until 2027-04-21 03:00, open until 2027-04-21 13:15, closed until 2027-04-22 03:00
-  #|2026-10-18 18:15: closed until 2026-10-19 03:00, open until 2026-10-19 13:15, closed until 2026-10-20 03:00
-  #|> 03:00-26:30
-  #|2024-02-29 12:00: open until 2024-03-01 02:30, closed until 2024-03-01 03:00, open until 2024-03-02 02:30
-  #|2024-12-31 23:30: open until 2025-01-01 02:30, closed until 2025-01-01 03:00, open until 2025-01-02 02:30
-  #|2027-02-11 16:00: open until 2027-02-12 02:30, closed until 2027-02-12 03:00, open until 2027-02-13 02:30
-  #|2027-04-20 17:15: open until 2027-04-21 02:30, closed until 2027-04-21 03:00, open until 2027-04-22 02:30
-  #|2026-10-18 18:15: open until 2026-10-19 02:30, closed until 2026-10-19 03:00, open until 2026-10-20 02:30
-  #|> Fr-Th; week 13-15
-  #|2024-02-29 12:00: open until 2028-04-08 12:00
-  #|2024-12-31 23:30: open until 2029-02-08 23:30
-  #|2027-02-11 16:00: open until 2031-03-22 16:00
-  #|2027-04-20 17:15: open until 2031-05-29 17:15
-  #|2026-10-18 18:15: open until 2030-11-26 18:15
-  #|> 21:15-sunrise open; 2024 Th-Tu,Th-Sa dawn-07:59 closed
-  #|2024-02-29 12:00: closed until 2024-02-29 21:15, open until 2024-03-01 06:00, closed until 2024-03-01 21:15
-  #|2024-12-31 23:30: open until 2025-01-01 07:00, closed until 2025-01-01 21:15, open until 2025-01-02 07:00
-  #|2027-02-11 16:00: closed until 2027-02-11 21:15, open until 2027-02-12 07:00, closed until 2027-02-12 21:15
-  #|2027-04-20 17:15: closed until 2027-04-20 21:15, open until 2027-04-21 07:00, closed until 2027-04-21 21:15
-  #|2026-10-18 18:15: closed until 2026-10-18 21:15, open until 2026-10-19 07:00, closed until 2026-10-19 21:15
-  #|> 2024 Dec 9-Dec 3 Sa-Sa 00:59-11:30; Nov-Nov 23:59-10:30,18:00-14:59; 14:59+,06:00-15:15+,13:30-21:00 closed; easter+ Fr,Mo,Th[1,-1]
-  #|2024-02-29 12:00: closed until 2024-04-01 00:00, open until 2024-04-02 00:00, closed until 2024-04-04 00:00
-  #|2024-12-31 23:30: closed until 2025-01-04 00:59, open until 2025-01-04 06:00, closed until 2025-01-11 00:59
-  #|2027-02-11 16:00: closed until 2027-03-29 00:00, open until 2027-03-30 00:00, closed until 2027-04-01 00:00
-  #|2027-04-20 17:15: closed until 2027-04-23 00:00, open until 2027-04-24 00:00, closed until 2027-04-26 00:00
-  #|2026-10-18 18:15: closed until 2026-10-19 00:00, open until 2026-10-20 00:00, closed until 2026-10-23 00:00
-  #|> Fr,We-Tu,PH 20:30-03:00
-  #|2024-02-29 12:00: closed until 2024-02-29 20:30, open until 2024-03-01 03:00, closed until 2024-03-01 20:30
-  #|2024-12-31 23:30: open until 2025-01-01 03:00, closed until 2025-01-01 20:30, open until 2025-01-02 03:00
-  #|2027-02-11 16:00: closed until 2027-02-11 20:30, open until 2027-02-12 03:00, closed until 2027-02-12 20:30
-  #|2027-04-20 17:15: closed until 2027-04-20 20:30, open until 2027-04-21 03:00, closed until 2027-04-21 20:30
-  #|2026-10-18 18:15: closed until 2026-10-18 20:30, open until 2026-10-19 03:00, closed until 2026-10-19 20:30
-  #|> We,Th-Fr 03:30-04:15,dawn-22:59 closed
+  #|> Aug 07:00-01:00,dusk-19:30 open; Su[2-4]; 02:00-13:15,13:59-18:30,09:59-11:00; easter-Nov 27,Apr 8-Nov 1 06:59-13:00,05:15-17:00,08:59-13:15
+  #|2024-02-29 12:00: open until 2024-02-29 13:15, closed until 2024-02-29 13:59, open until 2024-02-29 18:30
+  #|2024-12-31 23:30: closed until 2025-01-01 02:00, open until 2025-01-01 13:15, closed until 2025-01-01 13:59
+  #|2027-02-11 16:00: open until 2027-02-11 18:30, closed until 2027-02-12 02:00, open until 2027-02-12 13:15
+  #|2027-04-20 17:15: closed until 2027-04-21 05:15, open until 2027-04-21 17:00, closed until 2027-04-22 05:15
+  #|2026-10-18 18:15: closed until 2026-10-19 05:15, open until 2026-10-19 17:00, closed until 2026-10-20 05:15
+  #|> Oct 20-Oct Su[-1] 15:59-11:00, 2024 easter-Jul 17
+  #|2024-02-29 12:00: closed until 2024-03-31 00:00, open until 2024-07-18 00:00, closed until 2024-10-20 15:59
+  #|2024-12-31 23:30: closed until 2025-10-20 15:59, open until 2025-10-21 11:00, closed until 2025-10-21 15:59
+  #|2027-02-11 16:00: closed until 2027-10-20 15:59, open until 2027-10-21 11:00, closed until 2027-10-21 15:59
+  #|2027-04-20 17:15: closed until 2027-10-20 15:59, open until 2027-10-21 11:00, closed until 2027-10-21 15:59
+  #|2026-10-18 18:15: closed until 2026-10-20 15:59, open until 2026-10-21 11:00, closed until 2026-10-21 15:59
+  #|> Sa-Sa dusk-10:00 closed, 19:00-11:00, 15:30-14:30, dawn-21:00 "按预约"
+  #|2024-02-29 12:00: open "按预约" until 2028-04-08 12:00
+  #|2024-12-31 23:30: open "按预约" until 2029-02-08 23:30
+  #|2027-02-11 16:00: open "按预约" until 2031-03-22 16:00
+  #|2027-04-20 17:15: open "按预约" until 2031-05-29 17:15
+  #|2026-10-18 18:15: open "按预约" until 2030-11-26 18:15
+  #|> Mar 22:15-24:00+, Nov-Jun Sa-Th 04:15-02:59+ "call us"
+  #|2024-02-29 12:00: open "call us" until 2024-03-01 02:59, closed until 2024-03-01 22:15, open until 2024-03-02 00:00
+  #|2024-12-31 23:30: open "call us" until 2025-01-01 02:59, closed until 2025-01-01 04:15, open "call us" until 2025-01-02 02:59
+  #|2027-02-11 16:00: open "call us" until 2027-02-12 02:59, closed until 2027-02-13 04:15, open "call us" until 2027-02-14 02:59
+  #|2027-04-20 17:15: open "call us" until 2027-04-21 02:59, closed until 2027-04-21 04:15, open "call us" until 2027-04-22 02:59
+  #|2026-10-18 18:15: closed until 2026-11-01 04:15, open "call us" until 2026-11-02 02:59, closed until 2026-11-02 04:15
+  #|> 04:59-23:00,08:00-05:59; Sa-Mo,Mo,Su-Tu 01:15-07:00, 02:15-13:15
+  #|2024-02-29 12:00: open until 2024-03-02 00:00, closed until 2024-03-02 01:15, open until 2024-03-02 13:15
+  #|2024-12-31 23:30: closed until 2025-01-01 00:00, open until 2025-01-04 00:00, closed until 2025-01-04 01:15
+  #|2027-02-11 16:00: open until 2027-02-13 00:00, closed until 2027-02-13 01:15, open until 2027-02-13 13:15
+  #|2027-04-20 17:15: closed until 2027-04-21 00:00, open until 2027-04-24 00:00, closed until 2027-04-24 01:15
+  #|2026-10-18 18:15: closed until 2026-10-19 01:15, open until 2026-10-19 13:15, closed until 2026-10-20 01:15
+  #|> 2025 Aug 16-2026 Jul 3 closed
   #|2024-02-29 12:00: closed until 2028-04-08 12:00
   #|2024-12-31 23:30: closed until 2029-02-08 23:30
   #|2027-02-11 16:00: closed until 2031-03-22 16:00
   #|2027-04-20 17:15: closed until 2031-05-29 17:15
   #|2026-10-18 18:15: closed until 2030-11-26 18:15
-  #|> 08:00-07:30, 12:59-21:00; Mo,PH -2 days 09:15-05:15, 05:00-24:59, 23:59-18:30; Sep 27+Su-Dec 26 Sa[1,3] 22:30-07:30; 24/7
+  #|> Mo-Sa,Su[-1] -2 days,PH 21:59-20:59 open; Tu[2-4],Th[-2] +5 days,We-Mo 04:59-14:15 off
+  #|2024-02-29 12:00: closed until 2024-02-29 14:15, open until 2024-02-29 20:59, closed until 2024-02-29 21:59
+  #|2024-12-31 23:30: open until 2025-01-01 04:59, closed until 2025-01-01 14:15, open until 2025-01-01 20:59
+  #|2027-02-11 16:00: open until 2027-02-11 20:59, closed until 2027-02-11 21:59, open until 2027-02-12 04:59
+  #|2027-04-20 17:15: open until 2027-04-20 20:59, closed until 2027-04-20 21:59, open until 2027-04-21 04:59
+  #|2026-10-18 18:15: open until 2026-10-18 20:59, closed until 2026-10-19 21:59, open until 2026-10-20 04:59
+  #|> 24/7; 2027 Th[-2],Th[-2] +5 days,PH +5 days 10:30-18:30,03:15-19:00,04:59-23:00; Th[1],Su[1,3],Sa-We 02:00-19:00; 2024 09:59-23:59,11:00-17:59,03:00-07:59
+  #|2024-02-29 12:00: open until 2024-02-29 23:59, closed until 2024-03-01 03:00, open until 2024-03-01 07:59
+  #|2024-12-31 23:30: open until 2024-12-31 23:59, closed until 2025-01-01 02:00, open until 2025-01-01 19:00
+  #|2027-02-11 16:00: open until 2027-02-13 00:00, closed until 2027-02-13 02:00, open until 2027-02-13 19:00
+  #|2027-04-20 17:15: open until 2027-04-20 19:00, closed until 2027-04-21 02:00, open until 2027-04-21 19:00
+  #|2026-10-18 18:15: open until 2026-10-18 19:00, closed until 2026-10-19 02:00, open until 2026-10-19 19:00
+  #|> 03:00-14:30,04:30-dusk,04:00-13:30 unknown
+  #|2024-02-29 12:00: unknown until 2024-02-29 20:00, closed until 2024-03-01 03:00, unknown until 2024-03-01 20:00
+  #|2024-12-31 23:30: closed until 2025-01-01 03:00, unknown until 2025-01-01 20:00, closed until 2025-01-02 03:00
+  #|2027-02-11 16:00: unknown until 2027-02-11 20:00, closed until 2027-02-12 03:00, unknown until 2027-02-12 20:00
+  #|2027-04-20 17:15: unknown until 2027-04-20 20:00, closed until 2027-04-21 03:00, unknown until 2027-04-21 20:00
+  #|2026-10-18 18:15: unknown until 2026-10-18 20:00, closed until 2026-10-19 03:00, unknown until 2026-10-19 20:00
+  #|> 03:30-14:00, sunrise-19:30, 07:15-07:00 unknown; easter +2 days-Sep 7 Th,Mo[1] 16:15-20:30,01:15-22:00 "call us"
+  #|2024-02-29 12:00: unknown until 2024-04-04 00:00, closed until 2024-04-04 01:15, open "call us" until 2024-04-04 22:00
+  #|2024-12-31 23:30: unknown until 2025-04-24 00:00, closed until 2025-04-24 01:15, open "call us" until 2025-04-24 22:00
+  #|2027-02-11 16:00: unknown until 2027-04-01 00:00, closed until 2027-04-01 01:15, open "call us" until 2027-04-01 22:00
+  #|2027-04-20 17:15: unknown until 2027-04-22 00:00, closed until 2027-04-22 01:15, open "call us" until 2027-04-22 22:00
+  #|2026-10-18 18:15: unknown until 2027-04-01 00:00, closed until 2027-04-01 01:15, open "call us" until 2027-04-01 22:00
+  #|> sunset-02:00,21:59-(sunset+02:30),(dawn+03:59)-sunset; week 44-47 07:30-14:59, 07:59-08:00, 03:00-10:30
+  #|2024-02-29 12:00: open until 2024-10-28 00:00, closed until 2024-10-28 03:00, open until 2024-10-28 14:59
+  #|2024-12-31 23:30: open until 2025-10-27 00:00, closed until 2025-10-27 03:00, open until 2025-10-27 14:59
+  #|2027-02-11 16:00: open until 2027-11-01 00:00, closed until 2027-11-01 03:00, open until 2027-11-01 14:59
+  #|2027-04-20 17:15: open until 2027-11-01 00:00, closed until 2027-11-01 03:00, open until 2027-11-01 14:59
+  #|2026-10-18 18:15: open until 2026-10-26 00:00, closed until 2026-10-26 03:00, open until 2026-10-26 14:59
+  #|> dawn-22:30, 23:59-21:15 open, 2026 Apr 2-2024 Jun 22 Su,Su-Fr,Sa-Sa 13:15-07:59,06:59-12:30 unknown
+  #|2024-02-29 12:00: open until 2024-02-29 22:30, closed until 2024-02-29 23:59, open until 2024-03-01 22:30
+  #|2024-12-31 23:30: closed until 2024-12-31 23:59, open until 2025-01-01 22:30, closed until 2025-01-01 23:59
+  #|2027-02-11 16:00: open until 2027-02-11 22:30, closed until 2027-02-11 23:59, open until 2027-02-12 22:30
+  #|2027-04-20 17:15: open until 2027-04-20 22:30, closed until 2027-04-20 23:59, open until 2027-04-21 22:30
+  #|2026-10-18 18:15: open until 2026-10-18 22:30, closed until 2026-10-18 23:59, open until 2026-10-19 22:30
+  #|> Aug 1-19,May-Jul week 37-48 We-Tu "按预约"
+  #|2024-02-29 12:00: closed until 2028-04-08 12:00
+  #|2024-12-31 23:30: closed until 2029-02-08 23:30
+  #|2027-02-11 16:00: closed until 2031-03-22 16:00
+  #|2027-04-20 17:15: closed until 2031-05-29 17:15
+  #|2026-10-18 18:15: closed until 2030-11-26 18:15
+  #|> PH 14:00+,14:15-03:15; 2026-2030/2 week 05 Sa-We 07:30-08:30; Jul-Sep Th-Th; 00:00-18:15,04:15-12:00,02:00-09:00 open
+  #|2024-02-29 12:00: open until 2024-02-29 18:15, closed until 2024-03-01 00:00, open until 2024-03-01 18:15
+  #|2024-12-31 23:30: closed until 2025-01-01 00:00, open until 2025-01-01 18:15, closed until 2025-01-02 00:00
+  #|2027-02-11 16:00: open until 2027-02-11 18:15, closed until 2027-02-12 00:00, open until 2027-02-12 18:15
+  #|2027-04-20 17:15: open until 2027-04-20 18:15, closed until 2027-04-21 00:00, open until 2027-04-21 18:15
+  #|2026-10-18 18:15: closed until 2026-10-19 00:00, open until 2026-10-19 18:15, closed until 2026-10-20 00:00
+  #|> PH 08:00-13:30
+  #|2024-02-29 12:00: closed until 2024-03-29 08:00, open until 2024-03-29 13:30, closed until 2024-05-01 08:00
+  #|2024-12-31 23:30: closed until 2025-01-01 08:00, open until 2025-01-01 13:30, closed until 2025-04-18 08:00
+  #|2027-02-11 16:00: closed until 2031-03-22 16:00
+  #|2027-04-20 17:15: closed until 2031-05-29 17:15
+  #|2026-10-18 18:15: closed until 2030-11-26 18:15
+  #|> 08:15-03:30, 02:59-19:00
   #|2024-02-29 12:00: open until 2028-04-08 12:00
   #|2024-12-31 23:30: open until 2029-02-08 23:30
   #|2027-02-11 16:00: open until 2031-03-22 16:00
   #|2027-04-20 17:15: open until 2031-05-29 17:15
   #|2026-10-18 18:15: open until 2030-11-26 18:15
-  #|> Fr-Fr,Mo-Tu 13:59-19:59
-  #|2024-02-29 12:00: closed until 2024-03-01 13:59, open until 2024-03-01 19:59, closed until 2024-03-04 13:59
-  #|2024-12-31 23:30: closed until 2025-01-03 13:59, open until 2025-01-03 19:59, closed until 2025-01-06 13:59
-  #|2027-02-11 16:00: closed until 2027-02-12 13:59, open until 2027-02-12 19:59, closed until 2027-02-15 13:59
-  #|2027-04-20 17:15: open until 2027-04-20 19:59, closed until 2027-04-23 13:59, open until 2027-04-23 19:59
-  #|2026-10-18 18:15: closed until 2026-10-19 13:59, open until 2026-10-19 19:59, closed until 2026-10-20 13:59
-  #|> We-Sa 05:15-21:59; 03:30-14:00, sunrise-19:30, 07:15-07:00 unknown; Jun-Aug 06:30-06:00+ off, easter +2 days-easter,Aug 25-14 Mo[1,-1] -2 days,Mo[2] +5 days 06:00-20:00, sunrise-16:30, 08:30-05:15 open "call us"
-  #|2024-02-29 12:00: unknown until 2024-03-02 06:00, open "call us" until 2024-03-03 05:15, unknown until 2024-03-16 06:00
-  #|2024-12-31 23:30: unknown until 2025-01-04 06:00, open "call us" until 2025-01-05 05:15, unknown until 2025-01-18 06:00
-  #|2027-02-11 16:00: unknown until 2027-02-13 06:00, open "call us" until 2027-02-14 05:15, unknown until 2027-02-20 06:00
-  #|2027-04-20 17:15: unknown until 2027-04-24 06:00, open "call us" until 2027-04-25 05:15, unknown until 2027-05-01 06:00
-  #|2026-10-18 18:15: unknown until 2026-10-24 06:00, open "call us" until 2026-10-25 05:15, unknown until 2026-10-31 06:00
-  #|> 2024 Feb 23 -3 days-Sep 8,Jun-Jan Su-We (sunset+02:59)-22:30, 23:59-21:15, 15:15-12:30+; Tu 09:30-05:15 closed
-  #|2024-02-29 12:00: open until 2024-02-29 21:15, closed until 2024-03-03 15:15, open until 2024-03-05 09:30
-  #|2024-12-31 23:30: closed until 2025-01-01 05:15, open until 2025-01-02 21:15, closed until 2025-01-05 15:15
-  #|2027-02-11 16:00: closed until 2027-06-02 05:15, open until 2027-06-03 21:15, closed until 2027-06-06 15:15
-  #|2027-04-20 17:15: closed until 2027-06-02 05:15, open until 2027-06-03 21:15, closed until 2027-06-06 15:15
-  #|2026-10-18 18:15: open until 2026-10-20 09:30, closed until 2026-10-21 05:15, open until 2026-10-22 21:15
-  #|> 2024 Nov 27 Mo[2-4],Fr-Su,We-Su 15:00-08:59; 2020 Aug Mo-Mo; Feb,Nov-Feb Tu[2-4] +5 days "call us"
-  #|2024-02-29 12:00: closed until 2024-11-17 00:00, open "call us" until 2024-11-18 00:00, closed until 2024-11-24 00:00
-  #|2024-12-31 23:30: closed until 2025-01-19 00:00, open "call us" until 2025-01-20 00:00, closed until 2025-01-26 00:00
-  #|2027-02-11 16:00: closed until 2027-02-14 00:00, open "call us" until 2027-02-15 00:00, closed until 2027-02-21 00:00
-  #|2027-04-20 17:15: closed until 2027-11-14 00:00, open "call us" until 2027-11-15 00:00, closed until 2027-11-21 00:00
-  #|2026-10-18 18:15: closed until 2026-11-01 00:00, open "call us" until 2026-11-02 00:00, closed until 2026-11-15 00:00
-  #|> 24/7; week 22 We 18:59-12:30, 15:15-12:30; Tu[5] +5 days 09:15-25:59,08:00-02:59; Oct 18-Nov 9 21:30-13:30
-  #|2024-02-29 12:00: open until 2024-05-05 00:00, closed until 2024-05-05 08:00, open until 2024-05-29 00:00
-  #|2024-12-31 23:30: open until 2025-01-05 00:00, closed until 2025-01-05 08:00, open until 2025-05-04 00:00
-  #|2027-02-11 16:00: open until 2027-04-04 00:00, closed until 2027-04-04 08:00, open until 2027-06-02 00:00
-  #|2027-04-20 17:15: open until 2027-06-02 00:00, closed until 2027-06-02 15:15, open until 2027-07-04 00:00
-  #|2026-10-18 18:15: closed until 2026-10-18 21:30, open until 2026-10-19 13:30, closed until 2026-10-19 21:30
-  #|> 2025-2033 06:59-10:00
-  #|2024-02-29 12:00: closed until 2025-01-01 06:59, open until 2025-01-01 10:00, closed until 2025-01-02 06:59
-  #|2024-12-31 23:30: closed until 2025-01-01 06:59, open until 2025-01-01 10:00, closed until 2025-01-02 06:59
-  #|2027-02-11 16:00: closed until 2027-02-12 06:59, open until 2027-02-12 10:00, closed until 2027-02-13 06:59
-  #|2027-04-20 17:15: closed until 2027-04-21 06:59, open until 2027-04-21 10:00, closed until 2027-04-22 06:59
-  #|2026-10-18 18:15: closed until 2026-10-19 06:59, open until 2026-10-19 10:00, closed until 2026-10-20 06:59
-  #|> Aug 22-17 We-Fr,Mo-Tu 01:15-15:00; easter-Nov 21 sunset-26:59 open
-  #|2024-02-29 12:00: closed until 2024-03-31 19:00, open until 2024-04-01 02:59, closed until 2024-04-01 19:00
-  #|2024-12-31 23:30: closed until 2025-04-20 19:00, open until 2025-04-21 02:59, closed until 2025-04-21 19:00
-  #|2027-02-11 16:00: closed until 2027-03-28 19:00, open until 2027-03-29 02:59, closed until 2027-03-29 19:00
-  #|2027-04-20 17:15: closed until 2027-04-20 19:00, open until 2027-04-21 02:59, closed until 2027-04-21 19:00
-  #|2026-10-18 18:15: closed until 2026-10-18 19:00, open until 2026-10-19 02:59, closed until 2026-10-19 19:00
-  #|> Apr 26-05 "call us"; Mar,Oct 2 Mo[1,3],Th 12:00-14:00
-  #|2024-02-29 12:00: closed until 2024-03-04 12:00, open until 2024-03-04 14:00, closed until 2024-03-07 12:00
-  #|2024-12-31 23:30: closed until 2025-03-03 12:00, open until 2025-03-03 14:00, closed until 2025-03-06 12:00
-  #|2027-02-11 16:00: closed until 2027-03-01 12:00, open until 2027-03-01 14:00, closed until 2027-03-04 12:00
-  #|2027-04-20 17:15: closed until 2027-04-26 00:00, open "call us" until 2027-05-06 00:00, closed until 2028-03-02 12:00
-  #|2026-10-18 18:15: closed until 2027-03-01 12:00, open until 2027-03-01 14:00, closed until 2027-03-04 12:00
-  #|> 2027-2035 We-Th 15:00-07:00; 2025-2033 Tu-We 10:00-18:30,02:00-02:59,22:59-23:00
-  #|2024-02-29 12:00: closed until 2025-01-01 02:00, open until 2025-01-01 02:59, closed until 2025-01-01 10:00
-  #|2024-12-31 23:30: closed until 2025-01-01 02:00, open until 2025-01-01 02:59, closed until 2025-01-01 10:00
-  #|2027-02-11 16:00: open until 2027-02-12 07:00, closed until 2027-02-16 02:00, open until 2027-02-16 02:59
-  #|2027-04-20 17:15: open until 2027-04-20 18:30, closed until 2027-04-20 22:59, open until 2027-04-20 23:00
-  #|2026-10-18 18:15: closed until 2026-10-20 02:00, open until 2026-10-20 02:59, closed until 2026-10-20 10:00
-  #|> We[-1] 10:00-sunrise,04:30-16:00; week 44-47 01:15-18:30, 23:30-25:00; Jul We[2],May 6-14 Su,Tu,Fr-Th closed
-  #|2024-02-29 12:00: closed until 2024-03-27 04:30, open until 2024-03-28 07:00, closed until 2024-04-24 04:30
-  #|2024-12-31 23:30: closed until 2025-01-29 04:30, open until 2025-01-30 07:00, closed until 2025-02-26 04:30
-  #|2027-02-11 16:00: closed until 2027-02-24 04:30, open until 2027-02-25 07:00, closed until 2027-03-31 04:30
-  #|2027-04-20 17:15: closed until 2027-04-28 04:30, open until 2027-04-29 07:00, closed until 2027-05-26 04:30
-  #|2026-10-18 18:15: closed until 2026-10-26 01:15, open until 2026-10-26 18:30, closed until 2026-10-26 23:30
-  #|> Tu-Su 10:00-04:00,23:30-(sunrise+03:00)
-  #|2024-02-29 12:00: open until 2024-03-04 10:00, closed until 2024-03-05 10:00, open until 2024-03-11 10:00
-  #|2024-12-31 23:30: open until 2025-01-06 10:00, closed until 2025-01-07 10:00, open until 2025-01-13 10:00
-  #|2027-02-11 16:00: open until 2027-02-15 10:00, closed until 2027-02-16 10:00, open until 2027-02-22 10:00
-  #|2027-04-20 17:15: open until 2027-04-26 10:00, closed until 2027-04-27 10:00, open until 2027-05-03 10:00
-  #|2026-10-18 18:15: open until 2026-10-19 10:00, closed until 2026-10-20 10:00, open until 2026-10-26 10:00
+  #|> 12:15-04:00,16:00-03:00
+  #|2024-02-29 12:00: closed until 2024-02-29 12:15, open until 2024-03-01 04:00, closed until 2024-03-01 12:15
+  #|2024-12-31 23:30: open until 2025-01-01 04:00, closed until 2025-01-01 12:15, open until 2025-01-02 04:00
+  #|2027-02-11 16:00: open until 2027-02-12 04:00, closed until 2027-02-12 12:15, open until 2027-02-13 04:00
+  #|2027-04-20 17:15: open until 2027-04-21 04:00, closed until 2027-04-21 12:15, open until 2027-04-22 04:00
+  #|2026-10-18 18:15: open until 2026-10-19 04:00, closed until 2026-10-19 12:15, open until 2026-10-20 04:00
+  #|> easter-Mo-May 10 -3 days Tu-Th 20:30-15:00,09:30-04:30; Feb 13+Su-Sep 25+Su 02:59-06:15; 06:15-16:59 closed, 2023 Apr 26-2023 Sep 13,Apr 22+ Sa-Tu
+  #|2024-02-29 12:00: closed until 2024-03-01 02:59, open until 2024-03-01 06:15, closed until 2024-03-02 02:59
+  #|2024-12-31 23:30: open until 2025-01-01 00:00, closed until 2025-02-16 02:59, open until 2025-02-16 06:15
+  #|2027-02-11 16:00: closed until 2027-02-14 02:59, open until 2027-02-14 06:15, closed until 2027-02-15 02:59
+  #|2027-04-20 17:15: closed until 2027-04-21 02:59, open until 2027-04-21 06:15, closed until 2027-04-22 02:59
+  #|2026-10-18 18:15: open until 2026-10-21 00:00, closed until 2026-10-24 00:00, open until 2026-10-28 00:00
+  #|> We-Th 15:00-07:00; 2025-2033 Tu-We 01:30-23:00,09:59-11:30,05:00-09:00
+  #|2024-02-29 12:00: closed until 2024-02-29 15:00, open until 2024-03-01 07:00, closed until 2024-03-06 15:00
+  #|2024-12-31 23:30: closed until 2025-01-01 01:30, open until 2025-01-01 23:00, closed until 2025-01-02 00:00
+  #|2027-02-11 16:00: open until 2027-02-12 07:00, closed until 2027-02-16 01:30, open until 2027-02-16 23:00
+  #|2027-04-20 17:15: open until 2027-04-20 23:00, closed until 2027-04-21 01:30, open until 2027-04-21 23:00
+  #|2026-10-18 18:15: closed until 2026-10-20 01:30, open until 2026-10-20 23:00, closed until 2026-10-21 01:30
+  #|> 2025 23:00-01:59+
+  #|2024-02-29 12:00: closed until 2025-01-01 23:00, open until 2025-01-02 01:59, closed until 2025-01-02 23:00
+  #|2024-12-31 23:30: closed until 2025-01-01 23:00, open until 2025-01-02 01:59, closed until 2025-01-02 23:00
+  #|2027-02-11 16:00: closed until 2031-03-22 16:00
+  #|2027-04-20 17:15: closed until 2031-05-29 17:15
+  #|2026-10-18 18:15: closed until 2030-11-26 18:15
+  #|> We,Th,Tu 10:00-24:00, 12:59-25:30+; 24/7; Th 05:59-06:30, 01:15-07:00 off, Sa
+  #|2024-02-29 12:00: open until 2024-03-07 01:15, closed until 2024-03-07 07:00, open until 2024-03-14 01:15
+  #|2024-12-31 23:30: open until 2025-01-02 01:15, closed until 2025-01-02 07:00, open until 2025-01-09 01:15
+  #|2027-02-11 16:00: open until 2027-02-18 01:15, closed until 2027-02-18 07:00, open until 2027-02-25 01:15
+  #|2027-04-20 17:15: open until 2027-04-22 01:15, closed until 2027-04-22 07:00, open until 2027-04-29 01:15
+  #|2026-10-18 18:15: open until 2026-10-22 01:15, closed until 2026-10-22 07:00, open until 2026-10-29 01:15
+  #|> Nov 24-28 06:59-07:15; week 24-46/4 Th[1] +1 day
+  #|2024-02-29 12:00: closed until 2024-09-06 00:00, open until 2024-09-07 00:00, closed until 2024-10-04 00:00
+  #|2024-12-31 23:30: closed until 2025-08-08 00:00, open until 2025-08-09 00:00, closed until 2025-09-05 00:00
+  #|2027-02-11 16:00: closed until 2027-10-08 00:00, open until 2027-10-09 00:00, closed until 2027-11-05 00:00
+  #|2027-04-20 17:15: closed until 2027-10-08 00:00, open until 2027-10-09 00:00, closed until 2027-11-05 00:00
+  #|2026-10-18 18:15: closed until 2026-11-24 06:59, open until 2026-11-24 07:15, closed until 2026-11-25 06:59
   #|> 23:00-06:00+ open; week 38 Tu-Sa,Fr
   #|2024-02-29 12:00: closed until 2024-02-29 23:00, open until 2024-03-01 06:00, closed until 2024-03-01 23:00
   #|2024-12-31 23:30: open until 2025-01-01 06:00, closed until 2025-01-01 23:00, open until 2025-01-02 06:00
@@ -1010,78 +1028,62 @@ let golden_data : String =
   #|2027-02-11 16:00: closed until 2027-02-12 05:59, unknown until 2027-02-12 16:00, closed until 2027-03-12 05:59
   #|2027-04-20 17:15: closed until 2027-11-12 05:59, unknown until 2027-11-12 16:00, closed until 2027-12-10 05:59
   #|2026-10-18 18:15: closed until 2026-11-13 05:59, unknown until 2026-11-13 16:00, closed until 2026-12-11 05:59
-  #|> Jan 5+ week 30 06:30-17:15; Tu,Th-Su,Su-Tu 05:15-13:00, dawn-16:59; We off; (sunset+01:30)-01:59+
-  #|2024-02-29 12:00: closed until 2024-02-29 20:30, open until 2024-03-01 01:59, closed until 2024-03-01 20:30
-  #|2024-12-31 23:30: open until 2025-01-01 01:59, closed until 2025-01-01 20:30, open until 2025-01-02 01:59
-  #|2027-02-11 16:00: closed until 2027-02-11 20:30, open until 2027-02-12 01:59, closed until 2027-02-12 20:30
-  #|2027-04-20 17:15: closed until 2027-04-20 20:30, open until 2027-04-21 01:59, closed until 2027-04-21 20:30
-  #|2026-10-18 18:15: closed until 2026-10-18 20:30, open until 2026-10-19 01:59, closed until 2026-10-19 20:30
-  #|> Jun 17-Mo-Feb 9 week 44-45 01:59-26:59, 02:30-(dawn-00:30)+, 03:00-11:59; 2027 Aug 22:59-26:00,12:00-sunrise closed
-  #|2024-02-29 12:00: closed until 2024-10-28 01:59, open until 2024-11-11 02:59, closed until 2025-10-27 01:59
-  #|2024-12-31 23:30: closed until 2025-10-27 01:59, open until 2025-11-10 02:59, closed until 2026-10-26 01:59
-  #|2027-02-11 16:00: closed until 2027-11-01 01:59, open until 2027-11-15 02:59, closed until 2028-10-30 01:59
-  #|2027-04-20 17:15: closed until 2027-11-01 01:59, open until 2027-11-15 02:59, closed until 2028-10-30 01:59
-  #|2026-10-18 18:15: closed until 2026-10-26 01:59, open until 2026-11-09 02:59, closed until 2027-11-01 01:59
-  #|> SH,PH -2 days 04:30-18:00, 08:30-06:59; Jun-Jan sunrise-sunrise open
-  #|2024-02-29 12:00: closed until 2024-03-27 04:30, open until 2024-03-28 06:59, closed until 2024-04-29 04:30
-  #|2024-12-31 23:30: open until 2025-02-01 07:00, closed until 2025-04-16 04:30, open until 2025-04-17 06:59
-  #|2027-02-11 16:00: closed until 2027-06-01 07:00, open until 2028-02-01 07:00, closed until 2028-06-01 07:00
-  #|2027-04-20 17:15: closed until 2027-06-01 07:00, open until 2028-02-01 07:00, closed until 2028-06-01 07:00
-  #|2026-10-18 18:15: open until 2027-02-01 07:00, closed until 2027-06-01 07:00, open until 2028-02-01 07:00
-  #|> We[1,3]; week 07-16 Sa-Fr,PH,PH +1 day 14:30-03:00,18:00-17:59+ open
-  #|2024-02-29 12:00: open until 2024-04-22 17:59, closed until 2024-05-01 00:00, open until 2024-05-02 00:00
-  #|2024-12-31 23:30: closed until 2025-01-01 00:00, open until 2025-01-02 00:00, closed until 2025-01-15 00:00
-  #|2027-02-11 16:00: closed until 2027-02-15 14:30, open until 2027-04-26 17:59, closed until 2027-05-05 00:00
-  #|2027-04-20 17:15: open until 2027-04-26 17:59, closed until 2027-05-05 00:00, open until 2027-05-06 00:00
-  #|2026-10-18 18:15: closed until 2026-10-21 00:00, open until 2026-10-22 00:00, closed until 2026-11-04 00:00
-  #|> 2027-2033/3 week 07 Sa-Tu 05:00-05:00; week 36-42/4 We-Th,Fr 04:59-20:15; 15:30-09:30 "按预约"
-  #|2024-02-29 12:00: closed until 2024-02-29 15:30, open "按预约" until 2024-03-01 09:30, closed until 2024-03-01 15:30
-  #|2024-12-31 23:30: open "按预约" until 2025-01-01 09:30, closed until 2025-01-01 15:30, open "按预约" until 2025-01-02 09:30
-  #|2027-02-11 16:00: open "按预约" until 2027-02-12 09:30, closed until 2027-02-12 15:30, open "按预约" until 2027-02-13 09:30
-  #|2027-04-20 17:15: open "按预约" until 2027-04-21 09:30, closed until 2027-04-21 15:30, open "按预约" until 2027-04-22 09:30
-  #|2026-10-18 18:15: open "按预约" until 2026-10-19 09:30, closed until 2026-10-19 15:30, open "按预约" until 2026-10-20 09:30
-  #|> 2027 Apr-Jul,2025 easter-Mo-2025 Oct 2 20:15-02:00,04:00-12:00
-  #|2024-02-29 12:00: closed until 2027-04-01 04:00, open until 2027-04-01 12:00, closed until 2027-04-01 20:15
-  #|2024-12-31 23:30: closed until 2027-04-01 04:00, open until 2027-04-01 12:00, closed until 2027-04-01 20:15
-  #|2027-02-11 16:00: closed until 2027-04-01 04:00, open until 2027-04-01 12:00, closed until 2027-04-01 20:15
-  #|2027-04-20 17:15: closed until 2027-04-20 20:15, open until 2027-04-21 02:00, closed until 2027-04-21 04:00
-  #|2026-10-18 18:15: closed until 2027-04-01 04:00, open until 2027-04-01 12:00, closed until 2027-04-01 20:15
-  #|> 2022 May Su[4] +2 days-Jan 12-Mo Tu closed
+  #|> Jan 5+ week 30 06:30-17:15; Tu,Th-Su,Su-Tu 10:00-12:15,07:00-20:15; Oct 5-23,Sep 15+Su week 24-27 Su,Fr-Th,Fr 05:00-17:30; Sep,Mar 25 Sa-We,Mo 03:30-21:00
+  #|2024-02-29 12:00: open until 2024-02-29 20:15, closed until 2024-03-01 07:00, open until 2024-03-01 20:15
+  #|2024-12-31 23:30: closed until 2025-01-02 07:00, open until 2025-01-02 20:15, closed until 2025-01-03 07:00
+  #|2027-02-11 16:00: open until 2027-02-11 20:15, closed until 2027-02-12 07:00, open until 2027-02-12 20:15
+  #|2027-04-20 17:15: open until 2027-04-20 20:15, closed until 2027-04-22 07:00, open until 2027-04-22 20:15
+  #|2026-10-18 18:15: open until 2026-10-18 20:15, closed until 2026-10-19 07:00, open until 2026-10-19 20:15
+  #|> 23:00-14:00, 02:30+, 03:00-11:59; 2027 Aug 14:59-19:59,13:15-16:00
+  #|2024-02-29 12:00: open until 2027-08-01 00:00, closed until 2027-08-01 13:15, open until 2027-08-01 19:59
+  #|2024-12-31 23:30: open until 2027-08-01 00:00, closed until 2027-08-01 13:15, open until 2027-08-01 19:59
+  #|2027-02-11 16:00: open until 2027-08-01 00:00, closed until 2027-08-01 13:15, open until 2027-08-01 19:59
+  #|2027-04-20 17:15: open until 2027-08-01 00:00, closed until 2027-08-01 13:15, open until 2027-08-01 19:59
+  #|2026-10-18 18:15: open until 2027-08-01 00:00, closed until 2027-08-01 13:15, open until 2027-08-01 19:59
+  #|> 08:00-04:00, 13:30-24:59, 08:30-06:59; Jun-Jan 02:30-19:00
+  #|2024-02-29 12:00: open until 2024-03-01 06:59, closed until 2024-03-01 08:00, open until 2024-03-02 06:59
+  #|2024-12-31 23:30: closed until 2025-01-01 02:30, open until 2025-01-01 19:00, closed until 2025-01-02 02:30
+  #|2027-02-11 16:00: open until 2027-02-12 06:59, closed until 2027-02-12 08:00, open until 2027-02-13 06:59
+  #|2027-04-20 17:15: open until 2027-04-21 06:59, closed until 2027-04-21 08:00, open until 2027-04-22 06:59
+  #|2026-10-18 18:15: open until 2026-10-18 19:00, closed until 2026-10-19 02:30, open until 2026-10-19 19:00
+  #|> easter +2 days-May 13,Apr-Aug Sa-Mo,Tu 15:00-13:59,23:15-14:30 off
   #|2024-02-29 12:00: closed until 2028-04-08 12:00
   #|2024-12-31 23:30: closed until 2029-02-08 23:30
   #|2027-02-11 16:00: closed until 2031-03-22 16:00
   #|2027-04-20 17:15: closed until 2031-05-29 17:15
   #|2026-10-18 18:15: closed until 2030-11-26 18:15
-  #|> 11:59-06:00,04:59-10:00
-  #|2024-02-29 12:00: open until 2024-03-01 10:00, closed until 2024-03-01 11:59, open until 2024-03-02 10:00
-  #|2024-12-31 23:30: open until 2025-01-01 10:00, closed until 2025-01-01 11:59, open until 2025-01-02 10:00
-  #|2027-02-11 16:00: open until 2027-02-12 10:00, closed until 2027-02-12 11:59, open until 2027-02-13 10:00
-  #|2027-04-20 17:15: open until 2027-04-21 10:00, closed until 2027-04-21 11:59, open until 2027-04-22 10:00
-  #|2026-10-18 18:15: open until 2026-10-19 10:00, closed until 2026-10-19 11:59, open until 2026-10-20 10:00
-  #|> 00:00-14:30,02:30-10:15,07:00-24:00, 2024-2032/3 Th,Su-Tu 23:00-05:59 "按预约"
-  #|2024-02-29 12:00: open until 2024-02-29 23:00, open "按预约" until 2024-03-01 05:59, open until 2024-03-03 23:00
-  #|2024-12-31 23:30: open "按预约" until 2025-01-01 05:59, open until 2027-01-03 23:00, open "按预约" until 2027-01-04 05:59
-  #|2027-02-11 16:00: open until 2027-02-11 23:00, open "按预约" until 2027-02-12 05:59, open until 2027-02-14 23:00
-  #|2027-04-20 17:15: open until 2027-04-20 23:00, open "按预约" until 2027-04-21 05:59, open until 2027-04-22 23:00
-  #|2026-10-18 18:15: open until 2027-01-03 23:00, open "按预约" until 2027-01-04 05:59, open until 2027-01-04 23:00
-  #|> Sa-Th,Th-Fr,Tu 08:00-05:00
-  #|2024-02-29 12:00: open until 2024-03-01 05:00, closed until 2024-03-01 08:00, open until 2024-03-02 05:00
-  #|2024-12-31 23:30: open until 2025-01-01 05:00, closed until 2025-01-01 08:00, open until 2025-01-02 05:00
-  #|2027-02-11 16:00: open until 2027-02-12 05:00, closed until 2027-02-12 08:00, open until 2027-02-13 05:00
-  #|2027-04-20 17:15: open until 2027-04-21 05:00, closed until 2027-04-21 08:00, open until 2027-04-22 05:00
-  #|2026-10-18 18:15: open until 2026-10-19 05:00, closed until 2026-10-19 08:00, open until 2026-10-20 05:00
-  #|> Th,Mo-Su,Fr 23:30-25:15; 2024 Oct Sa 01:00-09:15; 2022-2025 week 38 01:00-04:00 off
-  #|2024-02-29 12:00: closed until 2024-02-29 23:30, open until 2024-03-01 01:15, closed until 2024-03-01 23:30
-  #|2024-12-31 23:30: open until 2025-01-01 01:15, closed until 2025-01-01 23:30, open until 2025-01-02 01:15
-  #|2027-02-11 16:00: closed until 2027-02-11 23:30, open until 2027-02-12 01:15, closed until 2027-02-12 23:30
-  #|2027-04-20 17:15: closed until 2027-04-20 23:30, open until 2027-04-21 01:15, closed until 2027-04-21 23:30
-  #|2026-10-18 18:15: closed until 2026-10-18 23:30, open until 2026-10-19 01:15, closed until 2026-10-19 23:30
-  #|> Nov Tu,Tu,PH +1 day 05:00-21:15, 00:00-15:30
-  #|2024-02-29 12:00: closed until 2024-11-05 00:00, open until 2024-11-05 21:15, closed until 2024-11-12 00:00
-  #|2024-12-31 23:30: closed until 2025-11-04 00:00, open until 2025-11-04 21:15, closed until 2025-11-11 00:00
-  #|2027-02-11 16:00: closed until 2027-11-02 00:00, open until 2027-11-02 21:15, closed until 2027-11-09 00:00
-  #|2027-04-20 17:15: closed until 2027-11-02 00:00, open until 2027-11-02 21:15, closed until 2027-11-09 00:00
-  #|2026-10-18 18:15: closed until 2026-11-03 00:00, open until 2026-11-03 21:15, closed until 2026-11-10 00:00
+  #|> 2021 11:00+; Apr 2-Mar 1 +2 days 13:00-15:59; 18:00-20:30,09:15-16:00,00:30-22:00
+  #|2024-02-29 12:00: open until 2024-02-29 22:00, closed until 2024-03-01 00:30, open until 2024-03-01 22:00
+  #|2024-12-31 23:30: closed until 2025-01-01 00:30, open until 2025-01-01 22:00, closed until 2025-01-02 00:30
+  #|2027-02-11 16:00: open until 2027-02-11 22:00, closed until 2027-02-12 00:30, open until 2027-02-12 22:00
+  #|2027-04-20 17:15: open until 2027-04-20 22:00, closed until 2027-04-21 00:30, open until 2027-04-21 22:00
+  #|2026-10-18 18:15: open until 2026-10-18 22:00, closed until 2026-10-19 00:30, open until 2026-10-19 22:00
+  #|> Tu[2] +1 day; Su 01:59-11:15
+  #|2024-02-29 12:00: closed until 2024-03-03 01:59, open until 2024-03-03 11:15, closed until 2024-03-10 01:59
+  #|2024-12-31 23:30: closed until 2025-01-05 01:59, open until 2025-01-05 11:15, closed until 2025-01-12 01:59
+  #|2027-02-11 16:00: closed until 2027-02-14 01:59, open until 2027-02-14 11:15, closed until 2027-02-21 01:59
+  #|2027-04-20 17:15: closed until 2027-04-25 01:59, open until 2027-04-25 11:15, closed until 2027-05-02 01:59
+  #|2026-10-18 18:15: closed until 2026-10-25 01:59, open until 2026-10-25 11:15, closed until 2026-11-01 01:59
+  #|> 2023-2026/3 18:00-12:30; Oct We[2],2025 Apr-Sep PH 07:00-07:15 open
+  #|error
+  #|> PH +1 day 15:59-17:00 closed; 2021-2030/3 week 02-42 Sa[2-4] 02:59-17:59, 00:15-06:00, 14:30-17:30 unknown; week 08-33 Sa,Th-Th 06:30-12:30
+  #|2024-02-29 12:00: open until 2024-02-29 12:30, closed until 2024-03-02 06:30, open until 2024-03-02 12:30
+  #|2024-12-31 23:30: closed until 2025-02-20 06:30, open until 2025-02-20 12:30, closed until 2025-02-22 06:30
+  #|2027-02-11 16:00: closed until 2027-02-13 00:15, unknown until 2027-02-13 17:59, closed until 2027-02-20 00:15
+  #|2027-04-20 17:15: closed until 2027-04-22 06:30, open until 2027-04-22 12:30, closed until 2027-04-24 06:30
+  #|2026-10-18 18:15: closed until 2027-01-16 00:15, unknown until 2027-01-16 17:59, closed until 2027-01-23 00:15
+  #|> 11:00-23:00; 14:59-20:15; 2024 01:00-02:15 unknown "call us"
+  #|2024-02-29 12:00: closed until 2024-03-01 01:00, unknown "call us" until 2024-03-01 02:15, closed until 2024-03-02 01:00
+  #|2024-12-31 23:30: closed until 2025-01-01 14:59, open until 2025-01-01 20:15, closed until 2025-01-02 14:59
+  #|2027-02-11 16:00: open until 2027-02-11 20:15, closed until 2027-02-12 14:59, open until 2027-02-12 20:15
+  #|2027-04-20 17:15: open until 2027-04-20 20:15, closed until 2027-04-21 14:59, open until 2027-04-21 20:15
+  #|2026-10-18 18:15: open until 2026-10-18 20:15, closed until 2026-10-19 14:59, open until 2026-10-19 20:15
+  #|> sunrise-00:30, Nov 7-07 Tu[1,-1] -2 days,Fr-Sa 00:59-25:30,dusk-01:59,23:00-18:15; We[2-4] 00:00-21:00,12:00-18:59,00:00-20:15, 00:00-03:15 closed
+  #|2024-02-29 12:00: open until 2024-03-01 00:30, closed until 2024-03-01 07:00, open until 2024-03-02 00:30
+  #|2024-12-31 23:30: open until 2025-01-01 00:30, closed until 2025-01-01 07:00, open until 2025-01-02 00:30
+  #|2027-02-11 16:00: open until 2027-02-12 00:30, closed until 2027-02-12 07:00, open until 2027-02-13 00:30
+  #|2027-04-20 17:15: open until 2027-04-21 00:00, closed until 2027-04-21 21:00, open until 2027-04-22 00:30
+  #|2026-10-18 18:15: open until 2026-10-19 00:30, closed until 2026-10-19 07:00, open until 2026-10-20 00:30
   #|> Aug 6-easter +2 days
   #|2024-02-29 12:00: open until 2024-04-03 00:00, closed until 2024-08-06 00:00, open until 2025-04-23 00:00
   #|2024-12-31 23:30: open until 2025-04-23 00:00, closed until 2025-08-06 00:00, open until 2026-04-08 00:00
@@ -1100,9 +1102,9 @@ let golden_data : String =
   #|2027-02-11 16:00: closed until 2027-07-31 10:30, open until 2027-08-01 09:15, closed until 2027-08-14 10:30
   #|2027-04-20 17:15: closed until 2027-07-31 10:30, open until 2027-08-01 09:15, closed until 2027-08-14 10:30
   #|2026-10-18 18:15: closed until 2026-10-31 10:30, open until 2026-11-01 09:15, closed until 2026-11-14 10:30
-  #|> SH 08:15-06:15,12:59-11:15+,17:59-24:00; PH 10:59-10:30, easter-Dec 12,Apr 21-21 Su[-1],Tu-Su; 09:59-sunset,11:59-dusk,04:00-17:59
+  #|> SH 08:15-06:15,12:59-11:15+,17:59-24:00; PH 17:00-22:30 unknown, 06:59-19:15, (sunrise-02:00)-15:59, 09:59-sunset,11:59-dusk,04:00-17:59
   #|2024-02-29 12:00: open until 2024-02-29 20:00, closed until 2024-03-01 04:00, open until 2024-03-01 20:00
-  #|2024-12-31 23:30: closed until 2025-01-01 04:00, open until 2025-01-01 20:00, closed until 2025-01-02 04:00
+  #|2024-12-31 23:30: closed until 2025-01-01 04:00, open until 2025-01-01 20:00, unknown until 2025-01-01 22:30
   #|2027-02-11 16:00: open until 2027-02-11 20:00, closed until 2027-02-12 04:00, open until 2027-02-12 20:00
   #|2027-04-20 17:15: open until 2027-04-20 20:00, closed until 2027-04-21 04:00, open until 2027-04-21 20:00
   #|2026-10-18 18:15: open until 2026-10-18 20:00, closed until 2026-10-19 04:00, open until 2026-10-19 20:00
@@ -1118,48 +1120,66 @@ let golden_data : String =
   #|2027-02-11 16:00: closed until 2031-03-22 16:00
   #|2027-04-20 17:15: closed until 2031-05-29 17:15
   #|2026-10-18 18:15: closed until 2030-11-26 18:15
-  #|> 20:15-14:00 unknown; easter-Oct 5 week 12-48 15:00-01:00
+  #|> 20:15-14:00 unknown; easter-Oct 5 week 12-48 05:59-07:15 "call us"
   #|2024-02-29 12:00: unknown until 2024-02-29 14:00, closed until 2024-02-29 20:15, unknown until 2024-03-01 14:00
   #|2024-12-31 23:30: unknown until 2025-01-01 14:00, closed until 2025-01-01 20:15, unknown until 2025-01-02 14:00
   #|2027-02-11 16:00: closed until 2027-02-11 20:15, unknown until 2027-02-12 14:00, closed until 2027-02-12 20:15
-  #|2027-04-20 17:15: open until 2027-04-21 01:00, closed until 2027-04-21 15:00, open until 2027-04-22 01:00
+  #|2027-04-20 17:15: closed until 2027-04-21 05:59, open "call us" until 2027-04-21 07:15, closed until 2027-04-22 05:59
   #|2026-10-18 18:15: closed until 2026-10-18 20:15, unknown until 2026-10-19 14:00, closed until 2026-10-19 20:15
-  #|> 13:59-25:59, 19:00-10:30, 20:00-08:30, 14:15-20:30 open
-  #|2024-02-29 12:00: closed until 2024-02-29 13:59, open until 2024-03-01 10:30, closed until 2024-03-01 13:59
-  #|2024-12-31 23:30: open until 2025-01-01 10:30, closed until 2025-01-01 13:59, open until 2025-01-02 10:30
-  #|2027-02-11 16:00: open until 2027-02-12 10:30, closed until 2027-02-12 13:59, open until 2027-02-13 10:30
-  #|2027-04-20 17:15: open until 2027-04-21 10:30, closed until 2027-04-21 13:59, open until 2027-04-22 10:30
-  #|2026-10-18 18:15: open until 2026-10-19 10:30, closed until 2026-10-19 13:59, open until 2026-10-20 10:30
-  #|> Aug 2 -3 days-Jan 28 -3 days 15:30-16:00, 05:00-06:59; 07:15-24:59,18:00-14:59
+  #|> 2026 We-Th 18:59-sunset, 22:59-26:59, 20:30-10:15; 06:59-22:15 unknown
+  #|2024-02-29 12:00: unknown until 2024-02-29 22:15, closed until 2024-03-01 06:59, unknown until 2024-03-01 22:15
+  #|2024-12-31 23:30: closed until 2025-01-01 06:59, unknown until 2025-01-01 22:15, closed until 2025-01-02 06:59
+  #|2027-02-11 16:00: unknown until 2027-02-11 22:15, closed until 2027-02-12 06:59, unknown until 2027-02-12 22:15
+  #|2027-04-20 17:15: unknown until 2027-04-20 22:15, closed until 2027-04-21 06:59, unknown until 2027-04-21 22:15
+  #|2026-10-18 18:15: unknown until 2026-10-18 22:15, closed until 2026-10-19 06:59, unknown until 2026-10-19 22:15
+  #|> 00:59-23:15,08:00-(dawn+01:00),06:59-05:00+
   #|2024-02-29 12:00: open until 2028-04-08 12:00
   #|2024-12-31 23:30: open until 2029-02-08 23:30
   #|2027-02-11 16:00: open until 2031-03-22 16:00
   #|2027-04-20 17:15: open until 2031-05-29 17:15
   #|2026-10-18 18:15: open until 2030-11-26 18:15
-  #|> 13:59-04:30; Mo-Tu 21:00-24:00,15:30-04:59
-  #|2024-02-29 12:00: closed until 2024-02-29 13:59, open until 2024-03-01 04:30, closed until 2024-03-01 13:59
-  #|2024-12-31 23:30: open until 2025-01-01 04:30, closed until 2025-01-01 13:59, open until 2025-01-02 04:30
-  #|2027-02-11 16:00: open until 2027-02-12 04:30, closed until 2027-02-12 13:59, open until 2027-02-13 04:30
-  #|2027-04-20 17:15: open until 2027-04-21 04:30, closed until 2027-04-21 13:59, open until 2027-04-22 04:30
-  #|2026-10-18 18:15: open until 2026-10-19 00:00, closed until 2026-10-19 15:30, open until 2026-10-20 04:59
-  #|> PH sunset-23:00,18:00-26:00 open; week 30; 15:00-26:15
-  #|2024-02-29 12:00: closed until 2024-02-29 15:00, open until 2024-03-01 02:15, closed until 2024-03-01 15:00
-  #|2024-12-31 23:30: open until 2025-01-01 02:15, closed until 2025-01-01 15:00, open until 2025-01-02 02:15
-  #|2027-02-11 16:00: open until 2027-02-12 02:15, closed until 2027-02-12 15:00, open until 2027-02-13 02:15
-  #|2027-04-20 17:15: open until 2027-04-21 02:15, closed until 2027-04-21 15:00, open until 2027-04-22 02:15
-  #|2026-10-18 18:15: open until 2026-10-19 02:15, closed until 2026-10-19 15:00, open until 2026-10-20 02:15
-  #|> 22:15-26:59
-  #|2024-02-29 12:00: closed until 2024-02-29 22:15, open until 2024-03-01 02:59, closed until 2024-03-01 22:15
-  #|2024-12-31 23:30: open until 2025-01-01 02:59, closed until 2025-01-01 22:15, open until 2025-01-02 02:59
-  #|2027-02-11 16:00: closed until 2027-02-11 22:15, open until 2027-02-12 02:59, closed until 2027-02-12 22:15
-  #|2027-04-20 17:15: closed until 2027-04-20 22:15, open until 2027-04-21 02:59, closed until 2027-04-21 22:15
-  #|2026-10-18 18:15: closed until 2026-10-18 22:15, open until 2026-10-19 02:59, closed until 2026-10-19 22:15
-  #|> week 40 We-Fr 20:30-26:15,00:00-15:15 open, Sep,2023 Jul 21+ Fr 22:30-sunset,23:00-16:30,02:59-sunset, Jun 8-Aug Sa[4] +2 days Tu[1,3] +5 days,Su[-2] 06:30-24:30 closed; week 22-44 Tu-Mo,Fr[1] off
-  #|2024-02-29 12:00: closed until 2024-03-01 02:59, open until 2024-03-01 19:00, closed until 2024-03-01 22:30
-  #|2024-12-31 23:30: closed until 2025-01-03 02:59, open until 2025-01-03 19:00, closed until 2025-01-03 22:30
-  #|2027-02-11 16:00: closed until 2027-02-12 02:59, open until 2027-02-12 19:00, closed until 2027-02-12 22:30
-  #|2027-04-20 17:15: closed until 2027-04-23 02:59, open until 2027-04-23 19:00, closed until 2027-04-23 22:30
-  #|2026-10-18 18:15: closed until 2026-11-06 02:59, open until 2026-11-06 19:00, closed until 2026-11-06 22:30
+  #|> Su[-2]; Th 10:00-15:15, 08:30-18:15 "call us"; Nov 13-11 week 16 04:15-22:00, 11:59-13:00 closed "按预约"
+  #|2024-02-29 12:00: open "call us" until 2024-02-29 18:15, closed until 2024-03-07 08:30, open "call us" until 2024-03-07 18:15
+  #|2024-12-31 23:30: closed until 2025-01-02 08:30, open "call us" until 2025-01-02 18:15, closed until 2025-01-09 08:30
+  #|2027-02-11 16:00: open "call us" until 2027-02-11 18:15, closed until 2027-02-18 08:30, open "call us" until 2027-02-18 18:15
+  #|2027-04-20 17:15: closed until 2027-04-22 08:30, open "call us" until 2027-04-22 18:15, closed until 2027-04-29 08:30
+  #|2026-10-18 18:15: open until 2026-10-19 00:00, closed until 2026-10-22 08:30, open "call us" until 2026-10-22 18:15
+  #|> We[-1] +1 day,We-Sa,Th[2] 14:00-18:15; 2022-2028 00:30-02:00; Sa[1,3] +1 day
+  #|2024-02-29 12:00: closed until 2024-03-01 00:30, open until 2024-03-01 02:00, closed until 2024-03-02 00:30
+  #|2024-12-31 23:30: closed until 2025-01-01 00:30, open until 2025-01-01 02:00, closed until 2025-01-02 00:30
+  #|2027-02-11 16:00: closed until 2027-02-12 00:30, open until 2027-02-12 02:00, closed until 2027-02-13 00:30
+  #|2027-04-20 17:15: closed until 2027-04-21 00:30, open until 2027-04-21 02:00, closed until 2027-04-22 00:30
+  #|2026-10-18 18:15: open until 2026-10-19 00:00, closed until 2026-10-19 00:30, open until 2026-10-19 02:00
+  #|> Sa 16:30-dusk, (sunset-03:59)-dawn
+  #|2024-02-29 12:00: closed until 2024-03-02 15:01, open until 2024-03-03 06:00, closed until 2024-03-09 15:01
+  #|2024-12-31 23:30: closed until 2025-01-04 15:01, open until 2025-01-05 06:00, closed until 2025-01-11 15:01
+  #|2027-02-11 16:00: closed until 2027-02-13 15:01, open until 2027-02-14 06:00, closed until 2027-02-20 15:01
+  #|2027-04-20 17:15: closed until 2027-04-24 15:01, open until 2027-04-25 06:00, closed until 2027-05-01 15:01
+  #|2026-10-18 18:15: closed until 2026-10-24 15:01, open until 2026-10-25 06:00, closed until 2026-10-31 15:01
+  #|> 11:59-22:30
+  #|2024-02-29 12:00: open until 2024-02-29 22:30, closed until 2024-03-01 11:59, open until 2024-03-01 22:30
+  #|2024-12-31 23:30: closed until 2025-01-01 11:59, open until 2025-01-01 22:30, closed until 2025-01-02 11:59
+  #|2027-02-11 16:00: open until 2027-02-11 22:30, closed until 2027-02-12 11:59, open until 2027-02-12 22:30
+  #|2027-04-20 17:15: open until 2027-04-20 22:30, closed until 2027-04-21 11:59, open until 2027-04-21 22:30
+  #|2026-10-18 18:15: open until 2026-10-18 22:30, closed until 2026-10-19 11:59, open until 2026-10-19 22:30
+  #|> Th-Tu,Sa,Th-Fr 17:00-20:59
+  #|2024-02-29 12:00: closed until 2024-02-29 17:00, open until 2024-02-29 20:59, closed until 2024-03-01 17:00
+  #|2024-12-31 23:30: closed until 2025-01-02 17:00, open until 2025-01-02 20:59, closed until 2025-01-03 17:00
+  #|2027-02-11 16:00: closed until 2027-02-11 17:00, open until 2027-02-11 20:59, closed until 2027-02-12 17:00
+  #|2027-04-20 17:15: open until 2027-04-20 20:59, closed until 2027-04-22 17:00, open until 2027-04-22 20:59
+  #|2026-10-18 18:15: open until 2026-10-18 20:59, closed until 2026-10-19 17:00, open until 2026-10-19 20:59
+  #|> week 43-53 22:30-sunset,23:00-16:30,02:59-sunset; 2023-2028 06:15-16:59 closed
+  #|2024-02-29 12:00: closed until 2024-10-21 02:59, open until 2024-10-21 06:15, closed until 2024-10-21 16:59
+  #|2024-12-31 23:30: closed until 2025-10-20 02:59, open until 2025-10-20 06:15, closed until 2025-10-20 16:59
+  #|2027-02-11 16:00: closed until 2027-10-25 02:59, open until 2027-10-25 06:15, closed until 2027-10-25 16:59
+  #|2027-04-20 17:15: closed until 2027-10-25 02:59, open until 2027-10-25 06:15, closed until 2027-10-25 16:59
+  #|2026-10-18 18:15: closed until 2026-10-19 02:59, open until 2026-10-19 06:15, closed until 2026-10-19 16:59
+  #|> Apr-Jul We[1,3] +5 days; We-Mo,Fr-We 00:00-05:59 off
+  #|2024-02-29 12:00: closed until 2024-04-08 05:59, open until 2024-04-09 00:00, closed until 2024-04-22 05:59
+  #|2024-12-31 23:30: closed until 2025-04-07 05:59, open until 2025-04-08 00:00, closed until 2025-04-21 05:59
+  #|2027-02-11 16:00: closed until 2027-04-12 05:59, open until 2027-04-13 00:00, closed until 2027-04-26 05:59
+  #|2027-04-20 17:15: closed until 2027-04-26 05:59, open until 2027-04-27 00:00, closed until 2027-05-10 05:59
+  #|2026-10-18 18:15: closed until 2027-04-12 05:59, open until 2027-04-13 00:00, closed until 2027-04-26 05:59
   #|> Su[-1] -2 days 16:59-dawn
   #|2024-02-29 12:00: closed until 2024-03-29 16:59, open until 2024-03-30 06:00, closed until 2024-04-26 16:59
   #|2024-12-31 23:30: closed until 2025-01-24 16:59, open until 2025-01-25 06:00, closed until 2025-02-21 16:59
@@ -1172,354 +1192,366 @@ let golden_data : String =
   #|2027-02-11 16:00: open until 2027-02-12 01:00, closed until 2027-02-12 02:00, open until 2027-02-13 01:00
   #|2027-04-20 17:15: open until 2027-04-21 01:00, closed until 2027-04-21 02:00, open until 2027-04-22 01:00
   #|2026-10-18 18:15: open until 2026-10-19 01:00, closed until 2026-10-19 02:00, open until 2026-10-20 01:00
-  #|> week 52-53 dusk+; Jul 28-Nov 10-Mo,Jan 14+ PH 02:59-08:59, 14:00+, 02:00-15:00 "按预约"
-  #|2024-02-29 12:00: closed until 2024-03-29 02:00, open "按预约" until 2024-03-30 00:00, closed until 2024-05-01 02:00
-  #|2024-12-31 23:30: closed until 2025-04-18 02:00, open "按预约" until 2025-04-19 00:00, closed until 2025-12-22 20:00
+  #|> week 52-53 dusk+; Jul 28-Nov 10-Mo,Jan 14+ PH 02:59-17:30,06:00-21:30,16:59-22:15
+  #|2024-02-29 12:00: closed until 2024-03-29 02:59, open until 2024-03-29 22:15, closed until 2024-05-01 02:59
+  #|2024-12-31 23:30: closed until 2025-04-18 02:59, open until 2025-04-18 22:15, closed until 2025-12-22 20:00
   #|2027-02-11 16:00: closed until 2027-12-27 20:00, open until 2027-12-28 00:00, closed until 2027-12-28 20:00
   #|2027-04-20 17:15: closed until 2027-12-27 20:00, open until 2027-12-28 00:00, closed until 2027-12-28 20:00
   #|2026-10-18 18:15: closed until 2026-12-21 20:00, open until 2026-12-22 00:00, closed until 2026-12-22 20:00
-  #|> 14:00-26:00,08:00-06:00, Feb-Aug,Dec 19 -3 days-Nov 25 +2 days off; Nov-Aug,2025 Jun 10 13:15-21:30
-  #|2024-02-29 12:00: closed until 2024-02-29 13:15, open until 2024-02-29 21:30, closed until 2024-03-01 13:15
-  #|2024-12-31 23:30: closed until 2025-01-01 13:15, open until 2025-01-01 21:30, closed until 2025-01-02 13:15
-  #|2027-02-11 16:00: open until 2027-02-11 21:30, closed until 2027-02-12 13:15, open until 2027-02-12 21:30
-  #|2027-04-20 17:15: open until 2027-04-20 21:30, closed until 2027-04-21 13:15, open until 2027-04-21 21:30
-  #|2026-10-18 18:15: closed until 2026-11-01 13:15, open until 2026-11-01 21:30, closed until 2026-11-02 13:15
-  #|> 12:00-17:00 unknown, Mo[2-4] +5 days,Th[-2],Th-Sa 09:00-24:30
-  #|2024-02-29 12:00: open until 2024-03-01 00:30, closed until 2024-03-01 09:00, open until 2024-03-02 00:30
-  #|2024-12-31 23:30: closed until 2025-01-01 12:00, unknown until 2025-01-01 17:00, closed until 2025-01-02 09:00
-  #|2027-02-11 16:00: open until 2027-02-12 00:30, closed until 2027-02-12 09:00, open until 2027-02-13 00:30
-  #|2027-04-20 17:15: closed until 2027-04-21 12:00, unknown until 2027-04-21 17:00, closed until 2027-04-22 09:00
-  #|2026-10-18 18:15: closed until 2026-10-19 12:00, unknown until 2026-10-19 17:00, closed until 2026-10-20 12:00
-  #|> 19:30-14:00,01:00-03:30,10:00-26:00; 2026-2030 Nov 14-Apr 16+Su 15:30-23:00,19:30-01:30 closed; week 27 16:15-16:15; week 15 Mo 11:00-13:30
-  #|2024-02-29 12:00: open until 2024-04-08 00:00, closed until 2024-04-08 11:00, open until 2024-04-08 13:30
-  #|2024-12-31 23:30: open until 2025-04-07 00:00, closed until 2025-04-07 11:00, open until 2025-04-07 13:30
-  #|2027-02-11 16:00: closed until 2027-02-12 01:30, open until 2027-02-12 15:30, closed until 2027-02-13 01:30
-  #|2027-04-20 17:15: open until 2027-07-05 00:00, closed until 2027-07-05 16:15, open until 2027-11-14 15:30
-  #|2026-10-18 18:15: open until 2026-11-14 15:30, closed until 2026-11-15 01:30, open until 2026-11-15 15:30
-  #|> Aug 12-Mo,2024 Sep 22-Nov 5 16:15-26:00; Apr-Apr,Jun 26 +2 days-Oct 15 Fr[-2]; Jan Su[2] +2 days-Mar 1 +2 days Th[-2] 15:00-01:15
-  #|2024-02-29 12:00: closed until 2024-04-19 00:00, open until 2024-04-20 00:00, closed until 2024-07-19 00:00
-  #|2024-12-31 23:30: closed until 2025-01-23 15:00, open until 2025-01-24 01:15, closed until 2025-02-20 15:00
-  #|2027-02-11 16:00: closed until 2027-02-18 15:00, open until 2027-02-19 01:15, closed until 2027-04-23 00:00
-  #|2027-04-20 17:15: closed until 2027-04-23 00:00, open until 2027-04-24 00:00, closed until 2027-07-23 00:00
-  #|2026-10-18 18:15: closed until 2027-01-21 15:00, open until 2027-01-22 01:15, closed until 2027-02-18 15:00
-  #|> We,We[1,-1] -2 days,Fr 05:00-23:00
-  #|2024-02-29 12:00: closed until 2024-03-01 05:00, open until 2024-03-01 23:00, closed until 2024-03-04 05:00
-  #|2024-12-31 23:30: closed until 2025-01-01 05:00, open until 2025-01-01 23:00, closed until 2025-01-03 05:00
-  #|2027-02-11 16:00: closed until 2027-02-12 05:00, open until 2027-02-12 23:00, closed until 2027-02-17 05:00
-  #|2027-04-20 17:15: closed until 2027-04-21 05:00, open until 2027-04-21 23:00, closed until 2027-04-23 05:00
-  #|2026-10-18 18:15: closed until 2026-10-21 05:00, open until 2026-10-21 23:00, closed until 2026-10-23 05:00
-  #|> 02:30-08:00, 20:15-08:30, 05:59-18:00; Oct 10-07,2025 Mar-Feb 03:30-18:00; week 26 09:15-01:59 "按预约"; 00:15-20:00,11:30-22:30,13:30-26:30
-  #|error
-  #|> 14:15-03:30,05:00-23:00
-  #|2024-02-29 12:00: open until 2024-03-01 03:30, closed until 2024-03-01 05:00, open until 2024-03-02 03:30
-  #|2024-12-31 23:30: open until 2025-01-01 03:30, closed until 2025-01-01 05:00, open until 2025-01-02 03:30
-  #|2027-02-11 16:00: open until 2027-02-12 03:30, closed until 2027-02-12 05:00, open until 2027-02-13 03:30
-  #|2027-04-20 17:15: open until 2027-04-21 03:30, closed until 2027-04-21 05:00, open until 2027-04-22 03:30
-  #|2026-10-18 18:15: open until 2026-10-19 03:30, closed until 2026-10-19 05:00, open until 2026-10-20 03:30
+  #|> PH -2 days 05:30+; Tu[-2],Fr[5]
+  #|2024-02-29 12:00: closed until 2024-03-19 00:00, open until 2024-03-20 00:00, closed until 2024-03-27 05:30
+  #|2024-12-31 23:30: closed until 2025-01-21 00:00, open until 2025-01-22 00:00, closed until 2025-01-31 00:00
+  #|2027-02-11 16:00: closed until 2027-02-16 00:00, open until 2027-02-17 00:00, closed until 2027-03-23 00:00
+  #|2027-04-20 17:15: open until 2027-04-21 00:00, closed until 2027-04-30 00:00, open until 2027-05-01 00:00
+  #|2026-10-18 18:15: closed until 2026-10-20 00:00, open until 2026-10-21 00:00, closed until 2026-10-30 00:00
+  #|> 2023 Th-Tu,Fr 19:59-24:30, sunset-21:15 unknown; Su-Sa,Sa-We,Sa[1,3]
+  #|2024-02-29 12:00: open until 2028-04-08 12:00
+  #|2024-12-31 23:30: open until 2029-02-08 23:30
+  #|2027-02-11 16:00: open until 2031-03-22 16:00
+  #|2027-04-20 17:15: open until 2031-05-29 17:15
+  #|2026-10-18 18:15: open until 2030-11-26 18:15
+  #|> week 23 Fr-Mo (sunset-01:30)-23:15 "call us"
+  #|2024-02-29 12:00: closed until 2024-06-03 17:30, open "call us" until 2024-06-03 23:15, closed until 2024-06-07 17:30
+  #|2024-12-31 23:30: closed until 2025-06-02 17:30, open "call us" until 2025-06-02 23:15, closed until 2025-06-06 17:30
+  #|2027-02-11 16:00: closed until 2027-06-07 17:30, open "call us" until 2027-06-07 23:15, closed until 2027-06-11 17:30
+  #|2027-04-20 17:15: closed until 2027-06-07 17:30, open "call us" until 2027-06-07 23:15, closed until 2027-06-11 17:30
+  #|2026-10-18 18:15: closed until 2027-06-07 17:30, open "call us" until 2027-06-07 23:15, closed until 2027-06-11 17:30
+  #|> 10:30-26:15 closed; 16:00-19:00 open
+  #|2024-02-29 12:00: closed until 2024-02-29 16:00, open until 2024-02-29 19:00, closed until 2024-03-01 16:00
+  #|2024-12-31 23:30: closed until 2025-01-01 16:00, open until 2025-01-01 19:00, closed until 2025-01-02 16:00
+  #|2027-02-11 16:00: open until 2027-02-11 19:00, closed until 2027-02-12 16:00, open until 2027-02-12 19:00
+  #|2027-04-20 17:15: open until 2027-04-20 19:00, closed until 2027-04-21 16:00, open until 2027-04-21 19:00
+  #|2026-10-18 18:15: open until 2026-10-18 19:00, closed until 2026-10-19 16:00, open until 2026-10-19 19:00
+  #|> Sa[2],Mo-We 02:00-21:00 closed; 2025 Sa,Su-We 09:00-23:00 off
+  #|2024-02-29 12:00: closed until 2028-04-08 12:00
+  #|2024-12-31 23:30: closed until 2029-02-08 23:30
+  #|2027-02-11 16:00: closed until 2031-03-22 16:00
+  #|2027-04-20 17:15: closed until 2031-05-29 17:15
+  #|2026-10-18 18:15: closed until 2030-11-26 18:15
+  #|> Jun 8+Su 07:00-01:59; easter-easter,Feb Th[5],PH 01:30-18:15
+  #|2024-02-29 12:00: open until 2024-02-29 18:15, closed until 2024-06-09 07:00, open until 2024-06-10 01:59
+  #|2024-12-31 23:30: closed until 2025-06-08 07:00, open until 2025-06-09 01:59, closed until 2026-06-14 07:00
+  #|2027-02-11 16:00: closed until 2027-06-13 07:00, open until 2027-06-14 01:59, closed until 2028-06-11 07:00
+  #|2027-04-20 17:15: closed until 2027-06-13 07:00, open until 2027-06-14 01:59, closed until 2028-06-11 07:00
+  #|2026-10-18 18:15: closed until 2027-06-13 07:00, open until 2027-06-14 01:59, closed until 2028-06-11 07:00
+  #|> Mar Tu[4] -3 days
+  #|2024-02-29 12:00: closed until 2024-03-23 00:00, open until 2024-03-24 00:00, closed until 2025-03-22 00:00
+  #|2024-12-31 23:30: closed until 2025-03-22 00:00, open until 2025-03-23 00:00, closed until 2026-03-21 00:00
+  #|2027-02-11 16:00: closed until 2027-03-20 00:00, open until 2027-03-21 00:00, closed until 2028-03-25 00:00
+  #|2027-04-20 17:15: closed until 2028-03-25 00:00, open until 2028-03-26 00:00, closed until 2029-03-24 00:00
+  #|2026-10-18 18:15: closed until 2027-03-20 00:00, open until 2027-03-21 00:00, closed until 2028-03-25 00:00
+  #|> week 43-51 08:15-sunset off; Fr[1,-1],We,We[1] +1 day unknown
+  #|2024-02-29 12:00: closed until 2024-03-01 00:00, unknown until 2024-03-02 00:00, closed until 2024-03-06 00:00
+  #|2024-12-31 23:30: closed until 2025-01-01 00:00, unknown until 2025-01-04 00:00, closed until 2025-01-08 00:00
+  #|2027-02-11 16:00: closed until 2027-02-17 00:00, unknown until 2027-02-18 00:00, closed until 2027-02-24 00:00
+  #|2027-04-20 17:15: closed until 2027-04-21 00:00, unknown until 2027-04-22 00:00, closed until 2027-04-28 00:00
+  #|2026-10-18 18:15: closed until 2026-10-21 00:00, unknown until 2026-10-22 00:00, closed until 2026-10-28 00:00
+  #|> 01:59-14:00; Mo-Su 13:30-19:30,04:15-10:30 unknown
+  #|2024-02-29 12:00: closed until 2024-02-29 13:30, unknown until 2024-02-29 19:30, closed until 2024-03-01 04:15
+  #|2024-12-31 23:30: closed until 2025-01-01 04:15, unknown until 2025-01-01 10:30, closed until 2025-01-01 13:30
+  #|2027-02-11 16:00: unknown until 2027-02-11 19:30, closed until 2027-02-12 04:15, unknown until 2027-02-12 10:30
+  #|2027-04-20 17:15: unknown until 2027-04-20 19:30, closed until 2027-04-21 04:15, unknown until 2027-04-21 10:30
+  #|2026-10-18 18:15: unknown until 2026-10-18 19:30, closed until 2026-10-19 04:15, unknown until 2026-10-19 10:30
+  #|> Sep-Apr,Apr 17:00-10:30
+  #|2024-02-29 12:00: closed until 2024-02-29 17:00, open until 2024-03-01 10:30, closed until 2024-03-01 17:00
+  #|2024-12-31 23:30: open until 2025-01-01 10:30, closed until 2025-01-01 17:00, open until 2025-01-02 10:30
+  #|2027-02-11 16:00: closed until 2027-02-11 17:00, open until 2027-02-12 10:30, closed until 2027-02-12 17:00
+  #|2027-04-20 17:15: open until 2027-04-21 10:30, closed until 2027-04-21 17:00, open until 2027-04-22 10:30
+  #|2026-10-18 18:15: open until 2026-10-19 10:30, closed until 2026-10-19 17:00, open until 2026-10-20 10:30
+  #|> Su-We,Sa,PH 07:59-21:00,07:00-06:59,sunset-10:15; Feb Th[2] -3 days Sa-Th,PH 02:30-15:59
+  #|2024-02-29 12:00: closed until 2024-03-02 07:00, open until 2024-03-07 10:15, closed until 2024-03-09 07:00
+  #|2024-12-31 23:30: open until 2025-01-02 10:15, closed until 2025-01-04 07:00, open until 2025-01-09 10:15
+  #|2027-02-11 16:00: closed until 2027-02-13 07:00, open until 2027-02-18 10:15, closed until 2027-02-20 07:00
+  #|2027-04-20 17:15: open until 2027-04-22 10:15, closed until 2027-04-24 07:00, open until 2027-04-29 10:15
+  #|2026-10-18 18:15: open until 2026-10-22 10:15, closed until 2026-10-24 07:00, open until 2026-10-29 10:15
+  #|> May-Apr; 11:30-17:30, 10:15-20:30, 06:15-22:30; Dec 26-Aug 19,Feb We[-1] Fr-Tu 03:59-08:59 off
+  #|2024-02-29 12:00: open until 2024-02-29 22:30, closed until 2024-03-01 08:59, open until 2024-03-01 22:30
+  #|2024-12-31 23:30: closed until 2025-01-01 06:15, open until 2025-01-01 22:30, closed until 2025-01-02 06:15
+  #|2027-02-11 16:00: open until 2027-02-11 22:30, closed until 2027-02-12 08:59, open until 2027-02-12 22:30
+  #|2027-04-20 17:15: open until 2027-04-20 22:30, closed until 2027-04-21 06:15, open until 2027-04-21 22:30
+  #|2026-10-18 18:15: open until 2026-10-18 22:30, closed until 2026-10-19 06:15, open until 2026-10-19 22:30
   #|> Aug We[1] +2 days-Jun 19-Mo Th[-2] 05:00-18:30 unknown; 2020-2022
   #|2024-02-29 12:00: closed until 2024-03-21 05:00, unknown until 2024-03-21 18:30, closed until 2024-04-18 05:00
   #|2024-12-31 23:30: closed until 2025-01-23 05:00, unknown until 2025-01-23 18:30, closed until 2025-02-20 05:00
   #|2027-02-11 16:00: closed until 2027-02-18 05:00, unknown until 2027-02-18 18:30, closed until 2027-03-18 05:00
   #|2027-04-20 17:15: closed until 2027-04-22 05:00, unknown until 2027-04-22 18:30, closed until 2027-05-20 05:00
   #|2026-10-18 18:15: closed until 2026-10-22 05:00, unknown until 2026-10-22 18:30, closed until 2026-11-19 05:00
-  #|> Jul 22-Jul 4 23:59-24:15; Aug-Oct closed; 18:30-18:00 "按预约"
-  #|2024-02-29 12:00: open "按预约" until 2024-02-29 18:00, closed until 2024-02-29 18:30, open "按预约" until 2024-03-01 18:00
-  #|2024-12-31 23:30: open "按预约" until 2025-01-01 18:00, closed until 2025-01-01 18:30, open "按预约" until 2025-01-02 18:00
-  #|2027-02-11 16:00: open "按预约" until 2027-02-11 18:00, closed until 2027-02-11 18:30, open "按预约" until 2027-02-12 18:00
-  #|2027-04-20 17:15: open "按预约" until 2027-04-20 18:00, closed until 2027-04-20 18:30, open "按预约" until 2027-04-21 18:00
-  #|2026-10-18 18:15: closed until 2026-10-18 18:30, open "按预约" until 2026-10-19 18:00, closed until 2026-10-19 18:30
-  #|> We[2-4] -2 days 15:00-11:00 off
+  #|> Jul 22-Jul 4 23:59-24:15; Aug-Oct closed; 09:15-10:59
+  #|2024-02-29 12:00: closed until 2024-03-01 09:15, open until 2024-03-01 10:59, closed until 2024-03-02 09:15
+  #|2024-12-31 23:30: closed until 2025-01-01 09:15, open until 2025-01-01 10:59, closed until 2025-01-02 09:15
+  #|2027-02-11 16:00: closed until 2027-02-12 09:15, open until 2027-02-12 10:59, closed until 2027-02-13 09:15
+  #|2027-04-20 17:15: closed until 2027-04-21 09:15, open until 2027-04-21 10:59, closed until 2027-04-22 09:15
+  #|2026-10-18 18:15: closed until 2026-10-19 09:15, open until 2026-10-19 10:59, closed until 2026-10-20 09:15
+  #|> week 49 15:00-07:15; 2025 Oct-Aug Mo,Th[1,-1] 11:00-17:59; 06:59-09:15,17:30-20:15; Th
+  #|2024-02-29 12:00: open until 2024-03-01 00:00, closed until 2024-03-01 06:59, open until 2024-03-01 09:15
+  #|2024-12-31 23:30: closed until 2025-01-01 06:59, open until 2025-01-01 09:15, closed until 2025-01-01 17:30
+  #|2027-02-11 16:00: open until 2027-02-12 00:00, closed until 2027-02-12 06:59, open until 2027-02-12 09:15
+  #|2027-04-20 17:15: closed until 2027-04-20 17:30, open until 2027-04-20 20:15, closed until 2027-04-21 06:59
+  #|2026-10-18 18:15: open until 2026-10-18 20:15, closed until 2026-10-19 06:59, open until 2026-10-19 09:15
+  #|> 20:00-01:15, 2024 Mar 2-2023 May 20 Mo,We[1] +1 day,PH (dawn+01:30)-02:30,17:59-sunset open; 04:30-11:00 unknown; 2022+ Apr 16-Jul 21 03:15-21:30,14:30-14:59
+  #|2024-02-29 12:00: closed until 2024-03-01 04:30, unknown until 2024-03-01 11:00, closed until 2024-03-02 04:30
+  #|2024-12-31 23:30: closed until 2025-01-01 04:30, unknown until 2025-01-01 11:00, closed until 2025-01-02 04:30
+  #|2027-02-11 16:00: closed until 2027-02-12 04:30, unknown until 2027-02-12 11:00, closed until 2027-02-13 04:30
+  #|2027-04-20 17:15: open until 2027-04-20 21:30, closed until 2027-04-21 03:15, open until 2027-04-21 21:30
+  #|2026-10-18 18:15: closed until 2026-10-19 04:30, unknown until 2026-10-19 11:00, closed until 2026-10-20 04:30
+  #|> Jan 8-13,2024 Sep 17-2026 Feb 26 +2 days Tu,PH,PH 18:59-09:15 closed
   #|2024-02-29 12:00: closed until 2028-04-08 12:00
   #|2024-12-31 23:30: closed until 2029-02-08 23:30
   #|2027-02-11 16:00: closed until 2031-03-22 16:00
   #|2027-04-20 17:15: closed until 2031-05-29 17:15
   #|2026-10-18 18:15: closed until 2030-11-26 18:15
-  #|> Mo,Th[1,-1] 22:59-05:59
-  #|2024-02-29 12:00: closed until 2024-02-29 22:59, open until 2024-03-01 05:59, closed until 2024-03-04 22:59
-  #|2024-12-31 23:30: closed until 2025-01-02 22:59, open until 2025-01-03 05:59, closed until 2025-01-06 22:59
-  #|2027-02-11 16:00: closed until 2027-02-15 22:59, open until 2027-02-16 05:59, closed until 2027-02-22 22:59
-  #|2027-04-20 17:15: closed until 2027-04-26 22:59, open until 2027-04-27 05:59, closed until 2027-04-29 22:59
-  #|2026-10-18 18:15: closed until 2026-10-19 22:59, open until 2026-10-20 05:59, closed until 2026-10-26 22:59
-  #|> Nov 16-18 Th-Mo,Tu,PH (dusk+01:00)-10:00 closed "call us"
-  #|2024-02-29 12:00: closed until 2024-11-16 21:00, closed "call us" until 2024-11-17 10:00, closed until 2024-11-17 21:00
-  #|2024-12-31 23:30: closed until 2025-11-16 21:00, closed "call us" until 2025-11-17 10:00, closed until 2025-11-17 21:00
-  #|2027-02-11 16:00: closed until 2027-11-16 21:00, closed "call us" until 2027-11-17 10:00, closed until 2027-11-18 21:00
-  #|2027-04-20 17:15: closed until 2027-11-16 21:00, closed "call us" until 2027-11-17 10:00, closed until 2027-11-18 21:00
-  #|2026-10-18 18:15: closed until 2026-11-16 21:00, closed "call us" until 2026-11-17 10:00, closed until 2026-11-17 21:00
-  #|> easter-May Mo[2] PH -2 days 10:15-03:00; Fr,Fr,Mo-Sa 18:00-11:00 unknown
-  #|2024-02-29 12:00: closed until 2024-02-29 18:00, unknown until 2024-03-01 11:00, closed until 2024-03-01 18:00
-  #|2024-12-31 23:30: unknown until 2025-01-01 11:00, closed until 2025-01-01 18:00, unknown until 2025-01-02 11:00
-  #|2027-02-11 16:00: closed until 2027-02-11 18:00, unknown until 2027-02-12 11:00, closed until 2027-02-12 18:00
-  #|2027-04-20 17:15: closed until 2027-04-20 18:00, unknown until 2027-04-21 11:00, closed until 2027-04-21 18:00
-  #|2026-10-18 18:15: closed until 2026-10-19 18:00, unknown until 2026-10-20 11:00, closed until 2026-10-20 18:00
-  #|> 2023 Feb 22 -3 days-Apr 20 week 13 Sa,SH 04:59-18:59; Su-Su,Th-Fr,PH +1 day 05:00-dawn+,(dusk+03:00)-16:00,(dawn-01:59)-16:00; Th,We 13:59-10:00+, Dec 28-Oct 14,Jun 23-21 closed
-  #|2024-02-29 12:00: closed until 2024-10-16 13:59, open until 2024-10-17 10:00, closed until 2024-10-17 13:59
-  #|2024-12-31 23:30: closed until 2025-10-15 13:59, open until 2025-10-16 10:00, closed until 2025-10-16 13:59
-  #|2027-02-11 16:00: closed until 2027-10-15 00:00, open until 2027-10-15 16:00, closed until 2027-10-15 23:00
-  #|2027-04-20 17:15: closed until 2027-10-15 00:00, open until 2027-10-15 16:00, closed until 2027-10-15 23:00
-  #|2026-10-18 18:15: closed until 2026-10-18 23:00, open until 2026-10-19 16:00, closed until 2026-10-21 13:59
-  #|> 01:15-14:30, 02:30-17:00 unknown
-  #|2024-02-29 12:00: unknown until 2024-02-29 17:00, closed until 2024-03-01 01:15, unknown until 2024-03-01 17:00
-  #|2024-12-31 23:30: closed until 2025-01-01 01:15, unknown until 2025-01-01 17:00, closed until 2025-01-02 01:15
-  #|2027-02-11 16:00: unknown until 2027-02-11 17:00, closed until 2027-02-12 01:15, unknown until 2027-02-12 17:00
-  #|2027-04-20 17:15: closed until 2027-04-21 01:15, unknown until 2027-04-21 17:00, closed until 2027-04-22 01:15
-  #|2026-10-18 18:15: closed until 2026-10-19 01:15, unknown until 2026-10-19 17:00, closed until 2026-10-20 01:15
-  #|> easter+ dawn-14:15
-  #|2024-02-29 12:00: closed until 2024-03-31 06:00, open until 2024-03-31 14:15, closed until 2024-04-01 06:00
-  #|2024-12-31 23:30: closed until 2025-04-20 06:00, open until 2025-04-20 14:15, closed until 2025-04-21 06:00
-  #|2027-02-11 16:00: closed until 2027-03-28 06:00, open until 2027-03-28 14:15, closed until 2027-03-29 06:00
-  #|2027-04-20 17:15: closed until 2027-04-21 06:00, open until 2027-04-21 14:15, closed until 2027-04-22 06:00
-  #|2026-10-18 18:15: closed until 2026-10-19 06:00, open until 2026-10-19 14:15, closed until 2026-10-20 06:00
-  #|> Aug Su-Th 22:15-12:59,00:00-26:00; Tu[1,-1] -2 days; Jan 4-May 6 14:00-00:59,13:30-dusk,20:15-17:00 unknown
-  #|2024-02-29 12:00: unknown until 2024-05-07 17:00, closed until 2024-05-26 00:00, open until 2024-05-27 00:00
-  #|2024-12-31 23:30: closed until 2025-01-04 13:30, unknown until 2025-05-07 17:00, closed until 2025-05-25 00:00
-  #|2027-02-11 16:00: unknown until 2027-05-07 17:00, closed until 2027-05-23 00:00, open until 2027-05-24 00:00
-  #|2027-04-20 17:15: unknown until 2027-05-07 17:00, closed until 2027-05-23 00:00, open until 2027-05-24 00:00
-  #|2026-10-18 18:15: closed until 2026-10-25 00:00, open until 2026-10-26 00:00, closed until 2026-11-01 00:00
-  #|> easter-Mo-Jun 14-Mo,Mar-Apr Th-Su 08:00-10:30,13:59-00:15; Su-We,Tu[1,-1] +5 days 19:30-22:00, 2024 Dec Sa[4]+ Th[-1] -2 days,Fr,Mo 06:15-12:15, 13:00-18:00, 23:00-20:15
-  #|2024-02-29 12:00: closed until 2024-03-01 08:00, open until 2024-03-01 10:30, closed until 2024-03-01 13:59
-  #|2024-12-31 23:30: closed until 2025-01-01 19:30, open until 2025-01-01 22:00, closed until 2025-01-03 06:15
-  #|2027-02-11 16:00: closed until 2027-02-12 06:15, open until 2027-02-12 12:15, closed until 2027-02-12 13:00
-  #|2027-04-20 17:15: open until 2027-04-20 22:00, closed until 2027-04-21 19:30, open until 2027-04-21 22:00
-  #|2026-10-18 18:15: closed until 2026-10-18 19:30, open until 2026-10-18 22:00, closed until 2026-10-19 06:15
-  #|> Mo-Fr,Tu,We-Fr 23:30-12:00; We[1],We,Th-Th 21:15-12:00,22:59-07:00; easter-Feb 13 We[2-4] dusk-14:00, 20:00-24:59 open; 12:30-09:00
-  #|2024-02-29 12:00: closed until 2024-02-29 12:30, open until 2024-03-01 09:00, closed until 2024-03-01 12:30
-  #|2024-12-31 23:30: open until 2025-01-01 09:00, closed until 2025-01-01 12:30, open until 2025-01-02 09:00
-  #|2027-02-11 16:00: open until 2027-02-12 09:00, closed until 2027-02-12 12:30, open until 2027-02-13 09:00
-  #|2027-04-20 17:15: open until 2027-04-21 09:00, closed until 2027-04-21 12:30, open until 2027-04-22 09:00
-  #|2026-10-18 18:15: open until 2026-10-19 09:00, closed until 2026-10-19 12:30, open until 2026-10-20 09:00
-  #|> We[1,-1],Th-Sa,SH 10:30-03:00,20:00-13:15,02:59-10:59
-  #|2024-02-29 12:00: open until 2024-03-03 13:15, closed until 2024-03-06 02:59, open until 2024-03-10 13:15
-  #|2024-12-31 23:30: closed until 2025-01-01 02:59, open until 2025-01-05 13:15, closed until 2025-01-09 02:59
-  #|2027-02-11 16:00: open until 2027-02-14 13:15, closed until 2027-02-18 02:59, open until 2027-02-21 13:15
-  #|2027-04-20 17:15: closed until 2027-04-22 02:59, open until 2027-04-25 13:15, closed until 2027-04-28 02:59
-  #|2026-10-18 18:15: closed until 2026-10-22 02:59, open until 2026-10-25 13:15, closed until 2026-10-28 02:59
-  #|> Sa[5] +1 day dawn-07:00 off
+  #|> PH +5 days; 2027 Dec 2+Su 10:00-12:00 unknown
+  #|2024-02-29 12:00: closed until 2024-04-03 00:00, open until 2024-04-04 00:00, closed until 2024-05-06 00:00
+  #|2024-12-31 23:30: closed until 2025-01-06 00:00, open until 2025-01-07 00:00, closed until 2025-04-23 00:00
+  #|2027-02-11 16:00: closed until 2027-12-05 10:00, unknown until 2027-12-05 12:00, closed until 2031-03-22 16:00
+  #|2027-04-20 17:15: closed until 2027-12-05 10:00, unknown until 2027-12-05 12:00, closed until 2031-05-29 17:15
+  #|2026-10-18 18:15: closed until 2027-12-05 10:00, unknown until 2027-12-05 12:00, closed until 2030-11-26 18:15
+  #|> easter-Feb 15
+  #|2024-02-29 12:00: closed until 2024-03-31 00:00, open until 2025-02-16 00:00, closed until 2025-04-20 00:00
+  #|2024-12-31 23:30: open until 2025-02-16 00:00, closed until 2025-04-20 00:00, open until 2026-02-16 00:00
+  #|2027-02-11 16:00: open until 2027-02-16 00:00, closed until 2027-03-28 00:00, open until 2028-02-16 00:00
+  #|2027-04-20 17:15: open until 2028-02-16 00:00, closed until 2028-04-16 00:00, open until 2029-02-16 00:00
+  #|2026-10-18 18:15: open until 2027-02-16 00:00, closed until 2027-03-28 00:00, open until 2028-02-16 00:00
+  #|> Tu[1,-1] -2 days 23:59-dawn,14:15-18:00; Su-Th 19:00-22:15, 06:59-07:15
+  #|2024-02-29 12:00: closed until 2024-02-29 19:00, open until 2024-02-29 22:15, closed until 2024-03-03 06:59
+  #|2024-12-31 23:30: closed until 2025-01-01 06:59, open until 2025-01-01 07:15, closed until 2025-01-01 19:00
+  #|2027-02-11 16:00: closed until 2027-02-11 19:00, open until 2027-02-11 22:15, closed until 2027-02-14 06:59
+  #|2027-04-20 17:15: closed until 2027-04-20 19:00, open until 2027-04-20 22:15, closed until 2027-04-21 06:59
+  #|2026-10-18 18:15: closed until 2026-10-18 19:00, open until 2026-10-18 22:15, closed until 2026-10-19 06:59
+  #|> 2025 Apr 19-2024 Jul 7 14:15-07:30
   #|2024-02-29 12:00: closed until 2028-04-08 12:00
   #|2024-12-31 23:30: closed until 2029-02-08 23:30
   #|2027-02-11 16:00: closed until 2031-03-22 16:00
   #|2027-04-20 17:15: closed until 2031-05-29 17:15
   #|2026-10-18 18:15: closed until 2030-11-26 18:15
-  #|> week 08-19 We-Tu,Mo-Fr 17:15-01:30 open; 13:30-sunrise+,13:00-00:00,19:00-07:00
-  #|2024-02-29 12:00: closed until 2024-02-29 13:00, open until 2024-03-01 07:00, closed until 2024-03-01 13:00
-  #|2024-12-31 23:30: open until 2025-01-01 07:00, closed until 2025-01-01 13:00, open until 2025-01-02 07:00
-  #|2027-02-11 16:00: open until 2027-02-12 07:00, closed until 2027-02-12 13:00, open until 2027-02-13 07:00
-  #|2027-04-20 17:15: open until 2027-04-21 07:00, closed until 2027-04-21 13:00, open until 2027-04-22 07:00
-  #|2026-10-18 18:15: open until 2026-10-19 07:00, closed until 2026-10-19 13:00, open until 2026-10-20 07:00
-  #|> week 31 Tu-Fr,PH 22:30-dusk off
-  #|2024-02-29 12:00: closed until 2028-04-08 12:00
-  #|2024-12-31 23:30: closed until 2029-02-08 23:30
-  #|2027-02-11 16:00: closed until 2031-03-22 16:00
-  #|2027-04-20 17:15: closed until 2031-05-29 17:15
-  #|2026-10-18 18:15: closed until 2030-11-26 18:15
-  #|> Mo-Tu,Th[-2] +5 days,PH 22:00-18:00 open; Oct-Apr,Mar 13-Dec 28 -3 days Sa[-2],Sa[2] -2 days 09:15-09:00,08:30-06:59 unknown; Sa-Fr,Fr 14:00-03:00,15:59-20:30,15:00-07:15
-  #|2024-02-29 12:00: closed until 2024-02-29 14:00, open until 2024-03-01 07:15, closed until 2024-03-01 14:00
-  #|2024-12-31 23:30: open until 2025-01-01 07:15, closed until 2025-01-01 14:00, open until 2025-01-02 07:15
-  #|2027-02-11 16:00: open until 2027-02-12 07:15, closed until 2027-02-12 14:00, open until 2027-02-13 07:15
-  #|2027-04-20 17:15: open until 2027-04-21 07:15, closed until 2027-04-21 14:00, open until 2027-04-22 07:15
-  #|2026-10-18 18:15: open until 2026-10-19 07:15, closed until 2026-10-19 14:00, open until 2026-10-20 07:15
-  #|> 10:30-sunrise; 2022 00:59-(dawn-01:00)
-  #|2024-02-29 12:00: open until 2024-03-01 07:00, closed until 2024-03-01 10:30, open until 2024-03-02 07:00
-  #|2024-12-31 23:30: open until 2025-01-01 07:00, closed until 2025-01-01 10:30, open until 2025-01-02 07:00
-  #|2027-02-11 16:00: open until 2027-02-12 07:00, closed until 2027-02-12 10:30, open until 2027-02-13 07:00
-  #|2027-04-20 17:15: open until 2027-04-21 07:00, closed until 2027-04-21 10:30, open until 2027-04-22 07:00
-  #|2026-10-18 18:15: open until 2026-10-19 07:00, closed until 2026-10-19 10:30, open until 2026-10-20 07:00
-  #|> week 32-46/2 Mo-Su,Tu-Th 00:30-10:00 unknown
-  #|2024-02-29 12:00: closed until 2024-08-05 00:30, unknown until 2024-08-05 10:00, closed until 2024-08-06 00:30
-  #|2024-12-31 23:30: closed until 2025-08-04 00:30, unknown until 2025-08-04 10:00, closed until 2025-08-05 00:30
-  #|2027-02-11 16:00: closed until 2027-08-09 00:30, unknown until 2027-08-09 10:00, closed until 2027-08-10 00:30
-  #|2027-04-20 17:15: closed until 2027-08-09 00:30, unknown until 2027-08-09 10:00, closed until 2027-08-10 00:30
-  #|2026-10-18 18:15: closed until 2026-10-26 00:30, unknown until 2026-10-26 10:00, closed until 2026-10-27 00:30
-  #|> Jul-Aug 01:30-20:30
-  #|2024-02-29 12:00: closed until 2024-07-01 01:30, open until 2024-07-01 20:30, closed until 2024-07-02 01:30
-  #|2024-12-31 23:30: closed until 2025-07-01 01:30, open until 2025-07-01 20:30, closed until 2025-07-02 01:30
-  #|2027-02-11 16:00: closed until 2027-07-01 01:30, open until 2027-07-01 20:30, closed until 2027-07-02 01:30
-  #|2027-04-20 17:15: closed until 2027-07-01 01:30, open until 2027-07-01 20:30, closed until 2027-07-02 01:30
-  #|2026-10-18 18:15: closed until 2027-07-01 01:30, open until 2027-07-01 20:30, closed until 2027-07-02 01:30
-  #|> 18:00-03:00,03:59-dawn,22:59-dawn; 2025+ Sep 2 -3 days-Mar 15,May 22:30-09:00, Th-Tu 01:00-07:00, 09:00-13:59 unknown
-  #|2024-02-29 12:00: unknown until 2024-02-29 13:59, closed until 2024-02-29 18:00, open until 2024-03-01 01:00
-  #|2024-12-31 23:30: open until 2025-01-01 00:00, closed until 2025-01-01 22:30, open until 2025-01-02 01:00
-  #|2027-02-11 16:00: closed until 2027-02-11 22:30, open until 2027-02-12 01:00, unknown until 2027-02-12 07:00
-  #|2027-04-20 17:15: closed until 2027-04-20 18:00, open until 2027-04-21 06:00, closed until 2027-04-21 18:00
-  #|2026-10-18 18:15: closed until 2026-10-18 22:30, open until 2026-10-19 01:00, unknown until 2026-10-19 07:00
-  #|> Su-Fr 04:00-09:00
-  #|2024-02-29 12:00: closed until 2024-03-01 04:00, open until 2024-03-01 09:00, closed until 2024-03-03 04:00
-  #|2024-12-31 23:30: closed until 2025-01-01 04:00, open until 2025-01-01 09:00, closed until 2025-01-02 04:00
-  #|2027-02-11 16:00: closed until 2027-02-12 04:00, open until 2027-02-12 09:00, closed until 2027-02-14 04:00
-  #|2027-04-20 17:15: closed until 2027-04-21 04:00, open until 2027-04-21 09:00, closed until 2027-04-22 04:00
-  #|2026-10-18 18:15: closed until 2026-10-19 04:00, open until 2026-10-19 09:00, closed until 2026-10-20 04:00
-  #|> Th,Mo; Sa,Sa-Tu,Mo
-  #|2024-02-29 12:00: open until 2024-03-01 00:00, closed until 2024-03-02 00:00, open until 2024-03-06 00:00
-  #|2024-12-31 23:30: open until 2025-01-01 00:00, closed until 2025-01-02 00:00, open until 2025-01-03 00:00
-  #|2027-02-11 16:00: open until 2027-02-12 00:00, closed until 2027-02-13 00:00, open until 2027-02-17 00:00
-  #|2027-04-20 17:15: open until 2027-04-21 00:00, closed until 2027-04-22 00:00, open until 2027-04-23 00:00
-  #|2026-10-18 18:15: open until 2026-10-21 00:00, closed until 2026-10-22 00:00, open until 2026-10-23 00:00
-  #|> 2025 Sep-Aug Mo-Sa 17:00-10:15, 14:15-11:15, 13:00-09:00; Aug,2024 Jun-Aug SH 01:30-dusk
-  #|error
-  #|> Fr,Tu-Tu,Mo-Su
+  #|> week 07-31/3 Fr,Th-Th 00:59-13:30,dusk-20:15,17:00-24:15+
+  #|2024-02-29 12:00: closed until 2024-03-07 00:59, open until 2024-03-07 13:30, closed until 2024-03-07 17:00
+  #|2024-12-31 23:30: closed until 2025-02-13 00:59, open until 2025-02-13 13:30, closed until 2025-02-13 17:00
+  #|2027-02-11 16:00: closed until 2027-02-18 00:59, open until 2027-02-18 13:30, closed until 2027-02-18 17:00
+  #|2027-04-20 17:15: closed until 2027-04-22 00:59, open until 2027-04-22 13:30, closed until 2027-04-22 17:00
+  #|2026-10-18 18:15: closed until 2027-02-18 00:59, open until 2027-02-18 13:30, closed until 2027-02-18 17:00
+  #|> Tu[-1],Tu[-1] -2 days,Mo 06:30-09:00 closed, 24/7
   #|2024-02-29 12:00: open until 2028-04-08 12:00
   #|2024-12-31 23:30: open until 2029-02-08 23:30
   #|2027-02-11 16:00: open until 2031-03-22 16:00
   #|2027-04-20 17:15: open until 2031-05-29 17:15
   #|2026-10-18 18:15: open until 2030-11-26 18:15
-  #|> week 11-44 Sa-We,We 15:15-26:30 closed "按预约"
-  #|2024-02-29 12:00: closed until 2024-03-11 15:15, closed "按预约" until 2024-03-12 02:30, closed until 2024-03-12 15:15
-  #|2024-12-31 23:30: closed until 2025-03-10 15:15, closed "按预约" until 2025-03-11 02:30, closed until 2025-03-11 15:15
-  #|2027-02-11 16:00: closed until 2027-03-15 15:15, closed "按预约" until 2027-03-16 02:30, closed until 2027-03-16 15:15
-  #|2027-04-20 17:15: closed "按预约" until 2027-04-21 02:30, closed until 2027-04-21 15:15, closed "按预约" until 2027-04-22 02:30
-  #|2026-10-18 18:15: closed "按预约" until 2026-10-19 02:30, closed until 2026-10-19 15:15, closed "按预约" until 2026-10-20 02:30
-  #|> Jul 5 +2 days-Feb 27 Tu
-  #|2024-02-29 12:00: closed until 2024-07-09 00:00, open until 2024-07-10 00:00, closed until 2024-07-16 00:00
-  #|2024-12-31 23:30: open until 2025-01-01 00:00, closed until 2025-01-07 00:00, open until 2025-01-08 00:00
-  #|2027-02-11 16:00: closed until 2027-02-16 00:00, open until 2027-02-17 00:00, closed until 2027-02-23 00:00
-  #|2027-04-20 17:15: closed until 2027-07-13 00:00, open until 2027-07-14 00:00, closed until 2027-07-20 00:00
-  #|2026-10-18 18:15: closed until 2026-10-20 00:00, open until 2026-10-21 00:00, closed until 2026-10-27 00:00
-  #|> 22:15-18:59; SH 12:30-12:59
-  #|2024-02-29 12:00: open until 2024-02-29 18:59, closed until 2024-02-29 22:15, open until 2024-03-01 18:59
-  #|2024-12-31 23:30: open until 2025-01-01 18:59, closed until 2025-01-01 22:15, open until 2025-01-02 18:59
-  #|2027-02-11 16:00: open until 2027-02-11 18:59, closed until 2027-02-11 22:15, open until 2027-02-12 18:59
-  #|2027-04-20 17:15: open until 2027-04-20 18:59, closed until 2027-04-20 22:15, open until 2027-04-21 18:59
-  #|2026-10-18 18:15: open until 2026-10-18 18:59, closed until 2026-10-18 22:15, open until 2026-10-19 18:59
-  #|> Jun 22 Sa-Sa,Mo 17:30-21:00,08:00-sunset unknown
-  #|2024-02-29 12:00: closed until 2024-06-22 08:00, unknown until 2024-06-22 21:00, closed until 2026-06-22 08:00
-  #|2024-12-31 23:30: closed until 2026-06-22 08:00, unknown until 2026-06-22 21:00, closed until 2029-02-08 23:30
-  #|2027-02-11 16:00: closed until 2030-06-22 08:00, unknown until 2030-06-22 21:00, closed until 2031-03-22 16:00
-  #|2027-04-20 17:15: closed until 2030-06-22 08:00, unknown until 2030-06-22 21:00, closed until 2031-05-29 17:15
-  #|2026-10-18 18:15: closed until 2030-06-22 08:00, unknown until 2030-06-22 21:00, closed until 2030-11-26 18:15
-  #|> Tu-Sa open
-  #|2024-02-29 12:00: open until 2024-03-03 00:00, closed until 2024-03-05 00:00, open until 2024-03-10 00:00
-  #|2024-12-31 23:30: open until 2025-01-05 00:00, closed until 2025-01-07 00:00, open until 2025-01-12 00:00
-  #|2027-02-11 16:00: open until 2027-02-14 00:00, closed until 2027-02-16 00:00, open until 2027-02-21 00:00
-  #|2027-04-20 17:15: open until 2027-04-25 00:00, closed until 2027-04-27 00:00, open until 2027-05-02 00:00
-  #|2026-10-18 18:15: closed until 2026-10-20 00:00, open until 2026-10-25 00:00, closed until 2026-10-27 00:00
-  #|> 09:15-10:30+
-  #|2024-02-29 12:00: closed until 2024-03-01 09:15, open until 2024-03-01 10:30, closed until 2024-03-02 09:15
-  #|2024-12-31 23:30: closed until 2025-01-01 09:15, open until 2025-01-01 10:30, closed until 2025-01-02 09:15
-  #|2027-02-11 16:00: closed until 2027-02-12 09:15, open until 2027-02-12 10:30, closed until 2027-02-13 09:15
-  #|2027-04-20 17:15: closed until 2027-04-21 09:15, open until 2027-04-21 10:30, closed until 2027-04-22 09:15
-  #|2026-10-18 18:15: closed until 2026-10-19 09:15, open until 2026-10-19 10:30, closed until 2026-10-20 09:15
-  #|> Sep 19 +2 days-easter week 50 Fr-Th 12:30-15:00, 10:00-dusk off
+  #|> 16:30-sunset, 05:59-22:30; week 36 Th-Fr 01:30-22:59,13:00-15:30
+  #|2024-02-29 12:00: open until 2024-02-29 22:30, closed until 2024-03-01 05:59, open until 2024-03-01 22:30
+  #|2024-12-31 23:30: closed until 2025-01-01 05:59, open until 2025-01-01 22:30, closed until 2025-01-02 05:59
+  #|2027-02-11 16:00: open until 2027-02-11 22:30, closed until 2027-02-12 05:59, open until 2027-02-12 22:30
+  #|2027-04-20 17:15: open until 2027-04-20 22:30, closed until 2027-04-21 05:59, open until 2027-04-21 22:30
+  #|2026-10-18 18:15: open until 2026-10-18 22:30, closed until 2026-10-19 05:59, open until 2026-10-19 22:30
+  #|> 12:15-13:00; Su-Fr,SH 18:00-18:15,04:15-17:15,05:30-16:00
+  #|2024-02-29 12:00: open until 2024-02-29 17:15, closed until 2024-02-29 18:00, open until 2024-02-29 18:15
+  #|2024-12-31 23:30: closed until 2025-01-01 04:15, open until 2025-01-01 17:15, closed until 2025-01-01 18:00
+  #|2027-02-11 16:00: open until 2027-02-11 17:15, closed until 2027-02-11 18:00, open until 2027-02-11 18:15
+  #|2027-04-20 17:15: closed until 2027-04-20 18:00, open until 2027-04-20 18:15, closed until 2027-04-21 04:15
+  #|2026-10-18 18:15: closed until 2026-10-19 04:15, open until 2026-10-19 17:15, closed until 2026-10-19 18:00
+  #|> 02:00-15:00+, 2027 week 16-41/3 07:00-20:59+ off "call us"
+  #|2024-02-29 12:00: open until 2024-02-29 15:00, closed until 2024-03-01 02:00, open until 2024-03-01 15:00
+  #|2024-12-31 23:30: closed until 2025-01-01 02:00, open until 2025-01-01 15:00, closed until 2025-01-02 02:00
+  #|2027-02-11 16:00: closed until 2027-02-12 02:00, open until 2027-02-12 15:00, closed until 2027-02-13 02:00
+  #|2027-04-20 17:15: closed "call us" until 2027-04-20 20:59, closed until 2027-04-21 02:00, open until 2027-04-21 07:00
+  #|2026-10-18 18:15: closed until 2026-10-19 02:00, open until 2026-10-19 15:00, closed until 2026-10-20 02:00
+  #|> 2025 Mar-Jun week 08-25 Tu,Fr; week 41-46 Th-We 05:15-22:00,02:00-20:30,00:15-04:30
+  #|2024-02-29 12:00: closed until 2024-10-07 00:15, open until 2024-10-07 22:00, closed until 2024-10-08 00:15
+  #|2024-12-31 23:30: closed until 2025-03-04 00:00, open until 2025-03-05 00:00, closed until 2025-03-07 00:00
+  #|2027-02-11 16:00: closed until 2027-10-11 00:15, open until 2027-10-11 22:00, closed until 2027-10-12 00:15
+  #|2027-04-20 17:15: closed until 2027-10-11 00:15, open until 2027-10-11 22:00, closed until 2027-10-12 00:15
+  #|2026-10-18 18:15: open until 2026-10-18 22:00, closed until 2026-10-19 00:15, open until 2026-10-19 22:00
+  #|> 2025-2033 Aug-Mar off; easter -3 days week 26 17:59-20:30
   #|2024-02-29 12:00: closed until 2028-04-08 12:00
   #|2024-12-31 23:30: closed until 2029-02-08 23:30
   #|2027-02-11 16:00: closed until 2031-03-22 16:00
   #|2027-04-20 17:15: closed until 2031-05-29 17:15
   #|2026-10-18 18:15: closed until 2030-11-26 18:15
-  #|> Mo[-2] 14:30-05:00 closed "call us"
-  #|2024-02-29 12:00: closed until 2024-03-18 14:30, closed "call us" until 2024-03-19 05:00, closed until 2024-04-22 14:30
-  #|2024-12-31 23:30: closed until 2025-01-20 14:30, closed "call us" until 2025-01-21 05:00, closed until 2025-02-17 14:30
-  #|2027-02-11 16:00: closed until 2027-02-15 14:30, closed "call us" until 2027-02-16 05:00, closed until 2027-03-22 14:30
-  #|2027-04-20 17:15: closed until 2027-05-24 14:30, closed "call us" until 2027-05-25 05:00, closed until 2027-06-21 14:30
-  #|2026-10-18 18:15: closed until 2026-10-19 14:30, closed "call us" until 2026-10-20 05:00, closed until 2026-11-23 14:30
-  #|> Sa-We,Th-Su,Tu (dusk+03:59)-24:15 unknown, Fr,Tu 16:59-(dusk+02:59),12:15-01:00+
-  #|2024-02-29 12:00: closed until 2024-02-29 23:59, unknown until 2024-03-01 00:15, closed until 2024-03-01 12:15
-  #|2024-12-31 23:30: open until 2025-01-01 01:00, closed until 2025-01-01 23:59, unknown until 2025-01-02 00:15
-  #|2027-02-11 16:00: closed until 2027-02-11 23:59, unknown until 2027-02-12 00:15, closed until 2027-02-12 12:15
-  #|2027-04-20 17:15: open until 2027-04-21 01:00, closed until 2027-04-21 23:59, unknown until 2027-04-22 00:15
-  #|2026-10-18 18:15: closed until 2026-10-18 23:59, unknown until 2026-10-19 00:15, closed until 2026-10-19 23:59
-  #|> week 07 Tu 23:15-10:30 off
+  #|> 13:00-25:30,07:30-23:15,03:00-12:59 unknown
+  #|2024-02-29 12:00: unknown until 2024-03-01 01:30, closed until 2024-03-01 03:00, unknown until 2024-03-02 01:30
+  #|2024-12-31 23:30: unknown until 2025-01-01 01:30, closed until 2025-01-01 03:00, unknown until 2025-01-02 01:30
+  #|2027-02-11 16:00: unknown until 2027-02-12 01:30, closed until 2027-02-12 03:00, unknown until 2027-02-13 01:30
+  #|2027-04-20 17:15: unknown until 2027-04-21 01:30, closed until 2027-04-21 03:00, unknown until 2027-04-22 01:30
+  #|2026-10-18 18:15: unknown until 2026-10-19 01:30, closed until 2026-10-19 03:00, unknown until 2026-10-20 01:30
+  #|> Fr[1] +5 days,SH; 2024 week 26-33 13:30-16:59 off
+  #|2024-02-29 12:00: closed until 2024-03-06 00:00, open until 2024-03-07 00:00, closed until 2024-04-10 00:00
+  #|2024-12-31 23:30: closed until 2025-01-08 00:00, open until 2025-01-09 00:00, closed until 2025-02-12 00:00
+  #|2027-02-11 16:00: closed until 2027-03-10 00:00, open until 2027-03-11 00:00, closed until 2027-04-07 00:00
+  #|2027-04-20 17:15: closed until 2027-05-12 00:00, open until 2027-05-13 00:00, closed until 2027-06-09 00:00
+  #|2026-10-18 18:15: closed until 2026-11-11 00:00, open until 2026-11-12 00:00, closed until 2026-12-09 00:00
+  #|> Mo; Apr 19-09 00:00-10:00; Tu-Su,Su-Fr off
   #|2024-02-29 12:00: closed until 2028-04-08 12:00
   #|2024-12-31 23:30: closed until 2029-02-08 23:30
   #|2027-02-11 16:00: closed until 2031-03-22 16:00
   #|2027-04-20 17:15: closed until 2031-05-29 17:15
   #|2026-10-18 18:15: closed until 2030-11-26 18:15
-  #|> We-Sa 15:00+ "按预约", 04:00-04:59,dawn-25:00,sunrise-26:59
-  #|2024-02-29 12:00: open until 2024-03-01 02:59, closed until 2024-03-01 04:00, open until 2024-03-01 04:59
-  #|2024-12-31 23:30: open until 2025-01-01 02:59, closed until 2025-01-01 04:00, open until 2025-01-01 04:59
-  #|2027-02-11 16:00: open until 2027-02-12 02:59, closed until 2027-02-12 04:00, open until 2027-02-12 04:59
-  #|2027-04-20 17:15: open until 2027-04-21 02:59, closed until 2027-04-21 04:00, open until 2027-04-21 04:59
-  #|2026-10-18 18:15: open until 2026-10-19 02:59, closed until 2026-10-19 04:00, open until 2026-10-19 04:59
-  #|> 22:30-20:00; Su[-1] 15:00-06:30; Th-Mo 16:30-15:00; Th[5] 10:00-03:00
-  #|2024-02-29 12:00: open until 2024-03-01 15:00, closed until 2024-03-01 16:30, open until 2024-03-02 15:00
-  #|2024-12-31 23:30: open until 2025-01-01 20:00, closed until 2025-01-01 22:30, open until 2025-01-02 00:00
-  #|2027-02-11 16:00: closed until 2027-02-11 16:30, open until 2027-02-12 15:00, closed until 2027-02-12 16:30
-  #|2027-04-20 17:15: open until 2027-04-20 20:00, closed until 2027-04-20 22:30, open until 2027-04-21 20:00
-  #|2026-10-18 18:15: open until 2026-10-19 15:00, closed until 2026-10-19 16:30, open until 2026-10-20 20:00
-  #|> 2020-2027/3 Th-Fr,Mo-Tu 03:15-12:00
-  #|2024-02-29 12:00: closed until 2026-01-01 03:15, open until 2026-01-01 12:00, closed until 2026-01-02 03:15
-  #|2024-12-31 23:30: closed until 2026-01-01 03:15, open until 2026-01-01 12:00, closed until 2026-01-02 03:15
+  #|> Mo-Tu,Th[-2] +5 days,PH 22:00-18:00 open; Oct-Apr,Mar 13-Dec 28 -3 days Sa[-2],Sa[2] -2 days 09:15-15:30,09:15-20:00; Su unknown
+  #|2024-02-29 12:00: closed until 2024-03-03 00:00, unknown until 2024-03-04 00:00, closed until 2024-03-04 22:00
+  #|2024-12-31 23:30: open until 2025-01-01 18:00, closed until 2025-01-01 22:00, open until 2025-01-02 18:00
+  #|2027-02-11 16:00: open until 2027-02-11 20:00, closed until 2027-02-14 00:00, unknown until 2027-02-15 00:00
+  #|2027-04-20 17:15: open until 2027-04-20 18:00, closed until 2027-04-20 22:00, open until 2027-04-21 18:00
+  #|2026-10-18 18:15: unknown until 2026-10-19 00:00, closed until 2026-10-19 22:00, open until 2026-10-20 18:00
+  #|> Fr-Th,Tu-Mo,Fr 17:00-05:15,01:00-07:30,(dusk+02:30)-05:15; 03:30-11:59
+  #|2024-02-29 12:00: closed until 2024-03-01 03:30, open until 2024-03-01 11:59, closed until 2024-03-02 03:30
+  #|2024-12-31 23:30: closed until 2025-01-01 03:30, open until 2025-01-01 11:59, closed until 2025-01-02 03:30
+  #|2027-02-11 16:00: closed until 2027-02-12 03:30, open until 2027-02-12 11:59, closed until 2027-02-13 03:30
+  #|2027-04-20 17:15: closed until 2027-04-21 03:30, open until 2027-04-21 11:59, closed until 2027-04-22 03:30
+  #|2026-10-18 18:15: closed until 2026-10-19 03:30, open until 2026-10-19 11:59, closed until 2026-10-20 03:30
+  #|> Aug 25-easter Th[1,3] 00:59-(dawn-01:00), Mo-Su,Tu-Th 00:30-10:00 unknown; Jul-Aug 01:30-11:00; Fr-Tu 01:15-23:59,04:00-07:30,03:59-22:00 off
+  #|2024-02-29 12:00: closed until 2024-03-01 00:30, unknown until 2024-03-01 01:15, closed until 2024-03-02 00:30
+  #|2024-12-31 23:30: closed until 2025-01-01 00:30, unknown until 2025-01-01 10:00, closed until 2025-01-02 00:30
+  #|2027-02-11 16:00: closed until 2027-02-12 00:30, unknown until 2027-02-12 01:15, closed until 2027-02-13 00:30
+  #|2027-04-20 17:15: closed until 2027-04-21 00:30, unknown until 2027-04-21 10:00, closed until 2027-04-22 00:30
+  #|2026-10-18 18:15: closed until 2026-10-19 00:30, unknown until 2026-10-19 01:15, closed until 2026-10-20 00:30
+  #|> 19:59-dawn unknown; 2024+ Tu-Tu closed
+  #|2024-02-29 12:00: closed until 2024-02-29 19:59, unknown until 2024-03-01 06:00, closed until 2024-03-01 19:59
+  #|2024-12-31 23:30: closed until 2025-01-01 00:00, unknown until 2025-01-01 06:00, closed until 2025-01-01 19:59
+  #|2027-02-11 16:00: closed until 2027-02-11 19:59, unknown until 2027-02-12 06:00, closed until 2027-02-12 19:59
+  #|2027-04-20 17:15: closed until 2027-04-21 00:00, unknown until 2027-04-21 06:00, closed until 2027-04-21 19:59
+  #|2026-10-18 18:15: closed until 2026-10-18 19:59, unknown until 2026-10-19 06:00, closed until 2026-10-19 19:59
+  #|> May 11-Apr 3 +2 days week 49-52 Fr[1,-1],Th[2]; 11:15-16:30, Dec,Mar-Mar SH,PH +1 day 09:30-01:59 off
+  #|2024-02-29 12:00: open until 2024-02-29 16:30, closed until 2024-03-01 11:15, open until 2024-03-01 16:30
+  #|2024-12-31 23:30: closed until 2025-01-01 11:15, open until 2025-01-01 16:30, closed until 2025-01-02 11:15
+  #|2027-02-11 16:00: open until 2027-02-11 16:30, closed until 2027-02-12 11:15, open until 2027-02-12 16:30
+  #|2027-04-20 17:15: closed until 2027-04-21 11:15, open until 2027-04-21 16:30, closed until 2027-04-22 11:15
+  #|2026-10-18 18:15: closed until 2026-10-19 11:15, open until 2026-10-19 16:30, closed until 2026-10-20 11:15
+  #|> Apr Sa,Sa-Tu,Mo; 2026 Jan 15-Mo-2026 Nov 23 -3 days 05:00-23:30 off "call us", Nov 3-Mo week 18 22:59-21:00,10:15-05:00,03:00-20:00; week 43 04:30-19:00,14:15-18:59,04:59-11:00 unknown
+  #|2024-02-29 12:00: closed until 2024-04-01 00:00, open until 2024-04-03 00:00, closed until 2024-04-06 00:00
+  #|2024-12-31 23:30: closed until 2025-04-01 00:00, open until 2025-04-02 00:00, closed until 2025-04-05 00:00
+  #|2027-02-11 16:00: closed until 2027-04-03 00:00, open until 2027-04-07 00:00, closed until 2027-04-10 00:00
+  #|2027-04-20 17:15: open until 2027-04-21 00:00, closed until 2027-04-24 00:00, open until 2027-04-28 00:00
+  #|2026-10-18 18:15: closed "call us" until 2026-10-18 23:30, closed until 2026-10-19 04:30, unknown until 2026-10-19 19:00
+  #|> (dawn-02:00)-15:15; week 37-47/3 04:30-21:59; Mo,Tu[2-4] -2 days 00:30-04:59; 24/7 off "call us"
+  #|2024-02-29 12:00: closed "call us" until 2028-04-08 12:00
+  #|2024-12-31 23:30: closed "call us" until 2029-02-08 23:30
+  #|2027-02-11 16:00: closed "call us" until 2031-03-22 16:00
+  #|2027-04-20 17:15: closed "call us" until 2031-05-29 17:15
+  #|2026-10-18 18:15: closed "call us" until 2030-11-26 18:15
+  #|> Fr-Tu,Fr,Mo 09:00-sunset; Jun 22 Sa-Sa,Mo 07:59-08:15,13:00-21:00
+  #|2024-02-29 12:00: closed until 2024-03-01 09:00, open until 2024-03-01 19:00, closed until 2024-03-02 09:00
+  #|2024-12-31 23:30: closed until 2025-01-03 09:00, open until 2025-01-03 19:00, closed until 2025-01-04 09:00
+  #|2027-02-11 16:00: closed until 2027-02-12 09:00, open until 2027-02-12 19:00, closed until 2027-02-13 09:00
+  #|2027-04-20 17:15: open until 2027-04-20 19:00, closed until 2027-04-23 09:00, open until 2027-04-23 19:00
+  #|2026-10-18 18:15: open until 2026-10-18 19:00, closed until 2026-10-19 09:00, open until 2026-10-19 19:00
+  #|> sunrise-13:00, 21:30-13:00, 05:00-20:59 "call us"; 2021+ Sep 19 +2 days-easter week 50 Fr-Th 12:30-13:00 "call us"; 05:15-05:30
+  #|2024-02-29 12:00: closed until 2024-03-01 05:15, open until 2024-03-01 05:30, closed until 2024-03-02 05:15
+  #|2024-12-31 23:30: closed until 2025-01-01 05:15, open until 2025-01-01 05:30, closed until 2025-01-02 05:15
+  #|2027-02-11 16:00: closed until 2027-02-12 05:15, open until 2027-02-12 05:30, closed until 2027-02-13 05:15
+  #|2027-04-20 17:15: closed until 2027-04-21 05:15, open until 2027-04-21 05:30, closed until 2027-04-22 05:15
+  #|2026-10-18 18:15: closed until 2026-10-19 05:15, open until 2026-10-19 05:30, closed until 2026-10-20 05:15
+  #|> (sunset-01:15)-02:15 "按预约"; 2020+
+  #|2024-02-29 12:00: open until 2028-04-08 12:00
+  #|2024-12-31 23:30: open until 2029-02-08 23:30
+  #|2027-02-11 16:00: open until 2031-03-22 16:00
+  #|2027-04-20 17:15: open until 2031-05-29 17:15
+  #|2026-10-18 18:15: open until 2030-11-26 18:15
+  #|> week 17-46/3 Mo off; week 25-26 09:15-15:30, 16:00-18:59, 22:30-23:00; Apr 6,Jul 19+ PH 03:15-21:00; Sa-Su,We[1,3],Sa[-1]
+  #|2024-02-29 12:00: closed until 2024-03-02 00:00, open until 2024-03-04 00:00, closed until 2024-03-06 00:00
+  #|2024-12-31 23:30: closed until 2025-01-01 00:00, open until 2025-01-02 00:00, closed until 2025-01-04 00:00
+  #|2027-02-11 16:00: closed until 2027-02-13 00:00, open until 2027-02-15 00:00, closed until 2027-02-17 00:00
+  #|2027-04-20 17:15: closed until 2027-04-21 00:00, open until 2027-04-22 00:00, closed until 2027-04-24 00:00
+  #|2026-10-18 18:15: open until 2026-10-19 00:00, closed until 2026-10-21 00:00, open until 2026-10-22 00:00
+  #|> 2027 Jan 15-2025 Sep 17 Su-Sa,Fr[-1],Su 23:15-16:00
+  #|2024-02-29 12:00: closed until 2028-04-08 12:00
+  #|2024-12-31 23:30: closed until 2029-02-08 23:30
   #|2027-02-11 16:00: closed until 2031-03-22 16:00
   #|2027-04-20 17:15: closed until 2031-05-29 17:15
-  #|2026-10-18 18:15: closed until 2026-10-19 03:15, open until 2026-10-19 12:00, closed until 2026-10-20 03:15
-  #|> 14:59-dusk
-  #|2024-02-29 12:00: closed until 2024-02-29 14:59, open until 2024-02-29 20:00, closed until 2024-03-01 14:59
-  #|2024-12-31 23:30: closed until 2025-01-01 14:59, open until 2025-01-01 20:00, closed until 2025-01-02 14:59
-  #|2027-02-11 16:00: open until 2027-02-11 20:00, closed until 2027-02-12 14:59, open until 2027-02-12 20:00
-  #|2027-04-20 17:15: open until 2027-04-20 20:00, closed until 2027-04-21 14:59, open until 2027-04-21 20:00
-  #|2026-10-18 18:15: open until 2026-10-18 20:00, closed until 2026-10-19 14:59, open until 2026-10-19 20:00
-  #|> 2025 Nov 13-2026 Jul 21 11:00-04:00; Feb 19:00-20:00, 10:00+, easter+ week 14-27/4 We[2-4] 01:00-04:15; 2022 Fr[-2] +5 days 08:00-00:59, 15:15-00:00 open
-  #|2024-02-29 12:00: open until 2024-03-01 00:00, closed until 2024-06-26 01:00, open until 2024-06-26 04:15
-  #|2024-12-31 23:30: closed until 2025-02-01 10:00, open until 2025-02-02 00:00, closed until 2025-02-02 10:00
-  #|2027-02-11 16:00: open until 2027-02-12 00:00, closed until 2027-02-12 10:00, open until 2027-02-13 00:00
-  #|2027-04-20 17:15: closed until 2028-02-01 10:00, open until 2028-02-02 00:00, closed until 2028-02-02 10:00
-  #|2026-10-18 18:15: closed until 2027-02-01 10:00, open until 2027-02-02 00:00, closed until 2027-02-02 10:00
-  #|> 2023+ Mar,Mar-Nov 09:15-04:00,00:30+
-  #|2024-02-29 12:00: closed until 2024-03-01 00:30, open until 2024-12-01 04:00, closed until 2025-03-01 00:30
-  #|2024-12-31 23:30: closed until 2025-03-01 00:30, open until 2025-12-01 04:00, closed until 2026-03-01 00:30
-  #|2027-02-11 16:00: closed until 2027-03-01 00:30, open until 2027-12-01 04:00, closed until 2028-03-01 00:30
-  #|2027-04-20 17:15: open until 2027-12-01 04:00, closed until 2028-03-01 00:30, open until 2028-12-01 04:00
-  #|2026-10-18 18:15: open until 2026-12-01 04:00, closed until 2027-03-01 00:30, open until 2027-12-01 04:00
-  #|> 14:59-03:00; Mo-Tu,Su,PH 14:00-17:30, Jul 14-Mo-Jan 1,2026 May-Aug Mo,Tu,PH 12:59-(sunset+02:30) off; 2025 Dec-Dec,Feb We,Fr-Th,We 23:59-17:59,04:00+,09:30-13:15
-  #|error
-  #|> 2023 May 23-2023 Jun 9-Mo,Nov-Dec 19:59-sunrise, 20:15-02:00 unknown, week 32-42 Su[1,-1] -2 days "按预约"
-  #|2024-02-29 12:00: closed until 2024-08-23 00:00, open "按预约" until 2024-08-24 00:00, closed until 2024-08-30 00:00
-  #|2024-12-31 23:30: unknown until 2025-01-01 07:00, closed until 2025-08-29 00:00, open "按预约" until 2025-08-30 00:00
-  #|2027-02-11 16:00: closed until 2027-08-27 00:00, open "按预约" until 2027-08-28 00:00, closed until 2027-09-03 00:00
-  #|2027-04-20 17:15: closed until 2027-08-27 00:00, open "按预约" until 2027-08-28 00:00, closed until 2027-09-03 00:00
-  #|2026-10-18 18:15: closed until 2026-11-01 19:59, unknown until 2026-11-02 07:00, closed until 2026-11-02 19:59
+  #|2026-10-18 18:15: closed until 2030-11-26 18:15
+  #|> 2027 Jul 1+Su-2024 Jun Su[2] Su-Sa,Mo[2] 19:59-18:00,03:00-22:59
+  #|2024-02-29 12:00: closed until 2028-04-08 12:00
+  #|2024-12-31 23:30: closed until 2029-02-08 23:30
+  #|2027-02-11 16:00: closed until 2031-03-22 16:00
+  #|2027-04-20 17:15: closed until 2031-05-29 17:15
+  #|2026-10-18 18:15: closed until 2030-11-26 18:15
+  #|> 2027 (sunset+00:30)-06:15; We[5],We-Fr 18:00-21:30; Aug-Apr week 01-19 01:59-08:15
+  #|2024-02-29 12:00: closed until 2024-03-01 01:59, open until 2024-03-01 08:15, closed until 2024-03-02 01:59
+  #|2024-12-31 23:30: closed until 2025-01-01 01:59, open until 2025-01-01 08:15, closed until 2025-01-02 01:59
+  #|2027-02-11 16:00: closed until 2027-02-12 01:59, open until 2027-02-12 08:15, closed until 2027-02-13 01:59
+  #|2027-04-20 17:15: closed until 2027-04-21 01:59, open until 2027-04-21 08:15, closed until 2027-04-22 01:59
+  #|2026-10-18 18:15: closed until 2026-10-21 18:00, open until 2026-10-21 21:30, closed until 2026-10-22 18:00
+  #|> Mo-Su 08:15-10:30, 18:00-00:59, Su-Mo 21:15-14:15
+  #|2024-02-29 12:00: closed until 2024-02-29 18:00, open until 2024-03-01 00:59, closed until 2024-03-01 08:15
+  #|2024-12-31 23:30: open until 2025-01-01 00:59, closed until 2025-01-01 08:15, open until 2025-01-01 10:30
+  #|2027-02-11 16:00: closed until 2027-02-11 18:00, open until 2027-02-12 00:59, closed until 2027-02-12 08:15
+  #|2027-04-20 17:15: closed until 2027-04-20 18:00, open until 2027-04-21 00:59, closed until 2027-04-21 08:15
+  #|2026-10-18 18:15: open until 2026-10-19 14:15, closed until 2026-10-19 18:00, open until 2026-10-20 14:15
+  #|> PH +1 day 08:00-24:00, Feb; 03:00-13:00,06:59-16:30 closed
+  #|2024-02-29 12:00: closed until 2024-02-29 16:30, open until 2024-03-01 00:00, closed until 2024-03-30 16:30
+  #|2024-12-31 23:30: closed until 2025-01-02 16:30, open until 2025-01-03 00:00, closed until 2025-02-01 00:00
+  #|2027-02-11 16:00: closed until 2027-02-11 16:30, open until 2027-02-12 03:00, closed until 2027-02-12 16:30
+  #|2027-04-20 17:15: closed until 2028-02-01 00:00, open until 2028-02-01 03:00, closed until 2028-02-01 16:30
+  #|2026-10-18 18:15: closed until 2027-02-01 00:00, open until 2027-02-01 03:00, closed until 2027-02-01 16:30
+  #|> 2024 Jul-May; 2022 Fr[-2] +5 days 08:00-22:00,00:59-12:30 open, 2026 Oct Su-Fr 20:00-dusk,04:00-01:00+,03:59-dawn
+  #|2024-02-29 12:00: open until 2024-06-01 00:00, closed until 2024-07-01 00:00, open until 2025-01-01 00:00
+  #|2024-12-31 23:30: open until 2025-01-01 00:00, closed until 2026-10-01 03:59, open until 2026-10-03 20:00
+  #|2027-02-11 16:00: closed until 2031-03-22 16:00
+  #|2027-04-20 17:15: closed until 2031-05-29 17:15
+  #|2026-10-18 18:15: open until 2026-10-24 20:00, closed until 2026-10-25 03:59, open until 2026-10-31 20:00
+  #|> 21:00-10:00 unknown; 02:30-07:00; PH 04:59-10:00 closed
+  #|2024-02-29 12:00: closed until 2024-03-01 02:30, open until 2024-03-01 07:00, closed until 2024-03-02 02:30
+  #|2024-12-31 23:30: closed until 2025-01-01 02:30, open until 2025-01-01 04:59, closed until 2025-01-02 02:30
+  #|2027-02-11 16:00: closed until 2027-02-12 02:30, open until 2027-02-12 07:00, closed until 2027-02-13 02:30
+  #|2027-04-20 17:15: closed until 2027-04-21 02:30, open until 2027-04-21 07:00, closed until 2027-04-22 02:30
+  #|2026-10-18 18:15: closed until 2026-10-19 02:30, open until 2026-10-19 07:00, closed until 2026-10-20 02:30
+  #|> SH 14:30-14:00+,23:00+; 02:59-22:00; 2025 Dec-Dec,Feb We,Fr-Th,We 12:59-15:30,05:00-17:59,02:15-12:00, Th[1,3],Tu[2-4] 05:00+,22:15-01:59,20:00-03:00
+  #|2024-02-29 12:00: open until 2024-02-29 22:00, closed until 2024-03-01 02:59, open until 2024-03-01 22:00
+  #|2024-12-31 23:30: closed until 2025-01-01 02:59, open until 2025-01-01 22:00, closed until 2025-01-02 02:59
+  #|2027-02-11 16:00: open until 2027-02-11 22:00, closed until 2027-02-12 02:59, open until 2027-02-12 22:00
+  #|2027-04-20 17:15: open until 2027-04-21 22:00, closed until 2027-04-22 02:59, open until 2027-04-22 22:00
+  #|2026-10-18 18:15: open until 2026-10-18 22:00, closed until 2026-10-19 02:59, open until 2026-10-19 22:00
+  #|> 14:15-02:00 unknown, week 32-42 Su[1,-1] -2 days "按预约"
+  #|2024-02-29 12:00: closed until 2024-02-29 14:15, unknown until 2024-03-01 02:00, closed until 2024-03-01 14:15
+  #|2024-12-31 23:30: unknown until 2025-01-01 02:00, closed until 2025-01-01 14:15, unknown until 2025-01-02 02:00
+  #|2027-02-11 16:00: unknown until 2027-02-12 02:00, closed until 2027-02-12 14:15, unknown until 2027-02-13 02:00
+  #|2027-04-20 17:15: unknown until 2027-04-21 02:00, closed until 2027-04-21 14:15, unknown until 2027-04-22 02:00
+  #|2026-10-18 18:15: unknown until 2026-10-19 02:00, closed until 2026-10-19 14:15, unknown until 2026-10-20 02:00
   #|> Jul 26 +2 days-Feb 28 Su[1,3],Sa-Th,PH 23:15-dusk
   #|2024-02-29 12:00: open until 2024-02-29 20:00, closed until 2024-07-28 23:15, open until 2024-07-29 20:00
   #|2024-12-31 23:30: open until 2025-01-01 20:00, closed until 2025-01-01 23:15, open until 2025-01-02 20:00
   #|2027-02-11 16:00: open until 2027-02-11 20:00, closed until 2027-02-11 23:15, open until 2027-02-12 20:00
   #|2027-04-20 17:15: closed until 2027-07-28 23:15, open until 2027-07-29 20:00, closed until 2027-07-29 23:15
   #|2026-10-18 18:15: open until 2026-10-18 20:00, closed until 2026-10-18 23:15, open until 2026-10-19 20:00
-  #|> Sa[1] +5 days,Tu,Tu[-1] dawn-12:00,dawn-(sunrise-03:59),12:15-12:00; Nov 6-May 1 We,We[-1],Tu-Th 15:59-01:00
-  #|2024-02-29 12:00: closed until 2024-02-29 15:59, open until 2024-03-01 01:00, closed until 2024-03-05 15:59
-  #|2024-12-31 23:30: open until 2025-01-01 01:00, closed until 2025-01-01 15:59, open until 2025-01-02 01:00
-  #|2027-02-11 16:00: open until 2027-02-12 12:00, closed until 2027-02-16 15:59, open until 2027-02-17 01:00
-  #|2027-04-20 17:15: open until 2027-04-21 01:00, closed until 2027-04-21 15:59, open until 2027-04-22 01:00
+  #|> Sa[1] +5 days,Tu,Tu[-1] dawn-12:00,dawn-(sunrise-03:59),12:15-12:00; Nov 6-May 1 We,We[-1],Tu-Th 15:59-16:00
+  #|2024-02-29 12:00: closed until 2024-02-29 15:59, open until 2024-02-29 16:00, closed until 2024-03-05 15:59
+  #|2024-12-31 23:30: closed until 2025-01-01 15:59, open until 2025-01-01 16:00, closed until 2025-01-02 15:59
+  #|2027-02-11 16:00: closed until 2027-02-12 00:00, open until 2027-02-12 12:00, closed until 2027-02-16 15:59
+  #|2027-04-20 17:15: closed until 2027-04-21 15:59, open until 2027-04-21 16:00, closed until 2027-04-22 15:59
   #|2026-10-18 18:15: closed until 2026-10-20 06:00, open until 2026-10-21 12:00, closed until 2026-10-27 06:00
-  #|> 23:00-05:59,dusk-13:30
-  #|2024-02-29 12:00: open until 2024-02-29 13:30, closed until 2024-02-29 20:00, open until 2024-03-01 13:30
-  #|2024-12-31 23:30: open until 2025-01-01 13:30, closed until 2025-01-01 20:00, open until 2025-01-02 13:30
-  #|2027-02-11 16:00: closed until 2027-02-11 20:00, open until 2027-02-12 13:30, closed until 2027-02-12 20:00
-  #|2027-04-20 17:15: closed until 2027-04-20 20:00, open until 2027-04-21 13:30, closed until 2027-04-21 20:00
-  #|2026-10-18 18:15: closed until 2026-10-18 20:00, open until 2026-10-19 13:30, closed until 2026-10-19 20:00
-  #|> We-Tu,SH 19:00-22:00, 13:00-13:59 unknown; 2026 Sep Mo[2]-Mar 8+Su Sa[2-4] +5 days 11:00-10:00,09:30-05:15,21:15-19:00
-  #|2024-02-29 12:00: closed until 2024-02-29 13:00, unknown until 2024-02-29 13:59, closed until 2024-02-29 19:00
-  #|2024-12-31 23:30: closed until 2025-01-01 13:00, unknown until 2025-01-01 13:59, closed until 2025-01-01 19:00
-  #|2027-02-11 16:00: closed until 2027-02-11 19:00, unknown until 2027-02-11 22:00, closed until 2027-02-12 13:00
-  #|2027-04-20 17:15: closed until 2027-04-20 19:00, unknown until 2027-04-20 22:00, closed until 2027-04-21 13:00
-  #|2026-10-18 18:15: closed until 2026-10-18 19:00, unknown until 2026-10-18 22:00, closed until 2026-10-19 13:00
-  #|> PH 04:15-24:30 off
-  #|2024-02-29 12:00: closed until 2028-04-08 12:00
-  #|2024-12-31 23:30: closed until 2029-02-08 23:30
-  #|2027-02-11 16:00: closed until 2031-03-22 16:00
-  #|2027-04-20 17:15: closed until 2031-05-29 17:15
-  #|2026-10-18 18:15: closed until 2030-11-26 18:15
-  #|> 2023+
+  #|> 08:00-23:00; 2025 Jan 13 +2 days-2024 Apr 28 Mo[1,-1] +1 day,Mo-Sa 05:30-22:00,01:00-21:15 off; 2023 Feb 16-Mo-2024 Feb 4 -3 days Su[2],PH
+  #|2024-02-29 12:00: open until 2024-02-29 23:00, closed until 2024-03-01 08:00, open until 2024-03-01 23:00
+  #|2024-12-31 23:30: closed until 2025-01-01 08:00, open until 2025-01-01 23:00, closed until 2025-01-02 08:00
+  #|2027-02-11 16:00: open until 2027-02-11 23:00, closed until 2027-02-12 08:00, open until 2027-02-12 23:00
+  #|2027-04-20 17:15: open until 2027-04-20 23:00, closed until 2027-04-21 08:00, open until 2027-04-21 23:00
+  #|2026-10-18 18:15: open until 2026-10-18 23:00, closed until 2026-10-19 08:00, open until 2026-10-19 23:00
+  #|> 2025-2029/2 01:00-09:30; 02:00-24:00,02:00-09:00,07:30-14:00
+  #|2024-02-29 12:00: open until 2024-03-01 00:00, closed until 2024-03-01 02:00, open until 2024-03-02 00:00
+  #|2024-12-31 23:30: open until 2025-01-01 00:00, closed until 2025-01-01 02:00, open until 2025-01-02 00:00
+  #|2027-02-11 16:00: open until 2027-02-12 00:00, closed until 2027-02-12 02:00, open until 2027-02-13 00:00
+  #|2027-04-20 17:15: open until 2027-04-21 00:00, closed until 2027-04-21 02:00, open until 2027-04-22 00:00
+  #|2026-10-18 18:15: open until 2026-10-19 00:00, closed until 2026-10-19 02:00, open until 2026-10-20 00:00
+  #|> 15:59-22:00, 03:30-22:30, dusk-13:00
   #|2024-02-29 12:00: open until 2028-04-08 12:00
   #|2024-12-31 23:30: open until 2029-02-08 23:30
   #|2027-02-11 16:00: open until 2031-03-22 16:00
   #|2027-04-20 17:15: open until 2031-05-29 17:15
   #|2026-10-18 18:15: open until 2030-11-26 18:15
-  #|> 2026 Jun 12-Jan 9-Mo,Nov 13-easter sunrise-10:30,07:00-15:00,10:30-18:00
-  #|2024-02-29 12:00: open until 2024-02-29 18:00, closed until 2024-03-01 07:00, open until 2024-03-01 18:00
-  #|2024-12-31 23:30: closed until 2025-01-01 07:00, open until 2025-01-01 18:00, closed until 2025-01-02 07:00
-  #|2027-02-11 16:00: open until 2027-02-11 18:00, closed until 2027-02-12 07:00, open until 2027-02-12 18:00
-  #|2027-04-20 17:15: closed until 2027-11-13 07:00, open until 2027-11-13 18:00, closed until 2027-11-14 07:00
-  #|2026-10-18 18:15: closed until 2026-10-19 07:00, open until 2026-10-19 18:00, closed until 2026-10-20 07:00
-  #|> 2020+ 04:00-04:00,01:59-20:00 open; Tu,Th[1] -2 days,Fr 02:00-03:00
-  #|2024-02-29 12:00: open until 2024-03-01 00:00, closed until 2024-03-01 02:00, open until 2024-03-01 03:00
-  #|2024-12-31 23:30: closed until 2025-01-01 00:00, open until 2025-01-03 00:00, closed until 2025-01-03 02:00
-  #|2027-02-11 16:00: open until 2027-02-12 00:00, closed until 2027-02-12 02:00, open until 2027-02-12 03:00
-  #|2027-04-20 17:15: closed until 2027-04-21 00:00, open until 2027-04-23 00:00, closed until 2027-04-23 02:00
-  #|2026-10-18 18:15: open until 2026-10-20 00:00, closed until 2026-10-20 02:00, open until 2026-10-20 03:00
-  #|> 2024-2027/2 Jan 26-Mo-Jun 5,Aug 8 -3 days-Jun 15 Th-Sa 00:30-11:15 closed "按预约"; 2025 May,Dec 5-May 28-Mo PH 02:59-23:30; Oct Su[4],May 18:00-23:00,13:59-03:00 "call us"
-  #|2024-02-29 12:00: closed until 2024-03-01 00:30, closed "按预约" until 2024-03-01 11:15, closed until 2024-03-02 00:30
-  #|2024-12-31 23:30: closed until 2025-01-01 02:59, open until 2025-01-01 23:30, closed until 2025-04-18 02:59
-  #|2027-02-11 16:00: closed until 2027-05-01 13:59, open "call us" until 2027-05-02 03:00, closed until 2027-05-02 13:59
-  #|2027-04-20 17:15: closed until 2027-05-01 13:59, open "call us" until 2027-05-02 03:00, closed until 2027-05-02 13:59
-  #|2026-10-18 18:15: closed until 2026-10-22 00:30, closed "按预约" until 2026-10-22 11:15, closed until 2026-10-23 00:30
+  #|> 17:59-09:30
+  #|2024-02-29 12:00: closed until 2024-02-29 17:59, open until 2024-03-01 09:30, closed until 2024-03-01 17:59
+  #|2024-12-31 23:30: open until 2025-01-01 09:30, closed until 2025-01-01 17:59, open until 2025-01-02 09:30
+  #|2027-02-11 16:00: closed until 2027-02-11 17:59, open until 2027-02-12 09:30, closed until 2027-02-12 17:59
+  #|2027-04-20 17:15: closed until 2027-04-20 17:59, open until 2027-04-21 09:30, closed until 2027-04-21 17:59
+  #|2026-10-18 18:15: open until 2026-10-19 09:30, closed until 2026-10-19 17:59, open until 2026-10-20 09:30
+  #|> 24/7, week 10 00:00+ unknown, Fr[1] 01:59-20:00,sunset-25:00; 05:59-10:00
+  #|2024-02-29 12:00: closed until 2024-03-01 05:59, open until 2024-03-01 10:00, closed until 2024-03-02 05:59
+  #|2024-12-31 23:30: closed until 2025-01-01 05:59, open until 2025-01-01 10:00, closed until 2025-01-02 05:59
+  #|2027-02-11 16:00: closed until 2027-02-12 05:59, open until 2027-02-12 10:00, closed until 2027-02-13 05:59
+  #|2027-04-20 17:15: closed until 2027-04-21 05:59, open until 2027-04-21 10:00, closed until 2027-04-22 05:59
+  #|2026-10-18 18:15: closed until 2026-10-19 05:59, open until 2026-10-19 10:00, closed until 2026-10-20 05:59
+  #|> Mo,PH 21:15-26:00,15:00-14:00,01:59-dusk; Mo-Tu,Mo 06:30-17:00; 11:00-12:00,00:30-10:30,03:30-19:59 off, Oct-Mar (dusk+03:15)-13:15,01:59-13:00,13:59-03:00 "call us"
+  #|2024-02-29 12:00: open "call us" until 2024-02-29 13:15, closed until 2024-02-29 13:59, open "call us" until 2024-03-01 13:15
+  #|2024-12-31 23:30: open "call us" until 2025-01-01 13:15, closed until 2025-01-01 13:59, open "call us" until 2025-01-02 13:15
+  #|2027-02-11 16:00: open "call us" until 2027-02-12 13:15, closed until 2027-02-12 13:59, open "call us" until 2027-02-13 13:15
+  #|2027-04-20 17:15: closed until 2027-10-01 01:59, open "call us" until 2027-10-01 13:00, closed until 2027-10-01 13:59
+  #|2026-10-18 18:15: open "call us" until 2026-10-19 13:15, closed until 2026-10-19 13:59, open "call us" until 2026-10-20 13:15
   #|> 18:30-11:00,19:15-02:15 off; Mo-Mo,Sa-We,Th; We; Mo[2] open
   #|2024-02-29 12:00: open until 2024-03-01 00:00, closed until 2024-03-02 00:00, open until 2024-03-08 00:00
   #|2024-12-31 23:30: open until 2025-01-03 00:00, closed until 2025-01-04 00:00, open until 2025-01-10 00:00
@@ -1532,229 +1564,203 @@ let golden_data : String =
   #|2027-02-11 16:00: closed until 2027-05-10 00:00, unknown until 2027-05-11 00:00, closed until 2027-05-14 00:00
   #|2027-04-20 17:15: closed until 2027-05-10 00:00, unknown until 2027-05-11 00:00, closed until 2027-05-14 00:00
   #|2026-10-18 18:15: closed until 2027-05-10 00:00, unknown until 2027-05-11 00:00, closed until 2027-05-14 00:00
-  #|> We-Tu 13:30-22:00; 14:30-06:00, (dusk+01:00)-12:00 off
-  #|2024-02-29 12:00: closed until 2024-02-29 13:30, open until 2024-02-29 14:30, closed until 2024-03-01 13:30
-  #|2024-12-31 23:30: closed until 2025-01-01 13:30, open until 2025-01-01 14:30, closed until 2025-01-02 13:30
-  #|2027-02-11 16:00: closed until 2027-02-12 13:30, open until 2027-02-12 14:30, closed until 2027-02-13 13:30
-  #|2027-04-20 17:15: closed until 2027-04-21 13:30, open until 2027-04-21 14:30, closed until 2027-04-22 13:30
-  #|2026-10-18 18:15: closed until 2026-10-19 13:30, open until 2026-10-19 14:30, closed until 2026-10-20 13:30
-  #|> Sa[5],We 02:15-16:30 unknown; Jun 21-11 10:59-10:00,sunrise-19:00,17:59-13:59; 2022 20:00-05:30; 23:00+
-  #|2024-02-29 12:00: closed until 2024-02-29 23:00, open until 2024-03-01 00:00, closed until 2024-03-01 23:00
-  #|2024-12-31 23:30: open until 2025-01-01 00:00, closed until 2025-01-01 23:00, open until 2025-01-02 00:00
-  #|2027-02-11 16:00: closed until 2027-02-11 23:00, open until 2027-02-12 00:00, closed until 2027-02-12 23:00
-  #|2027-04-20 17:15: closed until 2027-04-20 23:00, open until 2027-04-21 00:00, closed until 2027-04-21 23:00
-  #|2026-10-18 18:15: closed until 2026-10-18 23:00, open until 2026-10-19 00:00, closed until 2026-10-19 23:00
-  #|> 24/7 open; 06:59-16:15,04:00-20:00,12:00-08:00
-  #|2024-02-29 12:00: open until 2028-04-08 12:00
-  #|2024-12-31 23:30: open until 2029-02-08 23:30
-  #|2027-02-11 16:00: open until 2031-03-22 16:00
-  #|2027-04-20 17:15: open until 2031-05-29 17:15
-  #|2026-10-18 18:15: open until 2030-11-26 18:15
-  #|> week 08 06:30-dusk,22:30-00:15,01:00-03:00 open; 24/7
-  #|2024-02-29 12:00: open until 2028-04-08 12:00
-  #|2024-12-31 23:30: open until 2029-02-08 23:30
-  #|2027-02-11 16:00: open until 2031-03-22 16:00
-  #|2027-04-20 17:15: open until 2031-05-29 17:15
-  #|2026-10-18 18:15: open until 2030-11-26 18:15
-  #|> Apr-Sep,2025 Oct-May; We-Mo,Sa[2],PH 23:00-00:30; 06:00-07:00, sunset-15:30 unknown, 2025 Feb 4-2027 Apr We[2],2027 easter -3 days-Mar 2 PH 15:00+
-  #|error
-  #|> 11:00-22:00
-  #|2024-02-29 12:00: open until 2024-02-29 22:00, closed until 2024-03-01 11:00, open until 2024-03-01 22:00
-  #|2024-12-31 23:30: closed until 2025-01-01 11:00, open until 2025-01-01 22:00, closed until 2025-01-02 11:00
-  #|2027-02-11 16:00: open until 2027-02-11 22:00, closed until 2027-02-12 11:00, open until 2027-02-12 22:00
-  #|2027-04-20 17:15: open until 2027-04-20 22:00, closed until 2027-04-21 11:00, open until 2027-04-21 22:00
-  #|2026-10-18 18:15: open until 2026-10-18 22:00, closed until 2026-10-19 11:00, open until 2026-10-19 22:00
-  #|> 24/7; Jun 22-Oct 17 +2 days,Jul 15-22 Fr,Tu[-1],Fr 17:30-19:15, SH
-  #|2024-02-29 12:00: open until 2024-06-25 00:00, closed until 2024-06-25 17:30, open until 2024-06-25 19:15
-  #|2024-12-31 23:30: open until 2025-06-24 00:00, closed until 2025-06-24 17:30, open until 2025-06-24 19:15
-  #|2027-02-11 16:00: open until 2027-06-25 00:00, closed until 2027-06-25 17:30, open until 2027-06-25 19:15
-  #|2027-04-20 17:15: open until 2027-06-25 00:00, closed until 2027-06-25 17:30, open until 2027-06-25 19:15
-  #|2026-10-18 18:15: open until 2027-06-25 00:00, closed until 2027-06-25 17:30, open until 2027-06-25 19:15
-  #|> Sep 17-Mar 9,May 18-18 We[-2],Sa-Fr,PH +1 day open; 2025 Dec 2-easter Th,Tu 04:59-13:00; Su 11:15-19:00 off; Sa[2-4] +5 days sunset-07:30+
-  #|2024-02-29 12:00: closed until 2024-02-29 19:00, open until 2024-03-03 11:15, closed until 2024-03-03 19:00
-  #|2024-12-31 23:30: open until 2025-01-02 00:00, closed until 2025-01-02 19:00, open until 2025-01-05 11:15
-  #|2027-02-11 16:00: open until 2027-02-14 11:15, closed until 2027-02-14 19:00, open until 2027-02-18 00:00
-  #|2027-04-20 17:15: closed until 2027-04-22 19:00, open until 2027-04-23 07:30, closed until 2027-04-29 19:00
-  #|2026-10-18 18:15: closed until 2026-10-18 19:00, open until 2026-10-22 00:00, closed until 2026-10-22 19:00
-  #|> 24/7; 04:00-dusk+; 08:00-(dawn+03:30), 20:30-18:00
-  #|2024-02-29 12:00: open until 2024-02-29 18:00, closed until 2024-02-29 20:30, open until 2024-03-01 18:00
-  #|2024-12-31 23:30: open until 2025-01-01 18:00, closed until 2025-01-01 20:30, open until 2025-01-02 18:00
-  #|2027-02-11 16:00: open until 2027-02-11 18:00, closed until 2027-02-11 20:30, open until 2027-02-12 18:00
-  #|2027-04-20 17:15: open until 2027-04-20 18:00, closed until 2027-04-20 20:30, open until 2027-04-21 18:00
-  #|2026-10-18 18:15: closed until 2026-10-18 20:30, open until 2026-10-19 18:00, closed until 2026-10-19 20:30
-  #|> PH 08:30-13:30, 05:00-02:30 "call us"
-  #|2024-02-29 12:00: closed until 2024-03-29 05:00, open "call us" until 2024-03-30 02:30, closed until 2024-05-01 05:00
-  #|2024-12-31 23:30: closed until 2025-01-01 05:00, open "call us" until 2025-01-02 02:30, closed until 2025-04-18 05:00
+  #|> We-Tu 13:30-22:00; 01:15-22:30, 02:30-14:00
+  #|2024-02-29 12:00: open until 2024-02-29 22:30, closed until 2024-03-01 01:15, open until 2024-03-01 22:30
+  #|2024-12-31 23:30: closed until 2025-01-01 01:15, open until 2025-01-01 22:30, closed until 2025-01-02 01:15
+  #|2027-02-11 16:00: open until 2027-02-11 22:30, closed until 2027-02-12 01:15, open until 2027-02-12 22:30
+  #|2027-04-20 17:15: open until 2027-04-20 22:30, closed until 2027-04-21 01:15, open until 2027-04-21 22:30
+  #|2026-10-18 18:15: open until 2026-10-18 22:30, closed until 2026-10-19 01:15, open until 2026-10-19 22:30
+  #|> Jun-Feb,Sep 1 -3 days-Apr 18+Su 10:00-01:30, Su-Mo 12:59-04:59+ off; 01:00-05:00,06:00-19:00,10:59-17:59, 08:00-21:59
+  #|2024-02-29 12:00: open until 2024-02-29 21:59, closed until 2024-03-01 01:00, open until 2024-03-01 05:00
+  #|2024-12-31 23:30: closed until 2025-01-01 01:00, open until 2025-01-01 05:00, closed until 2025-01-01 06:00
+  #|2027-02-11 16:00: open until 2027-02-11 21:59, closed until 2027-02-12 01:00, open until 2027-02-12 05:00
+  #|2027-04-20 17:15: open until 2027-04-20 21:59, closed until 2027-04-21 01:00, open until 2027-04-21 05:00
+  #|2026-10-18 18:15: open until 2026-10-18 21:59, closed until 2026-10-19 01:00, open until 2026-10-19 05:00
+  #|> 2025 Feb Sa[2] -3 days-2024 Apr 25 17:59-15:30 open; 08:00-17:59,16:15-21:00,02:00-07:00 "call us"
+  #|2024-02-29 12:00: open "call us" until 2024-02-29 21:00, closed until 2024-03-01 02:00, open "call us" until 2024-03-01 07:00
+  #|2024-12-31 23:30: closed until 2025-01-01 02:00, open "call us" until 2025-01-01 07:00, closed until 2025-01-01 08:00
+  #|2027-02-11 16:00: open "call us" until 2027-02-11 21:00, closed until 2027-02-12 02:00, open "call us" until 2027-02-12 07:00
+  #|2027-04-20 17:15: open "call us" until 2027-04-20 21:00, closed until 2027-04-21 02:00, open "call us" until 2027-04-21 07:00
+  #|2026-10-18 18:15: open "call us" until 2026-10-18 21:00, closed until 2026-10-19 02:00, open "call us" until 2026-10-19 07:00
+  #|> 03:00-07:00 unknown; Jan-Mar week 45 Su 14:30-23:00; 2023 Jan 14-Mo-Oct We[2] +2 days week 23 open
+  #|2024-02-29 12:00: closed until 2024-03-01 03:00, unknown until 2024-03-01 07:00, closed until 2024-03-02 03:00
+  #|2024-12-31 23:30: closed until 2025-01-01 03:00, unknown until 2025-01-01 07:00, closed until 2025-01-02 03:00
+  #|2027-02-11 16:00: closed until 2027-02-12 03:00, unknown until 2027-02-12 07:00, closed until 2027-02-13 03:00
+  #|2027-04-20 17:15: closed until 2027-04-21 03:00, unknown until 2027-04-21 07:00, closed until 2027-04-22 03:00
+  #|2026-10-18 18:15: closed until 2026-10-19 03:00, unknown until 2026-10-19 07:00, closed until 2026-10-20 03:00
+  #|> 2021-2022 week 18-30 21:00-22:00; Mar Sa[-1]-Jun 11-Mo Tu,Tu[1],PH 05:00-15:30,17:00-22:00,14:15-15:15 "call us", SH; 24/7 off "按预约"
+  #|2024-02-29 12:00: closed "按预约" until 2028-04-08 12:00
+  #|2024-12-31 23:30: closed "按预约" until 2029-02-08 23:30
+  #|2027-02-11 16:00: closed "按预约" until 2031-03-22 16:00
+  #|2027-04-20 17:15: closed "按预约" until 2031-05-29 17:15
+  #|2026-10-18 18:15: closed "按预约" until 2030-11-26 18:15
+  #|> Sa-Th open
+  #|2024-02-29 12:00: open until 2024-03-01 00:00, closed until 2024-03-02 00:00, open until 2024-03-08 00:00
+  #|2024-12-31 23:30: open until 2025-01-03 00:00, closed until 2025-01-04 00:00, open until 2025-01-10 00:00
+  #|2027-02-11 16:00: open until 2027-02-12 00:00, closed until 2027-02-13 00:00, open until 2027-02-19 00:00
+  #|2027-04-20 17:15: open until 2027-04-23 00:00, closed until 2027-04-24 00:00, open until 2027-04-30 00:00
+  #|2026-10-18 18:15: open until 2026-10-23 00:00, closed until 2026-10-24 00:00, open until 2026-10-30 00:00
+  #|> 24/7; 2025 Apr 10-Dec 1,Feb week 04-19/2 08:30-16:59
+  #|2024-02-29 12:00: open until 2025-02-03 00:00, closed until 2025-02-03 08:30, open until 2025-02-03 16:59
+  #|2024-12-31 23:30: open until 2025-02-03 00:00, closed until 2025-02-03 08:30, open until 2025-02-03 16:59
+  #|2027-02-11 16:00: open until 2027-02-11 16:59, closed until 2027-02-12 08:30, open until 2027-02-12 16:59
+  #|2027-04-20 17:15: open until 2028-02-07 00:00, closed until 2028-02-07 08:30, open until 2028-02-07 16:59
+  #|2026-10-18 18:15: open until 2027-02-08 00:00, closed until 2027-02-08 08:30, open until 2027-02-08 16:59
+  #|> We-Mo,Fr,Su; Jun 14-18 Tu,Fr,Su 07:30-10:00 off; week 16 Tu[1,3] 06:30-17:59
+  #|2024-02-29 12:00: open until 2024-03-05 00:00, closed until 2024-03-06 00:00, open until 2024-03-12 00:00
+  #|2024-12-31 23:30: closed until 2025-01-01 00:00, open until 2025-01-07 00:00, closed until 2025-01-08 00:00
+  #|2027-02-11 16:00: open until 2027-02-16 00:00, closed until 2027-02-17 00:00, open until 2027-02-23 00:00
+  #|2027-04-20 17:15: open until 2027-04-20 17:59, closed until 2027-04-21 00:00, open until 2027-04-27 00:00
+  #|2026-10-18 18:15: open until 2026-10-20 00:00, closed until 2026-10-21 00:00, open until 2026-10-27 00:00
+  #|> easter+,Jul 28-Sep 22 PH 01:00-22:30,19:30-16:00,sunset-10:59
+  #|2024-02-29 12:00: closed until 2024-05-01 01:00, open until 2024-05-02 16:00, closed until 2024-12-25 01:00
+  #|2024-12-31 23:30: closed until 2026-05-01 01:00, open until 2026-05-02 16:00, closed until 2029-02-08 23:30
   #|2027-02-11 16:00: closed until 2031-03-22 16:00
   #|2027-04-20 17:15: closed until 2031-05-29 17:15
   #|2026-10-18 18:15: closed until 2030-11-26 18:15
-  #|> Dec-Mar Fr,SH (dawn-02:00)-00:59; 2027 2026 Feb-Feb,Apr Th[1,3] -2 days,We-Tu
-  #|error
-  #|> Sep 3-Mar Mo[-1]-Mo,May 14 Th-Fr 06:15-11:15,11:00-25:00; 2025 May Su,Fr[2-4],PH 21:59-06:30,15:59-00:59,04:15+
+  #|> 18:00-(dawn+00:59); 2026+ 05:00-12:30 "call us", Jan-Jun Fr 21:30-23:00
+  #|2024-02-29 12:00: closed until 2024-02-29 18:00, open until 2024-03-01 06:59, closed until 2024-03-01 18:00
+  #|2024-12-31 23:30: open until 2025-01-01 06:59, closed until 2025-01-01 18:00, open until 2025-01-02 06:59
+  #|2027-02-11 16:00: closed until 2027-02-12 05:00, open "call us" until 2027-02-12 12:30, closed until 2027-02-12 21:30
+  #|2027-04-20 17:15: closed until 2027-04-21 05:00, open "call us" until 2027-04-21 12:30, closed until 2027-04-22 05:00
+  #|2026-10-18 18:15: closed until 2026-10-19 05:00, open "call us" until 2026-10-19 12:30, closed until 2026-10-20 05:00
+  #|> PH closed
+  #|2024-02-29 12:00: closed until 2028-04-08 12:00
+  #|2024-12-31 23:30: closed until 2029-02-08 23:30
+  #|2027-02-11 16:00: closed until 2031-03-22 16:00
+  #|2027-04-20 17:15: closed until 2031-05-29 17:15
+  #|2026-10-18 18:15: closed until 2030-11-26 18:15
+  #|> 2024 easter-Sep We[4],Mar 4-Nov Su[-1] 04:59-02:15 "按预约", Mar 8-Feb Sa[-1]-Mo Mo,Sa[1,-1],Mo[-2] +5 days 01:59-(sunrise+02:00); Sep-Apr,Mar 5-Oct 16 Su-Su,Fr,Tu[1,3] 14:15-14:30
+  #|2024-02-29 12:00: closed until 2024-03-01 14:15, open until 2024-03-01 14:30, closed until 2024-03-03 14:15
+  #|2024-12-31 23:30: closed until 2025-01-03 14:15, open until 2025-01-03 14:30, closed until 2025-01-04 01:59
+  #|2027-02-11 16:00: closed until 2027-02-12 14:15, open until 2027-02-12 14:30, closed until 2027-02-14 14:15
+  #|2027-04-20 17:15: closed until 2027-04-21 00:00, open "按预约" until 2027-04-21 02:15, closed until 2027-04-21 04:59
+  #|2026-10-18 18:15: closed until 2026-10-19 00:00, open "按预约" until 2026-10-19 01:59, open until 2026-10-19 09:00
+  #|> Sep 3-Mar Mo[-1]-Mo,May 14 Th-Fr 06:15-11:15,11:00-25:00; 2025 May Su,Fr[2-4],PH 19:30-19:59,10:00-11:00,16:00-18:15 "按预约"
   #|2024-02-29 12:00: open until 2024-03-01 01:00, closed until 2024-03-01 06:15, open until 2024-03-02 01:00
   #|2024-12-31 23:30: closed until 2025-01-02 06:15, open until 2025-01-03 01:00, closed until 2025-01-03 06:15
   #|2027-02-11 16:00: open until 2027-02-12 01:00, closed until 2027-02-12 06:15, open until 2027-02-13 01:00
   #|2027-04-20 17:15: closed until 2027-05-14 06:15, open until 2027-05-15 01:00, closed until 2027-09-03 06:15
   #|2026-10-18 18:15: closed until 2026-10-22 06:15, open until 2026-10-23 01:00, closed until 2026-10-23 06:15
-  #|> We-Fr 10:00-10:59 closed
-  #|2024-02-29 12:00: closed until 2028-04-08 12:00
-  #|2024-12-31 23:30: closed until 2029-02-08 23:30
-  #|2027-02-11 16:00: closed until 2031-03-22 16:00
-  #|2027-04-20 17:15: closed until 2031-05-29 17:15
-  #|2026-10-18 18:15: closed until 2030-11-26 18:15
-  #|> Feb-Dec Th-Fr 11:15-07:15; 11:15-07:59; 05:00-06:30, 15:30-sunset, 17:15+; 11:00-12:30+
-  #|2024-02-29 12:00: open until 2024-02-29 12:30, closed until 2024-03-01 11:00, open until 2024-03-01 12:30
-  #|2024-12-31 23:30: closed until 2025-01-01 11:00, open until 2025-01-01 12:30, closed until 2025-01-02 11:00
-  #|2027-02-11 16:00: closed until 2027-02-12 11:00, open until 2027-02-12 12:30, closed until 2027-02-13 11:00
-  #|2027-04-20 17:15: closed until 2027-04-21 11:00, open until 2027-04-21 12:30, closed until 2027-04-22 11:00
-  #|2026-10-18 18:15: closed until 2026-10-19 11:00, open until 2026-10-19 12:30, closed until 2026-10-20 11:00
-  #|> Aug 15 -3 days-Dec 1 We,Fr-We,We[-1] +5 days 02:30-09:00,05:00-17:59 unknown
-  #|2024-02-29 12:00: closed until 2024-08-12 02:30, unknown until 2024-08-12 17:59, closed until 2024-08-13 02:30
-  #|2024-12-31 23:30: closed until 2025-08-12 02:30, unknown until 2025-08-12 17:59, closed until 2025-08-13 02:30
-  #|2027-02-11 16:00: closed until 2027-08-13 02:30, unknown until 2027-08-13 17:59, closed until 2027-08-14 02:30
-  #|2027-04-20 17:15: closed until 2027-08-13 02:30, unknown until 2027-08-13 17:59, closed until 2027-08-14 02:30
-  #|2026-10-18 18:15: closed until 2026-10-19 02:30, unknown until 2026-10-19 17:59, closed until 2026-10-20 02:30
-  #|> 2023 (sunrise-01:59)-03:00; week 34-47
-  #|2024-02-29 12:00: closed until 2024-08-19 00:00, open until 2024-11-25 00:00, closed until 2025-08-18 00:00
-  #|2024-12-31 23:30: closed until 2025-08-18 00:00, open until 2025-11-24 00:00, closed until 2026-08-17 00:00
-  #|2027-02-11 16:00: closed until 2027-08-23 00:00, open until 2027-11-29 00:00, closed until 2028-08-21 00:00
-  #|2027-04-20 17:15: closed until 2027-08-23 00:00, open until 2027-11-29 00:00, closed until 2028-08-21 00:00
-  #|2026-10-18 18:15: open until 2026-11-23 00:00, closed until 2027-08-23 00:00, open until 2027-11-29 00:00
-  #|> week 15-20/4; 00:59-15:30,02:15-12:15,(sunrise-02:00)-01:15, PH closed; week 44
-  #|2024-02-29 12:00: open until 2024-03-29 00:00, closed until 2024-03-30 00:00, open until 2024-05-01 00:00
-  #|2024-12-31 23:30: open until 2025-01-01 00:00, closed until 2025-01-02 00:00, open until 2025-04-18 00:00
-  #|2027-02-11 16:00: open until 2031-03-22 16:00
-  #|2027-04-20 17:15: open until 2031-05-29 17:15
-  #|2026-10-18 18:15: open until 2030-11-26 18:15
-  #|> Feb 17-19 19:59-26:00; Jan 1-23,Jan 22-Jan 18 11:59-19:15 unknown
-  #|2024-02-29 12:00: unknown until 2024-02-29 19:15, closed until 2024-03-01 11:59, unknown until 2024-03-01 19:15
-  #|2024-12-31 23:30: closed until 2025-01-01 11:59, unknown until 2025-01-01 19:15, closed until 2025-01-02 11:59
-  #|2027-02-11 16:00: unknown until 2027-02-11 19:15, closed until 2027-02-12 11:59, unknown until 2027-02-12 19:15
-  #|2027-04-20 17:15: unknown until 2027-04-20 19:15, closed until 2027-04-21 11:59, unknown until 2027-04-21 19:15
-  #|2026-10-18 18:15: unknown until 2026-10-18 19:15, closed until 2026-10-19 11:59, unknown until 2026-10-19 19:15
-  #|> Sa-Sa 11:00-01:15 closed; 21:00-25:59+; 24/7
+  #|> 20:59-09:30,01:30-17:30,21:00-04:15
+  #|2024-02-29 12:00: open until 2024-02-29 17:30, closed until 2024-02-29 20:59, open until 2024-03-01 17:30
+  #|2024-12-31 23:30: open until 2025-01-01 17:30, closed until 2025-01-01 20:59, open until 2025-01-02 17:30
+  #|2027-02-11 16:00: open until 2027-02-11 17:30, closed until 2027-02-11 20:59, open until 2027-02-12 17:30
+  #|2027-04-20 17:15: open until 2027-04-20 17:30, closed until 2027-04-20 20:59, open until 2027-04-21 17:30
+  #|2026-10-18 18:15: closed until 2026-10-18 20:59, open until 2026-10-19 17:30, closed until 2026-10-19 20:59
+  #|> 2020+ 15:15-23:00; Fr-Mo,Fr[2-4] +5 days 16:00-22:30 unknown; Fr-We,We,Tu-Su 15:00-16:15, 04:15-06:00, 09:00-21:00
+  #|2024-02-29 12:00: open until 2024-02-29 21:00, closed until 2024-03-01 04:15, open until 2024-03-01 06:00
+  #|2024-12-31 23:30: closed until 2025-01-01 04:15, open until 2025-01-01 06:00, closed until 2025-01-01 09:00
+  #|2027-02-11 16:00: open until 2027-02-11 21:00, closed until 2027-02-12 04:15, open until 2027-02-12 06:00
+  #|2027-04-20 17:15: open until 2027-04-20 21:00, closed until 2027-04-21 04:15, open until 2027-04-21 06:00
+  #|2026-10-18 18:15: open until 2026-10-18 21:00, closed until 2026-10-19 04:15, open until 2026-10-19 06:00
+  #|> 04:00-03:15, Aug 10-10 04:59-10:00 unknown
+  #|2024-02-29 12:00: open until 2024-03-01 03:15, closed until 2024-03-01 04:00, open until 2024-03-02 03:15
+  #|2024-12-31 23:30: open until 2025-01-01 03:15, closed until 2025-01-01 04:00, open until 2025-01-02 03:15
+  #|2027-02-11 16:00: open until 2027-02-12 03:15, closed until 2027-02-12 04:00, open until 2027-02-13 03:15
+  #|2027-04-20 17:15: open until 2027-04-21 03:15, closed until 2027-04-21 04:00, open until 2027-04-22 03:15
+  #|2026-10-18 18:15: open until 2026-10-19 03:15, closed until 2026-10-19 04:00, open until 2026-10-20 03:15
+  #|> Fr-Th 12:00-07:00,23:00-(sunrise-01:59)
+  #|2024-02-29 12:00: open until 2024-03-01 07:00, closed until 2024-03-01 12:00, open until 2024-03-02 07:00
+  #|2024-12-31 23:30: open until 2025-01-01 07:00, closed until 2025-01-01 12:00, open until 2025-01-02 07:00
+  #|2027-02-11 16:00: open until 2027-02-12 07:00, closed until 2027-02-12 12:00, open until 2027-02-13 07:00
+  #|2027-04-20 17:15: open until 2027-04-21 07:00, closed until 2027-04-21 12:00, open until 2027-04-22 07:00
+  #|2026-10-18 18:15: open until 2026-10-19 07:00, closed until 2026-10-19 12:00, open until 2026-10-20 07:00
+  #|> Sep-Jan 19:30-02:00 open; Jun 18-Oct Tu[2],Apr 3 +2 days-Sep Th[-1] open
+  #|2024-02-29 12:00: closed until 2024-04-05 00:00, open until 2024-10-09 02:00, closed until 2024-10-09 19:30
+  #|2024-12-31 23:30: open until 2025-01-01 02:00, closed until 2025-01-01 19:30, open until 2025-01-02 02:00
+  #|2027-02-11 16:00: closed until 2027-04-05 00:00, open until 2027-10-13 02:00, closed until 2027-10-13 19:30
+  #|2027-04-20 17:15: open until 2027-10-13 02:00, closed until 2027-10-13 19:30, open until 2027-10-14 02:00
+  #|2026-10-18 18:15: closed until 2026-10-18 19:30, open until 2026-10-19 02:00, closed until 2026-10-19 19:30
+  #|> 01:15-24:00; easter-Sep 20,Jan 10-Mo-Jun 27 Sa-Tu,We,Su-We 13:15-20:30,10:59-19:59,03:00-23:15
+  #|2024-02-29 12:00: open until 2024-03-01 00:00, closed until 2024-03-01 01:15, open until 2024-03-02 00:00
+  #|2024-12-31 23:30: open until 2025-01-01 00:00, closed until 2025-01-01 01:15, open until 2025-01-02 00:00
+  #|2027-02-11 16:00: open until 2027-02-12 00:00, closed until 2027-02-12 01:15, open until 2027-02-13 00:00
+  #|2027-04-20 17:15: open until 2027-04-20 23:15, closed until 2027-04-21 03:00, open until 2027-04-21 23:15
+  #|2026-10-18 18:15: open until 2026-10-19 00:00, closed until 2026-10-19 01:15, open until 2026-10-20 00:00
+  #|> week 21 Mo-Sa,Mo[2],Tu[5]
+  #|2024-02-29 12:00: closed until 2024-05-20 00:00, open until 2024-05-26 00:00, closed until 2025-05-19 00:00
+  #|2024-12-31 23:30: closed until 2025-05-19 00:00, open until 2025-05-25 00:00, closed until 2026-05-18 00:00
+  #|2027-02-11 16:00: closed until 2027-05-24 00:00, open until 2027-05-30 00:00, closed until 2028-05-22 00:00
+  #|2027-04-20 17:15: closed until 2027-05-24 00:00, open until 2027-05-30 00:00, closed until 2028-05-22 00:00
+  #|2026-10-18 18:15: closed until 2027-05-24 00:00, open until 2027-05-30 00:00, closed until 2028-05-22 00:00
+  #|> Oct 20-11 Sa-We 03:30-12:00, 10:00-(dawn-01:59), 12:59-25:00 unknown
+  #|2024-02-29 12:00: closed until 2024-10-20 03:30, unknown until 2024-10-24 04:01, closed until 2024-10-26 03:30
+  #|2024-12-31 23:30: closed until 2025-10-20 03:30, unknown until 2025-10-23 04:01, closed until 2025-10-25 03:30
+  #|2027-02-11 16:00: closed until 2027-10-20 03:30, unknown until 2027-10-21 04:01, closed until 2027-10-23 03:30
+  #|2027-04-20 17:15: closed until 2027-10-20 03:30, unknown until 2027-10-21 04:01, closed until 2027-10-23 03:30
+  #|2026-10-18 18:15: closed until 2026-10-20 03:30, unknown until 2026-10-22 04:01, closed until 2026-10-24 03:30
+  #|> 24/7; 09:00-10:59, 12:00-17:15 off, May 6-Mo-Sep We[2]+Su 07:59-05:00,17:59-dawn,07:00-25:30
+  #|2024-02-29 12:00: closed until 2024-02-29 17:15, open until 2024-03-01 09:00, closed until 2024-03-01 10:59
+  #|2024-12-31 23:30: open until 2025-01-01 09:00, closed until 2025-01-01 10:59, open until 2025-01-01 12:00
+  #|2027-02-11 16:00: closed until 2027-02-11 17:15, open until 2027-02-12 09:00, closed until 2027-02-12 10:59
+  #|2027-04-20 17:15: open until 2027-04-21 09:00, closed until 2027-04-21 10:59, open until 2027-04-21 12:00
+  #|2026-10-18 18:15: open until 2026-10-19 09:00, closed until 2026-10-19 10:59, open until 2026-10-19 12:00
+  #|> Sep,Oct 17 -3 days-Aug 8+Su 00:59-21:59; 24/7
   #|2024-02-29 12:00: open until 2028-04-08 12:00
   #|2024-12-31 23:30: open until 2029-02-08 23:30
   #|2027-02-11 16:00: open until 2031-03-22 16:00
   #|2027-04-20 17:15: open until 2031-05-29 17:15
   #|2026-10-18 18:15: open until 2030-11-26 18:15
-  #|> 14:30-16:59, 23:00-13:59
-  #|2024-02-29 12:00: open until 2024-02-29 13:59, closed until 2024-02-29 14:30, open until 2024-02-29 16:59
-  #|2024-12-31 23:30: open until 2025-01-01 13:59, closed until 2025-01-01 14:30, open until 2025-01-01 16:59
-  #|2027-02-11 16:00: open until 2027-02-11 16:59, closed until 2027-02-11 23:00, open until 2027-02-12 13:59
-  #|2027-04-20 17:15: closed until 2027-04-20 23:00, open until 2027-04-21 13:59, closed until 2027-04-21 14:30
-  #|2026-10-18 18:15: closed until 2026-10-18 23:00, open until 2026-10-19 13:59, closed until 2026-10-19 14:30
-  #|> 10:59-(dusk-01:59), 05:00-17:59, dawn-07:00 off; 23:15-16:59,18:00-20:00,17:59-sunset
-  #|2024-02-29 12:00: open until 2024-02-29 16:59, closed until 2024-02-29 17:59, open until 2024-02-29 20:00
-  #|2024-12-31 23:30: open until 2025-01-01 16:59, closed until 2025-01-01 17:59, open until 2025-01-01 20:00
-  #|2027-02-11 16:00: open until 2027-02-11 16:59, closed until 2027-02-11 17:59, open until 2027-02-11 20:00
-  #|2027-04-20 17:15: closed until 2027-04-20 17:59, open until 2027-04-20 20:00, closed until 2027-04-20 23:15
-  #|2026-10-18 18:15: open until 2026-10-18 20:00, closed until 2026-10-18 23:15, open until 2026-10-19 16:59
-  #|> Su[5] +1 day,Sa,Fr-Sa 13:15-17:59, 23:30-00:00, 20:30-03:00 off; week 07 03:30-09:00; 09:30-15:00 off
-  #|2024-02-29 12:00: closed until 2025-02-10 03:30, open until 2025-02-10 09:00, closed until 2025-02-11 03:30
-  #|2024-12-31 23:30: closed until 2025-02-10 03:30, open until 2025-02-10 09:00, closed until 2025-02-11 03:30
-  #|2027-02-11 16:00: closed until 2027-02-15 03:30, open until 2027-02-15 09:00, closed until 2027-02-16 03:30
-  #|2027-04-20 17:15: closed until 2028-02-14 03:30, open until 2028-02-14 09:00, closed until 2028-02-15 03:30
-  #|2026-10-18 18:15: closed until 2027-02-15 03:30, open until 2027-02-15 09:00, closed until 2027-02-16 03:30
-  #|> 12:15+
-  #|2024-02-29 12:00: closed until 2024-02-29 12:15, open until 2024-03-01 00:00, closed until 2024-03-01 12:15
-  #|2024-12-31 23:30: open until 2025-01-01 00:00, closed until 2025-01-01 12:15, open until 2025-01-02 00:00
-  #|2027-02-11 16:00: open until 2027-02-12 00:00, closed until 2027-02-12 12:15, open until 2027-02-13 00:00
-  #|2027-04-20 17:15: open until 2027-04-21 00:00, closed until 2027-04-21 12:15, open until 2027-04-22 00:00
-  #|2026-10-18 18:15: open until 2026-10-19 00:00, closed until 2026-10-19 12:15, open until 2026-10-20 00:00
-  #|> Th[1],PH; 02:30-13:00 "按预约"
-  #|2024-02-29 12:00: open "按预约" until 2024-02-29 13:00, closed until 2024-03-01 02:30, open "按预约" until 2024-03-01 13:00
-  #|2024-12-31 23:30: closed until 2025-01-01 02:30, open "按预约" until 2025-01-01 13:00, closed until 2025-01-02 02:30
-  #|2027-02-11 16:00: closed until 2027-02-12 02:30, open "按预约" until 2027-02-12 13:00, closed until 2027-02-13 02:30
-  #|2027-04-20 17:15: closed until 2027-04-21 02:30, open "按预约" until 2027-04-21 13:00, closed until 2027-04-22 02:30
-  #|2026-10-18 18:15: closed until 2026-10-19 02:30, open "按预约" until 2026-10-19 13:00, closed until 2026-10-20 02:30
-  #|> week 18 02:15-01:59 "按预约", PH +1 day 16:00-01:15,02:00-06:00,02:59-26:15
-  #|2024-02-29 12:00: closed until 2024-03-30 02:00, open until 2024-03-31 02:15, closed until 2024-04-29 02:15
-  #|2024-12-31 23:30: closed until 2025-01-02 02:00, open until 2025-01-03 02:15, closed until 2025-04-19 02:00
-  #|2027-02-11 16:00: closed until 2027-05-03 02:15, open "按预约" until 2027-05-04 01:59, closed until 2027-05-04 02:15
-  #|2027-04-20 17:15: closed until 2027-05-03 02:15, open "按预约" until 2027-05-04 01:59, closed until 2027-05-04 02:15
-  #|2026-10-18 18:15: closed until 2027-05-03 02:15, open "按预约" until 2027-05-04 01:59, closed until 2027-05-04 02:15
-  #|> Th-Fr,PH 23:00-sunrise, dawn-dawn, 01:59-00:30; Jul 18 +2 days-Dec 4-Mo 04:00-19:59,19:00-12:59; Nov 11 -3 days-Jan 4 -3 days,Aug 8 Su,Mo-Mo,We[5] +1 day (sunrise+00:15)-17:15; 2026 Jun 26-2025 Nov Su[-1]-Mo week 21-47 Su 04:15-17:59,09:15-15:30
-  #|2024-02-29 12:00: open until 2024-03-02 07:00, closed until 2024-03-07 01:59, open until 2024-03-09 07:00
-  #|2024-12-31 23:30: closed until 2025-01-01 01:59, open until 2025-01-04 07:00, closed until 2025-01-09 01:59
-  #|2027-02-11 16:00: open until 2027-02-13 07:00, closed until 2027-02-18 01:59, open until 2027-02-20 07:00
-  #|2027-04-20 17:15: closed until 2027-04-22 01:59, open until 2027-04-24 07:00, closed until 2027-04-29 01:59
-  #|2026-10-18 18:15: open until 2026-11-08 00:00, closed until 2026-11-08 07:15, open until 2026-11-08 17:15
-  #|> Jan,Aug unknown; week 10-33 PH +5 days; 08:00-01:00; 14:30-24:59,22:30-21:30
-  #|2024-02-29 12:00: open until 2028-04-08 12:00
-  #|2024-12-31 23:30: open until 2029-02-08 23:30
-  #|2027-02-11 16:00: open until 2031-03-22 16:00
-  #|2027-04-20 17:15: open until 2031-05-29 17:15
-  #|2026-10-18 18:15: open until 2030-11-26 18:15
-  #|> 2021 Sa,SH; Nov 7-28 Tu-Fr,Fr[1,-1] -2 days,Mo-Mo 14:00-05:00 off; Su-Fr,Su[2-4],Mo-Sa 01:30-00:00; Jun 12-05,Jun 06:15-16:59+,17:30-13:59
-  #|2024-02-29 12:00: open until 2024-03-01 00:00, closed until 2024-03-01 01:30, open until 2024-03-02 00:00
-  #|2024-12-31 23:30: open until 2025-01-01 00:00, closed until 2025-01-01 01:30, open until 2025-01-02 00:00
-  #|2027-02-11 16:00: open until 2027-02-12 00:00, closed until 2027-02-12 01:30, open until 2027-02-13 00:00
-  #|2027-04-20 17:15: open until 2027-04-21 00:00, closed until 2027-04-21 01:30, open until 2027-04-22 00:00
-  #|2026-10-18 18:15: open until 2026-10-19 00:00, closed until 2026-10-19 01:30, open until 2026-10-20 00:00
-  #|> 2024 Su[2-4] +1 day,Mo-Tu,We 19:00-05:30, 07:00-00:30; week 14 Fr[1,-1] +1 day,Mo-Mo,Mo[2-4] 17:15-19:15, 01:59-13:30, sunrise-dawn
-  #|2024-02-29 12:00: closed until 2024-03-04 07:00, open until 2024-03-05 05:30, closed until 2024-03-05 07:00
-  #|2024-12-31 23:30: open until 2025-01-01 05:30, closed until 2025-03-31 01:59, open until 2025-04-01 06:00
-  #|2027-02-11 16:00: closed until 2027-04-05 01:59, open until 2027-04-06 06:00, closed until 2028-04-03 01:59
-  #|2027-04-20 17:15: closed until 2028-04-03 01:59, open until 2028-04-04 06:00, closed until 2028-04-08 01:59
-  #|2026-10-18 18:15: closed until 2027-04-05 01:59, open until 2027-04-06 06:00, closed until 2028-04-03 01:59
-  #|> 2023 Apr-Apr,Jun 00:15-01:15,sunset-dusk
+  #|> 2026-2029 Nov 13+ week 39-53 22:00-05:30, 01:00-08:30; PH 07:00-11:30, easter-Oct 18-Mo 09:30-15:00 off, 2026 Jan 16,Apr-Dec Mo 13:00-08:15
+  #|2024-02-29 12:00: closed until 2024-03-29 07:00, open until 2024-03-29 11:30, closed until 2024-04-01 13:00
+  #|2024-12-31 23:30: closed until 2025-01-01 07:00, open until 2025-01-01 11:30, closed until 2025-04-07 13:00
+  #|2027-02-11 16:00: closed until 2027-04-05 13:00, open until 2027-04-06 08:15, closed until 2027-04-12 13:00
+  #|2027-04-20 17:15: closed until 2027-04-26 13:00, open until 2027-04-27 08:15, closed until 2027-05-03 13:00
+  #|2026-10-18 18:15: closed until 2026-10-19 13:00, open until 2026-10-20 08:15, closed until 2026-10-26 13:00
+  #|> easter Sa-We,Th[-2],PH -2 days 07:30-02:15 open "按预约"; Nov 13 Fr-Sa,Th-Tu,PH +5 days 12:30-20:00
+  #|2024-02-29 12:00: closed until 2024-03-31 07:30, open "按预约" until 2024-04-01 02:15, closed until 2025-04-20 07:30
+  #|2024-12-31 23:30: closed until 2025-04-20 07:30, open "按预约" until 2025-04-21 02:15, closed until 2025-11-13 12:30
+  #|2027-02-11 16:00: closed until 2027-03-28 07:30, open "按预约" until 2027-03-29 02:15, closed until 2027-11-13 12:30
+  #|2027-04-20 17:15: closed until 2027-11-13 12:30, open until 2027-11-13 20:00, closed until 2028-04-16 07:30
+  #|2026-10-18 18:15: closed until 2026-11-13 12:30, open until 2026-11-13 20:00, closed until 2027-03-28 07:30
+  #|> 2026 Mar 9-Mo-2026 Jul 11,Oct 3-Sep 1-Mo
+  #|2024-02-29 12:00: open until 2024-08-27 00:00, closed until 2024-10-03 00:00, open until 2025-09-02 00:00
+  #|2024-12-31 23:30: open until 2025-09-02 00:00, closed until 2025-10-03 00:00, open until 2026-09-01 00:00
+  #|2027-02-11 16:00: open until 2027-08-31 00:00, closed until 2027-10-03 00:00, open until 2028-08-29 00:00
+  #|2027-04-20 17:15: open until 2027-08-31 00:00, closed until 2027-10-03 00:00, open until 2028-08-29 00:00
+  #|2026-10-18 18:15: open until 2027-08-31 00:00, closed until 2027-10-03 00:00, open until 2028-08-29 00:00
+  #|> week 06 Th-Th
+  #|2024-02-29 12:00: closed until 2025-02-06 00:00, open until 2025-02-07 00:00, closed until 2026-02-05 00:00
+  #|2024-12-31 23:30: closed until 2025-02-06 00:00, open until 2025-02-07 00:00, closed until 2026-02-05 00:00
+  #|2027-02-11 16:00: open until 2027-02-12 00:00, closed until 2028-02-10 00:00, open until 2028-02-11 00:00
+  #|2027-04-20 17:15: closed until 2028-02-10 00:00, open until 2028-02-11 00:00, closed until 2029-02-08 00:00
+  #|2026-10-18 18:15: closed until 2027-02-11 00:00, open until 2027-02-12 00:00, closed until 2028-02-10 00:00
+  #|> 2025 03:00-sunset; 08:59-22:59,05:00-13:00,15:59-19:00, 07:00-16:30, Apr-Aug week 11 Tu-We,Fr[2] off
+  #|2024-02-29 12:00: open until 2024-02-29 22:59, closed until 2024-03-01 05:00, open until 2024-03-01 22:59
+  #|2024-12-31 23:30: closed until 2025-01-01 05:00, open until 2025-01-01 22:59, closed until 2025-01-02 05:00
+  #|2027-02-11 16:00: open until 2027-02-11 22:59, closed until 2027-02-12 05:00, open until 2027-02-12 22:59
+  #|2027-04-20 17:15: open until 2027-04-20 22:59, closed until 2027-04-21 05:00, open until 2027-04-21 22:59
+  #|2026-10-18 18:15: open until 2026-10-18 22:59, closed until 2026-10-19 05:00, open until 2026-10-19 22:59
+  #|> dawn-16:00, 08:59+, 08:15-16:00
+  #|2024-02-29 12:00: open until 2024-03-01 00:00, closed until 2024-03-01 06:00, open until 2024-03-02 00:00
+  #|2024-12-31 23:30: open until 2025-01-01 00:00, closed until 2025-01-01 06:00, open until 2025-01-02 00:00
+  #|2027-02-11 16:00: open until 2027-02-12 00:00, closed until 2027-02-12 06:00, open until 2027-02-13 00:00
+  #|2027-04-20 17:15: open until 2027-04-21 00:00, closed until 2027-04-21 06:00, open until 2027-04-22 00:00
+  #|2026-10-18 18:15: open until 2026-10-19 00:00, closed until 2026-10-19 06:00, open until 2026-10-20 00:00
+  #|> Jun 15,Sep Fr[2]+Su-easter (dawn-01:30)-04:30, 24/7; Nov Mo[-1]-Jul 2 Sa[5] +5 days,Mo,Fr-Mo 14:15-14:30,16:15-22:30,20:30-22:15 closed
+  #|2024-02-29 12:00: open until 2024-03-01 14:15, closed until 2024-03-01 14:30, open until 2024-03-01 16:15
+  #|2024-12-31 23:30: open until 2025-01-03 14:15, closed until 2025-01-03 14:30, open until 2025-01-03 16:15
+  #|2027-02-11 16:00: open until 2027-02-12 14:15, closed until 2027-02-12 14:30, open until 2027-02-12 16:15
+  #|2027-04-20 17:15: open until 2027-04-23 14:15, closed until 2027-04-23 14:30, open until 2027-04-23 16:15
+  #|2026-10-18 18:15: open until 2026-11-30 14:15, closed until 2026-11-30 14:30, open until 2026-11-30 16:15
+  #|> Sa 07:30-25:30+ open; 2020 Tu-Fr,Fr[1,-1] -2 days,Mo-Mo 12:30-14:00; 10:59-13:15, 07:15-11:00, 17:00-19:15; 08:00-14:00 closed
+  #|2024-02-29 12:00: closed until 2024-02-29 17:00, open until 2024-02-29 19:15, closed until 2024-03-01 07:15
+  #|2024-12-31 23:30: closed until 2025-01-01 07:15, open until 2025-01-01 08:00, closed until 2025-01-01 17:00
+  #|2027-02-11 16:00: closed until 2027-02-11 17:00, open until 2027-02-11 19:15, closed until 2027-02-12 07:15
+  #|2027-04-20 17:15: open until 2027-04-20 19:15, closed until 2027-04-21 07:15, open until 2027-04-21 08:00
+  #|2026-10-18 18:15: open until 2026-10-18 19:15, closed until 2026-10-19 07:15, open until 2026-10-19 08:00
+  #|> 2027 Jan-Sep,2026 Sep-Dec Tu-Su,We,SH 14:59-dusk; 2023 Jun 25-2023 easter Fr,Mo,We 06:00-13:00
+  #|error
+  #|> 2027+ SH 20:00-19:15
   #|2024-02-29 12:00: closed until 2028-04-08 12:00
   #|2024-12-31 23:30: closed until 2029-02-08 23:30
   #|2027-02-11 16:00: closed until 2031-03-22 16:00
   #|2027-04-20 17:15: closed until 2031-05-29 17:15
   #|2026-10-18 18:15: closed until 2030-11-26 18:15
-  #|> Nov-Dec 11:30-06:15,07:15-05:00,01:59-21:00; Sep 22+Su,2025 easter -3 days-2023 Oct Tu[2] Fr-Tu,Tu[1],Su dawn-03:59
-  #|2024-02-29 12:00: closed until 2024-09-22 06:00, open until 2024-09-23 03:59, closed until 2024-11-01 01:59
-  #|2024-12-31 23:30: open until 2025-01-01 06:15, closed until 2025-09-28 06:00, open until 2025-09-29 03:59
-  #|2027-02-11 16:00: closed until 2027-09-26 06:00, open until 2027-09-27 03:59, closed until 2027-11-01 01:59
-  #|2027-04-20 17:15: closed until 2027-09-26 06:00, open until 2027-09-27 03:59, closed until 2027-11-01 01:59
-  #|2026-10-18 18:15: closed until 2026-11-01 01:59, open until 2027-01-01 06:15, closed until 2027-09-26 06:00
-  #|> 2025-2034/2; 06:59-(sunset+02:30)
-  #|2024-02-29 12:00: open until 2024-02-29 21:30, closed until 2024-03-01 06:59, open until 2024-03-01 21:30
-  #|2024-12-31 23:30: closed until 2025-01-01 06:59, open until 2025-01-01 21:30, closed until 2025-01-02 06:59
-  #|2027-02-11 16:00: open until 2027-02-11 21:30, closed until 2027-02-12 06:59, open until 2027-02-12 21:30
-  #|2027-04-20 17:15: open until 2027-04-20 21:30, closed until 2027-04-21 06:59, open until 2027-04-21 21:30
-  #|2026-10-18 18:15: open until 2026-10-18 21:30, closed until 2026-10-19 06:59, open until 2026-10-19 21:30
-  #|> 19:59-24:15, Sa,Mo[1,3],PH -2 days (sunset-02:30)-16:30
-  #|2024-02-29 12:00: closed until 2024-02-29 19:59, open until 2024-03-01 00:15, closed until 2024-03-01 19:59
-  #|2024-12-31 23:30: open until 2025-01-01 00:15, closed until 2025-01-01 19:59, open until 2025-01-02 00:15
-  #|2027-02-11 16:00: closed until 2027-02-11 19:59, open until 2027-02-12 00:15, closed until 2027-02-12 19:59
-  #|2027-04-20 17:15: closed until 2027-04-20 19:59, open until 2027-04-21 00:15, closed until 2027-04-21 19:59
-  #|2026-10-18 18:15: closed until 2026-10-18 19:59, open until 2026-10-19 00:15, closed until 2026-10-19 16:30
-  #|> Th-Tu,Fr-Su 05:15-17:30, 01:30-20:30+
-  #|2024-02-29 12:00: open until 2024-02-29 20:30, closed until 2024-03-01 01:30, open until 2024-03-01 20:30
-  #|2024-12-31 23:30: closed until 2025-01-02 01:30, open until 2025-01-02 20:30, closed until 2025-01-03 01:30
-  #|2027-02-11 16:00: open until 2027-02-11 20:30, closed until 2027-02-12 01:30, open until 2027-02-12 20:30
-  #|2027-04-20 17:15: open until 2027-04-20 20:30, closed until 2027-04-22 01:30, open until 2027-04-22 20:30
-  #|2026-10-18 18:15: open until 2026-10-18 20:30, closed until 2026-10-19 01:30, open until 2026-10-19 20:30
-  #|> 2024 00:00-16:59+; 08:59-05:15 off
-  #|2024-02-29 12:00: closed until 2024-03-01 05:15, open until 2024-03-01 08:59, closed until 2024-03-02 05:15
-  #|2024-12-31 23:30: closed until 2029-02-08 23:30
-  #|2027-02-11 16:00: closed until 2031-03-22 16:00
-  #|2027-04-20 17:15: closed until 2031-05-29 17:15
-  #|2026-10-18 18:15: closed until 2030-11-26 18:15
-  #|> easter+,Aug 8+ Tu,We,We 10:00-sunset
-  #|2024-02-29 12:00: closed until 2024-04-02 10:00, open until 2024-04-02 19:00, closed until 2024-04-03 10:00
-  #|2024-12-31 23:30: closed until 2025-04-22 10:00, open until 2025-04-22 19:00, closed until 2025-04-23 10:00
-  #|2027-02-11 16:00: closed until 2027-03-30 10:00, open until 2027-03-30 19:00, closed until 2027-03-31 10:00
-  #|2027-04-20 17:15: open until 2027-04-20 19:00, closed until 2027-04-21 10:00, open until 2027-04-21 19:00
-  #|2026-10-18 18:15: closed until 2026-10-20 10:00, open until 2026-10-20 19:00, closed until 2026-10-21 10:00
-  #|> 11:15-10:00; Sep 11-easter -3 days,2024 Mar 28+ week 14
-  #|2024-02-29 12:00: open until 2024-03-01 10:00, closed until 2024-03-01 11:15, open until 2024-03-02 10:00
-  #|2024-12-31 23:30: open until 2025-01-01 10:00, closed until 2025-01-01 11:15, open until 2025-01-02 10:00
-  #|2027-02-11 16:00: open until 2027-02-12 10:00, closed until 2027-02-12 11:15, open until 2027-02-13 10:00
-  #|2027-04-20 17:15: open until 2027-04-21 10:00, closed until 2027-04-21 11:15, open until 2027-04-22 10:00
-  #|2026-10-18 18:15: open until 2026-10-19 10:00, closed until 2026-10-19 11:15, open until 2026-10-20 10:00
-  #|> Th-Tu 06:30-10:00; Jul 8-Feb 19 Tu-We,PH; Su,Th[-1],We closed
-  #|2024-02-29 12:00: closed until 2024-03-01 06:30, open until 2024-03-01 10:00, closed until 2024-03-02 06:30
-  #|2024-12-31 23:30: open until 2025-01-01 00:00, closed until 2025-01-02 06:30, open until 2025-01-02 10:00
-  #|2027-02-11 16:00: closed until 2027-02-12 06:30, open until 2027-02-12 10:00, closed until 2027-02-13 06:30
-  #|2027-04-20 17:15: closed until 2027-04-22 06:30, open until 2027-04-22 10:00, closed until 2027-04-23 06:30
-  #|2026-10-18 18:15: closed until 2026-10-19 06:30, open until 2026-10-19 10:00, closed until 2026-10-20 00:00
-  #|> Mar We-Su,We-We,SH
-  #|2024-02-29 12:00: closed until 2024-03-01 00:00, open until 2024-03-04 00:00, closed until 2024-03-06 00:00
-  #|2024-12-31 23:30: closed until 2025-03-01 00:00, open until 2025-03-03 00:00, closed until 2025-03-05 00:00
-  #|2027-02-11 16:00: closed until 2027-03-03 00:00, open until 2027-03-08 00:00, closed until 2027-03-10 00:00
-  #|2027-04-20 17:15: closed until 2028-03-01 00:00, open until 2028-03-06 00:00, closed until 2028-03-08 00:00
-  #|2026-10-18 18:15: closed until 2027-03-03 00:00, open until 2027-03-08 00:00, closed until 2027-03-10 00:00
+  #|> 24/7 "call us"
+  #|2024-02-29 12:00: open "call us" until 2028-04-08 12:00
+  #|2024-12-31 23:30: open "call us" until 2029-02-08 23:30
+  #|2027-02-11 16:00: open "call us" until 2031-03-22 16:00
+  #|2027-04-20 17:15: open "call us" until 2031-05-29 17:15
+  #|2026-10-18 18:15: open "call us" until 2030-11-26 18:15

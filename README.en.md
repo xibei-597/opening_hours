@@ -31,11 +31,12 @@ moon run src/cmd/main -- check "Mo-Fr 09:00-18:00" "mo-fr 9:00-18:00"
 
 ## Origin
 
-Ported from [opening-hours-rs](https://github.com/remi-dupre/opening-hours-rs) 2.1.6 by Rémi Dupré and contributors (MIT OR Apache-2.0), see [NOTICE](NOTICE). Three behaviours differ on purpose:
+Ported from [opening-hours-rs](https://github.com/remi-dupre/opening-hours-rs) 2.1.6 by Rémi Dupré and contributors (MIT OR Apache-2.0), see [NOTICE](NOTICE). Four behaviours differ on purpose:
 
 - `||` fills every period left closed by the previous rules, instead of only applying on days that these rules leave entirely closed. opening_hours.js also works by period, but the results may differ on complex expressions.
 - A single date that does not exist, such as `Feb 30`, never matches; it always matches in the original.
 - Commas in a list of days may be followed by spaces. `Sa, Su 10:00-17:00` gives the same hours to both days, as in opening_hours.js, while the original reads two rules and opens all day on Saturday.
+- A later rule keeps its hours after midnight. With `Mo-Th 06:00-01:00; Su 06:00-01:00`, Sunday night still covers the first hour of Monday, as in opening_hours.js; the original loses that hour because an earlier rule matches Monday.
 
 `moon test` runs cases ported from that project, and compares random expressions with answers it computed (`scripts/golden/golden.py`).
 

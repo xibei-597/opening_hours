@@ -182,3 +182,18 @@ test "a list of days may have spaces after its commas" {
   let hours = @opening_hours.OpeningHours::parse("Sa, Su 10:00-17:00")
   inspect(describe(hours, "2027-01-02"), content="10:00-17:00 open")
 }
+
+///|
+test "hours after midnight are kept whatever the order of the rules" {
+  // On Monday the first rule matches, and Sunday night is not over yet.
+  let bar = @opening_hours.OpeningHours::parse(
+    "Mo-Th 06:00-01:00; Fr-Sa 06:00-02:00; Su 06:00-01:00",
+  )
+  inspect(
+    describe(bar, "2027-01-11"),
+    content="00:00-01:00 open, 06:00-24:00 open",
+  )
+  // But a later rule that matches the day decides alone.
+  let bar = @opening_hours.OpeningHours::parse("Fr 20:00-02:00; Sa off")
+  inspect(describe(bar, "2027-01-09"), content="")
+}

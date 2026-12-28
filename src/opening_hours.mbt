@@ -105,10 +105,12 @@ pub fn OpeningHours::schedule_at(
         if applies_today {
           schedule
         } else {
-          // Only the end of a span of the previous day can be here.
-          match current {
-            Some(previous) if !previous.says_nothing() => current
-            _ => schedule
+          // Only the end of a span of the previous day can be here: it belongs
+          // to that day, so it does not cancel the rules that match this one.
+          match (current, schedule) {
+            (Some(previous), Some(schedule)) =>
+              Some(previous.overwrite(schedule))
+            (None, other) | (other, None) => other
           }
         }
     }
