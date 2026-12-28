@@ -17,16 +17,33 @@
 moon add XIBEI/opening_hours
 ```
 
+然后在要使用它的包的 `moon.pkg` 里引入：
+
+```
+import {
+  "XIBEI/opening_hours",
+}
+```
+
 ## 使用
 
 ```moonbit
-let shop = @opening_hours.OpeningHours::parse("Mo-Fr 09:00-18:00; We off")
-let monday_evening = @opening_hours.DateTime::parse("2026-12-28 20:30").unwrap()
-
-shop.is_open(monday_evening)     // false
-shop.next_change(monday_evening) // Some(2026-12-29 09:00)
-shop.schedule_at(monday_evening.date) // 当天从 00:00 到 24:00 的各个时段
+fn main {
+  let shop = @opening_hours.OpeningHours::parse("Mo-Fr 09:00-18:00; We off") catch {
+    error => {
+      println(error) // 写错的规则会说明错在哪个位置
+      return
+    }
+  }
+  let monday_evening = @opening_hours.DateTime::parse("2026-12-28 20:30").unwrap()
+  println(shop.is_open(monday_evening)) // false
+  if shop.next_change(monday_evening) is Some(time) {
+    println(time) // 2026-12-29 09:00
+  }
+}
 ```
+
+`shop.schedule_at(monday_evening.date)` 返回当天从 00:00 到 24:00 的各个时段。
 
 规则本身不包含节假日和日出日落时间，需要通过 `Context` 提供：
 
@@ -42,7 +59,12 @@ let park = @opening_hours.OpeningHours::parse("sunrise-sunset; PH off", context~
 
 ## 命令行示例
 
-需要先安装 [MoonBit 工具链](https://www.moonbitlang.cn/download/)。
+需要先安装 [MoonBit 工具链](https://www.moonbitlang.cn/download/)，再下载本仓库：
+
+```sh
+git clone https://github.com/xibei-597/opening_hours.git
+cd opening_hours
+```
 
 ```console
 $ moon run src/cmd/main -- "Mo-Fr 09:00-12:00,13:00-18:00; Sa 10:00-14:00; PH off" "2026-12-28 10:30" 2027-01-01

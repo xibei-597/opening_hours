@@ -2,6 +2,12 @@
 
 A MoonBit library to parse and evaluate [OpenStreetMap `opening_hours`](https://wiki.openstreetmap.org/wiki/Key:opening_hours) expressions, such as `Mo-Fr 09:00-18:00; PH off`. [中文](README.md)
 
+```sh
+moon add XIBEI/opening_hours
+```
+
+Then import `"XIBEI/opening_hours"` in the `moon.pkg` of the package that uses it:
+
 ```moonbit
 let shop = @opening_hours.OpeningHours::parse("Mo-Fr 09:00-18:00; We off")
 let monday_evening = @opening_hours.DateTime::parse("2026-12-28 20:30").unwrap()
@@ -13,6 +19,8 @@ shop.next_change(monday_evening) // Some(2026-12-29 09:00)
 Holidays and sun events are given through a `Context`; see `HolidayCalendar` and `sun_at`. To try an expression from the command line:
 
 ```sh
+git clone https://github.com/xibei-597/opening_hours.git
+cd opening_hours
 moon run src/cmd/main -- "Mo-Fr 09:00-18:00; PH off" "2026-12-28 10:30" 2027-01-01
 ```
 

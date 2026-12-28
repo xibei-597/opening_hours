@@ -10,3 +10,7 @@ contributors, used here under the terms of the Apache License 2.0:
 The cases in src/upstream_data_test.mbt come from its test suite, and the
 expected answers in src/golden_data_test.mbt were computed by running it.
 Changes made to the original behaviour are listed in README.md.
+
+The opening_hours values in src/osm_values_test.mbt come from OpenStreetMap,
+through taginfo. They are (c) OpenStreetMap contributors, available under the
+Open Database License: https://www.openstreetmap.org/copyright
