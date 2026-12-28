@@ -1,12 +1,48 @@
 ///|
 let usage =
   #|Usage: opening_hours <expression> <date and time> [holiday dates...]
+  #|       opening_hours check <expression>...
   #|
   #|Tell whether a place is open, and print its schedule for a week.
+  #|With "check", only tell which expressions are badly written; the exit code
+  #|is 1 if any of them cannot be read.
   #|
   #|  <expression>     such as "Mo-Fr 09:00-18:00; PH off"
   #|  <date and time>  local time, such as "2026-12-28 10:30"
   #|  [holidays...]    public holidays, such as 2027-01-01
+
+///|
+/// Print one line for each expression, followed by its recommended text when
+/// it differs. Returns false if some of them are not valid.
+fn check(expressions : ArrayView[String]) -> Bool {
+  let mut rejected = 0
+  let mut to_rewrite = 0
+  for text in expressions {
+    let (expression, warnings) = @opening_hours.Expression::parse_with_warnings(
+      text,
+    ) catch {
+      error => {
+        rejected += 1
+        println("error    \{text}\n         \{error}")
+        continue
+      }
+    }
+    if warnings.is_empty() {
+      println("ok       \{text}")
+    } else {
+      to_rewrite += 1
+      println("warning  \{text}")
+      for warning in warnings {
+        println("         \{warning}")
+      }
+      println("         write: \{expression}")
+    }
+  }
+  println(
+    "\{expressions.length()} checked, \{to_rewrite} to rewrite, \{rejected} rejected",
+  )
+  rejected == 0
+}
 
 ///|
 fn run(args : ArrayView[String]) -> Result[Unit, String] {
@@ -70,7 +106,15 @@ const PROGRAM_ARGUMENTS : Int32 = 1
 
 ///|
 fn main {
-  if run(arguments()) is Err(message) {
+  let args = arguments()
+  if args is ["check", .. expressions] && !expressions.is_empty() {
+    if !check(expressions) {
+      @env.exit(1)
+    }
+    return
+  }
+  if run(args) is Err(message) {
     println(message)
+    @env.exit(1)
   }
 }

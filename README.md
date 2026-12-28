@@ -59,6 +59,20 @@ until:  2026-12-28 12:00 (Mo)
 2027-01-03 Su  closed
 ```
 
+`check` 用来批量检查规则。写错的会指出位置，能读懂但写法不规范的会给出推荐写法；只要有写错的，退出码就是 1：
+
+```console
+$ moon run src/cmd/main -- check "Mo-Fr 09:00-18:00" "mo-fr 9:00-18:00" "Mo-Fr 09:00-18:00 tomorrow"
+ok       Mo-Fr 09:00-18:00
+warning  mo-fr 9:00-18:00
+         "mo" at offset 0 should be capitalized
+         "fr" at offset 3 should be capitalized
+         write: Mo-Fr 09:00-18:00
+error    Mo-Fr 09:00-18:00 tomorrow
+         syntax error at offset 18: expected "/" or "open", "closed" or "unknown" or """ or ";" or "," or "||" or the end
+3 checked, 1 to rewrite, 1 rejected
+```
+
 ## 支持的语法
 
 | 类别 | 例子 |
