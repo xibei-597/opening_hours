@@ -53,9 +53,24 @@ fn run(args : ArrayView[String]) -> Result[Unit, String] {
 }
 
 ///|
+/// Arguments given by the user. In JavaScript they come after the interpreter
+/// and the script, elsewhere after the program.
+fn arguments() -> ArrayView[String] {
+  let args = @env.args()
+  args[@cmp.minimum(PROGRAM_ARGUMENTS, args.length()):]
+}
+
+///|
+#cfg(target="js")
+const PROGRAM_ARGUMENTS : Int32 = 2
+
+///|
+#cfg(not(target="js"))
+const PROGRAM_ARGUMENTS : Int32 = 1
+
+///|
 fn main {
-  // The first argument is the program itself.
-  if run(@env.args()[1:]) is Err(message) {
+  if run(arguments()) is Err(message) {
     println(message)
   }
 }

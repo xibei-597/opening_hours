@@ -1,5 +1,6 @@
 import {
   "XIBEI/opening_hours",
+  "moonbitlang/core/cmp",
   "moonbitlang/core/env",
 }
 

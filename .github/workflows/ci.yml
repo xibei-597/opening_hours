@@ -27,7 +27,10 @@ jobs:
       - name: Test
         run: moon test --target all
       - name: Example
-        run: moon run src/cmd/main -- "Mo-Fr 09:00-18:00; PH off" "2026-12-28 10:30" 2027-01-01
+        run: |
+          for target in wasm wasm-gc js native; do
+            moon run --target $target src/cmd/main -- "Mo-Fr 09:00-18:00; PH off" "2026-12-28 10:30" 2027-01-01
+          done
       - name: Public interface is up to date
         run: |
           moon info
