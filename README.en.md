@@ -27,6 +27,7 @@ moon run src/cmd/main -- check "Mo-Fr 09:00-18:00" "mo-fr 9:00-18:00"
 - All times are local times; time zones and clock changes are left to the caller.
 - No holiday data is included. Without a calendar, `PH` and `SH` never match.
 - `18:00+` lasts until 24:00 and `10:00-18:00+` until 18:00. The step of `10:00-16:00/01:30` is parsed but not used for evaluation.
+- A rule with a comment and no state, such as `Sa "by appointment"`, is open; write `Sa unknown "by appointment"` otherwise. opening_hours.js takes both as unknown.
 - Only the years 1900 to 9999 are evaluated.
 
 ## Origin
