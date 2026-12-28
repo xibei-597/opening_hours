@@ -30,6 +30,7 @@ jobs:
         run: |
           for target in wasm wasm-gc js native; do
             moon run --target $target src/cmd/main -- "Mo-Fr 09:00-18:00; PH off" "2026-12-28 10:30" 2027-01-01
+            moon run --target $target src/cmd/main -- --position=31.23,121.47 --utc-offset=+8 "sunrise-sunset" "2026-12-28 10:30"
           done
       - name: Public interface is up to date
         run: |

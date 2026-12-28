@@ -1,6 +1,6 @@
 ///|
 let usage =
-  #|Usage: opening_hours <expression> <date and time> [holiday dates...]
+  #|Usage: opening_hours [options] <expression> <date and time> [holiday dates...]
   #|       opening_hours check <expression>...
   #|
   #|Tell whether a place is open, and print its schedule for a week.
@@ -10,6 +10,10 @@ let usage =
   #|  <expression>     such as "Mo-Fr 09:00-18:00; PH off"
   #|  <date and time>  local time, such as "2026-12-28 10:30"
   #|  [holidays...]    public holidays, such as 2027-01-01
+  #|
+  #|Options, used by sunrise, sunset, dawn and dusk:
+  #|  --position=<latitude>,<longitude>  in degrees, such as 31.23,121.47
+  #|  --utc-offset=<hours>               local time minus UTC, such as +8 or -3.5
 
 ///|
 /// Print one line for each expression, followed by its recommended text when
@@ -45,7 +49,63 @@ fn check(expressions : ArrayView[String]) -> Bool {
 }
 
 ///|
+fn parse_number(text : StringView, limit : Double) -> Double? {
+  let number = @string.parse_double(text) catch { _ => return None }
+  if number.abs() <= limit {
+    Some(number)
+  } else {
+    None
+  }
+}
+
+///|
+/// Take the options out of the arguments, and tell when the sun rises and sets
+/// if they give a position.
+fn read_options(
+  args : ArrayView[String],
+) -> Result[
+  (Array[String], ((@opening_hours.Date, @opening_hours.SunEvent) -> Int32?)?),
+  String,
+] {
+  let others = []
+  let mut position = None
+  let mut utc_offset = None
+  for arg in args {
+    if arg.strip_prefix("--position=") is Some(value) {
+      guard value.split(",").collect() is [latitude, longitude] &&
+        parse_number(latitude, 90) is Some(latitude) &&
+        parse_number(longitude, 180) is Some(longitude) else {
+        return Err("invalid position: \{value}")
+      }
+      position = Some((latitude, longitude))
+    } else if arg.strip_prefix("--utc-offset=") is Some(value) {
+      guard parse_number(value, 14) is Some(hours) else {
+        return Err("invalid UTC offset: \{value}")
+      }
+      utc_offset = Some((hours * 60).round().to_int())
+    } else if arg.has_prefix("--") {
+      return Err("unknown option: \{arg}\n\n\{usage}")
+    } else {
+      others.push(arg)
+    }
+  }
+  match (position, utc_offset) {
+    (None, None) => Ok((others, None))
+    (Some((latitude, longitude)), Some(minutes)) => {
+      let sun = @opening_hours.sun_at(latitude~, longitude~, utc_offset=_ =>
+        minutes)
+      Ok((others, Some(sun)))
+    }
+    _ => Err("--position and --utc-offset must be given together")
+  }
+}
+
+///|
 fn run(args : ArrayView[String]) -> Result[Unit, String] {
+  let (args, sun) = match read_options(args) {
+    Ok(options) => options
+    Err(message) => return Err(message)
+  }
   guard args is [expression, now, .. holidays] else { return Err(usage) }
   guard @opening_hours.DateTime::parse(now) is Some(now) else {
     return Err("invalid date and time: \{now}")
@@ -59,6 +119,7 @@ fn run(args : ArrayView[String]) -> Result[Unit, String] {
   }
   let context = @opening_hours.Context::new(
     public_holidays=@opening_hours.HolidayCalendar::from_dates(dates),
+    sun?,
   )
   let (expression, warnings) = @opening_hours.Expression::parse_with_warnings(
     expression,

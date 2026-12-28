@@ -16,6 +16,12 @@ Holidays and sun events are given through a `Context`; see `HolidayCalendar` and
 moon run src/cmd/main -- "Mo-Fr 09:00-18:00; PH off" "2026-12-28 10:30" 2027-01-01
 ```
 
+Sunrise and sunset are 07:00 and 19:00 unless a position (latitude, longitude) and an offset from UTC are given:
+
+```sh
+moon run src/cmd/main -- --position=31.23,121.47 --utc-offset=+8 "sunrise-sunset" "2026-12-28 10:30"
+```
+
 To check many expressions at once, with a recommended text for the ones that are not written as usual (the exit code is 1 if some cannot be read):
 
 ```sh

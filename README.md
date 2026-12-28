@@ -59,6 +59,15 @@ until:  2026-12-28 12:00 (Mo)
 2027-01-03 Su  closed
 ```
 
+规则里有日出、日落时，可以用 `--position` 给出纬度和经度，用 `--utc-offset` 给出当地时间比 UTC 早几小时，两个要一起写。不给时按 7:00 日出、19:00 日落计算：
+
+```sh
+$ moon run src/cmd/main -- --position=31.23,121.47 --utc-offset=+8 "sunrise-sunset" "2026-12-28 10:30"
+rules:  sunrise-sunset
+state:  open
+until:  2026-12-28 16:59 (Mo)
+```
+
 `check` 用来批量检查规则。写错的会指出位置，能读懂但写法不规范的会给出推荐写法；只要有写错的，退出码就是 1：
 
 ```console
