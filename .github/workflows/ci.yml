@@ -10,7 +10,11 @@ permissions:
 
 jobs:
   test:
-    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, macos-latest]
+    runs-on: ${{ matrix.os }}
     steps:
       - uses: actions/checkout@v4
       - name: Install MoonBit
@@ -21,11 +25,13 @@ jobs:
       - name: Format
         run: moon fmt --check
       - name: Check
-        run: moon check --target all
+        run: moon check --target all --deny-warn
       - name: Build
         run: moon build --target all
       - name: Test
         run: moon test --target all
+      - name: Test the release build
+        run: moon test --target all --release
       - name: Example
         run: |
           for target in wasm wasm-gc js native; do
