@@ -16,9 +16,10 @@ let usage =
   #|  --utc-offset=<hours>               local time minus UTC, such as +8 or -3.5
 
 ///|
-/// Print one line for each expression, followed by its recommended text when
-/// it differs. Returns false if some of them are not valid.
-fn check(expressions : ArrayView[String]) -> Bool {
+/// One line for each expression, followed by its recommended text when it
+/// differs, and whether all of them are valid.
+fn check(expressions : ArrayView[String]) -> (String, Bool) {
+  let lines = []
   let mut rejected = 0
   let mut to_rewrite = 0
   for text in expressions {
@@ -27,25 +28,25 @@ fn check(expressions : ArrayView[String]) -> Bool {
     ) catch {
       error => {
         rejected += 1
-        println("error    \{text}\n         \{error}")
+        lines.push("error    \{text}\n         \{error}")
         continue
       }
     }
     if warnings.is_empty() {
-      println("ok       \{text}")
+      lines.push("ok       \{text}")
     } else {
       to_rewrite += 1
-      println("warning  \{text}")
+      lines.push("warning  \{text}")
       for warning in warnings {
-        println("         \{warning}")
+        lines.push("         \{warning}")
       }
-      println("         write: \{expression}")
+      lines.push("         write: \{expression}")
     }
   }
-  println(
+  lines.push(
     "\{expressions.length()} checked, \{to_rewrite} to rewrite, \{rejected} rejected",
   )
-  rejected == 0
+  (lines.join("\n"), rejected == 0)
 }
 
 ///|
@@ -101,7 +102,8 @@ fn read_options(
 }
 
 ///|
-fn run(args : ArrayView[String]) -> Result[Unit, String] {
+/// Describe the opening hours, or tell what is wrong with the arguments.
+fn run(args : ArrayView[String]) -> Result[String, String] {
   let (args, sun) = match read_options(args) {
     Ok(options) => options
     Err(message) => return Err(message)
@@ -127,16 +129,17 @@ fn run(args : ArrayView[String]) -> Result[Unit, String] {
     error => return Err("\{error}")
   }
   let hours = @opening_hours.OpeningHours::new(expression, context~)
+  let lines = []
   for warning in warnings {
-    println("warning: \{warning}")
+    lines.push("warning: \{warning}")
   }
-  println("rules:  \{hours}")
-  println("state:  \{hours.state(now)}")
+  lines.push("rules:  \{hours}")
+  lines.push("state:  \{hours.state(now)}")
   match hours.next_change(now) {
-    Some(change) => println("until:  \{change} (\{change.date.weekday()})")
-    None => println("until:  forever")
+    Some(change) => lines.push("until:  \{change} (\{change.date.weekday()})")
+    None => lines.push("until:  forever")
   }
-  println("")
+  lines.push("")
   for i in 0..<7 {
     let date = now.date.add_days(i)
     let ranges = hours
@@ -144,9 +147,9 @@ fn run(args : ArrayView[String]) -> Result[Unit, String] {
       .filter(range => range.kind != Closed || range.comment != "")
       .map(range => range.to_string())
     let text = if ranges.is_empty() { "closed" } else { ranges.join(", ") }
-    println("\{date} \{date.weekday()}  \{text}")
+    lines.push("\{date} \{date.weekday()}  \{text}")
   }
-  Ok(())
+  Ok(lines.join("\n"))
 }
 
 ///|
@@ -169,13 +172,18 @@ const PROGRAM_ARGUMENTS : Int32 = 1
 fn main {
   let args = arguments()
   if args is ["check", .. expressions] && !expressions.is_empty() {
-    if !check(expressions) {
+    let (text, valid) = check(expressions)
+    println(text)
+    if !valid {
       @env.exit(1)
     }
     return
   }
-  if run(args) is Err(message) {
-    println(message)
-    @env.exit(1)
+  match run(args) {
+    Ok(text) => println(text)
+    Err(message) => {
+      println(message)
+      @env.exit(1)
+    }
   }
 }
